@@ -1,0 +1,397 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { Cancel01Icon, Download04Icon, Link01Icon, Search01Icon } from '@hugeicons/core-free-icons';
+import list from '../data/wallpapers.json';
+import { url } from '../lib/url';
+type Variant = { key:string; label:string; width:number; height:number; preview:string; source:{type:'demo'|'local';file:string}|{type:'drive';key:string} };
+type Item = { id:string; title:string; category:string; tags:string[]; style:string; date:string; alt:string; variants:Variant[] };
+const items=[...(list as Item[])].sort((a,b)=>b.date.localeCompare(a.date));
+const norm=(value:string)=>value.normalize('NFKC').trim().toLowerCase();
+const cats=Object.entries(items.reduce<Record<string,number>>((m,i)=>{m[i.category]=(m[i.category]??0)+1;return m;}, {})).sort((a,b)=>b[1]-a[1]).slice(0,10);
+const suggestedTags = [...new Set(items.flatMap(item => item.tags))];
+const suggestedTerms = [...new Set([...cats.map(([name]) => name), ...suggestedTags])];
+const originalFile = (variant: Variant) => variant.source.type === 'demo'
+  ? variant.source.file.replace(/\.svg$/, '.png')
+  : variant.source.type === 'local' ? variant.source.file : undefined;
+---
+<Base title="배경화면 아카이브" description="휴대폰과 데스크톱용 오리지널 배경화면. 작품과 스타일을 검색하고 기기별 구도를 볼 수 있어요.">
+<section class="walls" aria-labelledby="wall-title">
+  <h1 class="visually-hidden" id="wall-title">배경화면</h1>
+  <header class="top">
+    <div class="search" role="search" aria-label="배경화면 검색">
+      <label for="wall-search" class="visually-hidden">작품 검색</label>
+      <Icon icon={Search01Icon} class="search-icon" size={19} />
+      <input id="wall-search" type="search" placeholder="제목, 태그, 스타일" autocomplete="off"/>
+      <button type="button" class="clear" hidden>지우기</button>
+      <div class="search-suggestions" data-terms={JSON.stringify(suggestedTerms)} hidden>
+        <p>추천 검색어</p>
+        <div class="suggestion-list"></div>
+      </div>
+    </div>
+  </header>
+  <div class="chips" role="group" aria-label="카테고리">
+    <button type="button" data-cat="" aria-pressed="true">전체 <span>{items.length}</span></button>
+    {cats.map(([name,count])=><button type="button" data-cat={name} aria-pressed="false">{name} <span>{count}</span></button>)}
+  </div>
+  <p class="count" role="status">작품 {items.length}개</p>
+  <div class="columns">
+    <aside class="preview-dock" aria-label="선택한 작품" hidden>
+      <div class="preview" id="wall-preview">
+        <h2 class="visually-hidden" id="wall-preview-heading">선택한 작품 미리보기</h2>
+        <div class="preview-toolbar">
+          <button type="button" class="preview-close">닫기 <Icon icon={Cancel01Icon} size={16} /></button>
+          <div class="options" role="group" aria-label="미리보기 기기">
+            <button type="button" data-key="desktop" aria-pressed="true">데스크톱</button>
+            <button type="button" data-key="phone" aria-pressed="false">휴대폰</button>
+          </div>
+        </div>
+        <div class="preview-actions">
+          <button class="copy-link" type="button"><Icon icon={Link01Icon} size={17} /> 링크 복사</button>
+          <span class="copy-status" role="status"></span>
+        </div>
+        <p class="selection-status visually-hidden" role="status"></p>
+        {items.map(item=><div class="detail" data-detail={item.id} hidden>
+          {item.variants.map(v=><div data-variant={v.key} hidden>
+            <div class:list={['view',v.key]}><img data-src={url(v.preview)} alt={item.alt} width={v.width} height={v.height}/></div>
+            <div class="info">
+              <div><h3>{item.title}</h3><small>{v.width} × {v.height}</small></div>
+              {v.source.type === 'demo' ? <div class="files"><a href={url(v.source.file.replace(/\.svg$/,'.png'))} download aria-label={item.title+' '+v.label+' PNG 다운로드'}>PNG</a><a href={url(v.source.file)} download aria-label={item.title+' '+v.label+' SVG 다운로드'}>SVG</a></div> : v.source.type === 'local' ? <div class="files"><a href={url(v.source.file)} download aria-label={item.title+' '+v.label+' WebP 다운로드'}>WebP 다운로드</a></div> : <small>원본 비공개</small>}
+            </div>
+          </div>)}
+          <p class="work-description">{item.alt}</p>
+          <p class="work-meta">MEONJI · {item.category} · {item.style}</p>
+        </div>)}
+        <section class="related" aria-labelledby="related-heading" hidden>
+          <h3 id="related-heading">같은 카테고리의 작품</h3>
+          <div class="related-list"></div>
+        </section>
+      </div>
+    </aside>
+    <section class="library" aria-labelledby="list-title">
+      <h2 id="list-title" class="visually-hidden">작품 목록</h2>
+      <div class="pins">
+        {items.map((item,i)=>{const v=item.variants.find(v=>v.key===(i%3===0?'phone':'desktop'))!;const file=originalFile(v);return <article id={item.id} class:list={['pin',['tall','wide','square'][i%3]]} data-search={norm([item.title,item.category,item.style,...item.tags].join(' '))} data-cat={item.category}>
+          <button type="button" class="tile" data-pick={item.id} data-name={item.title} aria-controls="wall-preview" aria-pressed="false">
+            <span class="art"><img src={url(v.preview)} alt="" width={v.width} height={v.height} decoding="async" loading={i<3?'eager':'lazy'} /></span>
+            <span class="name">{item.title}</span><span class="tag">{item.style} · {item.tags[0]}</span>
+          </button>
+          {file && <a class="quick-dl" href={url(file)} download aria-label={item.title+' '+v.label+' 원본 다운로드'}><Icon icon={Download04Icon} size={16} /> 원본</a>}
+        </article>})}
+      </div>
+      <p class="empty" role="status" hidden>일치하는 작품이 없어요. 다른 제목이나 태그로 찾아보세요.</p>
+    </section>
+  </div>
+  <dialog class="mobile-preview" aria-labelledby="wall-preview-heading"></dialog>
+</section>
+</Base>
+<script>
+const root=document.querySelector<HTMLElement>('.walls');
+if(root){
+  const $=<T extends HTMLElement>(selector:string)=>root.querySelector<T>(selector)!;
+  const doc=document.documentElement, siteHeader=document.querySelector<HTMLElement>('.site-header');
+  const behind=[siteHeader,...document.querySelectorAll<HTMLElement>('body > footer, body > .skip')].filter(e=>e!==null);
+  const inertBefore=new Map<HTMLElement,boolean>();
+  const mobile=matchMedia('(max-width: 760px)');
+  const pins=$<HTMLElement>('.pins'), library=$<HTMLElement>('.library'), dock=$<HTMLElement>('.preview-dock');
+  const preview=$<HTMLElement>('#wall-preview'), dialog=$<HTMLDialogElement>('.mobile-preview');
+  const closeButton=$<HTMLButtonElement>('.preview-close'), status=$<HTMLElement>('.selection-status');
+  const field=$<HTMLInputElement>('#wall-search'), clear=$<HTMLButtonElement>('.clear'), empty=$<HTMLElement>('.empty');
+  const chips=[...root.querySelectorAll<HTMLButtonElement>('.chips [data-cat]')];
+  const suggestions=$<HTMLElement>('.search-suggestions');
+  const suggestionList=$<HTMLElement>('.suggestion-list');
+  const termsForSuggestions: string[]=JSON.parse(suggestions.dataset.terms ?? '[]');
+  const copyLink=$<HTMLButtonElement>('.copy-link');
+  const copyStatus=$<HTMLElement>('.copy-status');
+  const related=$<HTMLElement>('.related');
+  const relatedList=$<HTMLElement>('.related-list');
+  let relatedFor: string|undefined;
+  const countEl=$<HTMLElement>('.count');
+  let activeCat='';
+  const cards=[...pins.querySelectorAll<HTMLElement>('.pin')];
+  for(let i=cards.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[cards[i],cards[j]]=[cards[j],cards[i]];}
+  const fragment=document.createDocumentFragment();
+  cards.forEach(card=>fragment.append(card));pins.append(fragment);
+  const tiles=[...pins.querySelectorAll<HTMLButtonElement>('[data-pick]')];
+  const details=[...preview.querySelectorAll<HTMLElement>('[data-detail]')];
+  const options=[...preview.querySelectorAll<HTMLButtonElement>('[data-key]')];
+  let mode:'mobile'|'desktop'|undefined, tile:HTMLButtonElement|undefined, key='desktop';
+  let pageY=0, firstPaneY=0, directionY=window.scrollY, suppressDirectionUntil=0;
+  function syncHeaderHeight(){
+    if(siteHeader)root.style.setProperty('--wall-site-head',siteHeader.getBoundingClientRect().height+'px');
+  }
+  syncHeaderHeight();
+  if(siteHeader)new ResizeObserver(syncHeaderHeight).observe(siteHeader);
+  function headerDirection(){
+    if(!mobile.matches || mode || performance.now()<suppressDirectionUntil)return;
+    const y=Math.max(0,window.scrollY);
+    if(y<=8){
+      delete doc.dataset.wallHeaderHidden;directionY=y;
+    }else if(Math.abs(y-directionY)>=9){
+      if(y>directionY)doc.dataset.wallHeaderHidden='true';
+      else delete doc.dataset.wallHeaderHidden;
+      directionY=y;
+    }
+  }
+  function toggleModeAria(){tiles.forEach(btn=>mobile.matches?btn.setAttribute('aria-haspopup','dialog'):btn.removeAttribute('aria-haspopup'));}
+  toggleModeAria();
+  window.addEventListener('scroll',headerDirection,{passive:true});
+  function render(){
+    const id=tile?.dataset.pick;
+    details.forEach(detail=>{
+      detail.hidden=detail.dataset.detail!==id;
+      detail.querySelectorAll<HTMLElement>('[data-variant]').forEach(panel=>{
+        panel.hidden=panel.dataset.variant!==key;
+        if(detail.hidden||panel.hidden)return;
+        const img=panel.querySelector<HTMLImageElement>('img[data-src]');
+        if(img?.dataset.src){img.src=img.dataset.src;delete img.dataset.src;}
+      });
+    });
+    tiles.forEach(btn=>btn.setAttribute('aria-pressed',String(btn===tile)));
+    options.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.key===key)));
+    if(relatedFor!==id){
+      relatedFor=id;
+      const category=tile?.closest<HTMLElement>('.pin')?.dataset.cat;
+      const matches=category ? tiles.filter(candidate=>candidate!==tile && candidate.closest<HTMLElement>('.pin')?.dataset.cat===category).slice(0,4) : [];
+      relatedList.replaceChildren(...matches.map(candidate=>{
+        const button=document.createElement('button');
+        button.type='button';
+        button.textContent=candidate.dataset.name ?? '';
+        button.addEventListener('click',()=>{
+          open(candidate);
+          if(mode==='mobile')dialog.scrollTop=0;
+          else dock.scrollTop=0;
+          closeButton.focus({preventScroll:true});
+        });
+        return button;
+      }));
+      related.hidden=matches.length===0;
+    }
+    copyStatus.textContent='';
+    status.textContent=tile ? tile.dataset.name+' 미리보기' : '';
+  }
+  function lockPage(){
+    pageY=window.scrollY;
+    doc.style.setProperty('--wall-page-top',-pageY+'px');
+    doc.classList.add('wallpaper-scroll-lock');
+  }
+  function unlockPage(y:number){
+    doc.classList.remove('wallpaper-scroll-lock');
+    doc.style.removeProperty('--wall-page-top');
+    suppressDirectionUntil=performance.now()+210;
+    window.scrollTo({top:y,behavior:'instant'});
+    directionY=window.scrollY;
+  }
+  function open(btn:HTMLButtonElement,viaLink=false){
+    const next=mobile.matches?'mobile':'desktop';
+    if(mode&&mode!==next)close(false);
+    if(mode===next){tile=btn;render();return;}
+    if(viaLink)btn.scrollIntoView({block:'center',behavior:'instant'});
+    const before=btn.getBoundingClientRect().top;
+    tile=btn;mode=next;key=next==='mobile'?'phone':'desktop';
+    lockPage();
+    if(mode==='mobile'){
+      dialog.append(preview);render();dialog.showModal();dialog.scrollTop=0;closeButton.focus({preventScroll:true});
+    }else{
+      root.classList.add('has-desktop-preview');dock.hidden=false;library.tabIndex=0;render();
+      behind.forEach(e=>{inertBefore.set(e,e.inert);e.inert=true;});
+      const bounds=library.getBoundingClientRect();
+      const anchor=Math.max(bounds.top+6,Math.min(before,bounds.bottom-100));
+      library.scrollTop+=btn.getBoundingClientRect().top-anchor;
+      firstPaneY=library.scrollTop;
+      closeButton.focus({preventScroll:true});
+    }
+  }
+  function close(restoreFocus=true){
+    if(!mode)return;
+    const was=mode, selected=tile, saved=pageY;
+    let resumeTile:HTMLElement|undefined, resumeTop=0;
+    if(was==='desktop'&&Math.abs(library.scrollTop-firstPaneY)>28){
+      const region=library.getBoundingClientRect();
+      resumeTile=cards.filter(card=>{
+        const r=card.getBoundingClientRect();
+        return !card.hidden&&r.top>=region.top-6&&r.top<region.bottom-20;
+      }).sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0];
+      if(resumeTile)resumeTop=Math.max(region.top,resumeTile.getBoundingClientRect().top);
+    }
+    mode=undefined;tile=undefined;render();
+    if(dialog.open)dialog.close();
+    if(preview.parentElement!==dock)dock.append(preview);
+    root.classList.remove('has-desktop-preview');dock.hidden=true;library.removeAttribute('tabindex');
+    inertBefore.forEach((previous,e)=>{e.inert=previous;});inertBefore.clear();
+    unlockPage(saved);
+    if(resumeTile){
+      window.scrollTo({top:window.scrollY+resumeTile.getBoundingClientRect().top-resumeTop,behavior:'instant'});
+      directionY=window.scrollY;
+    }
+    if(restoreFocus){
+      const focus=(resumeTile?.querySelector<HTMLButtonElement>('.tile'))??selected;
+      if(focus?.closest('.pin')?.hasAttribute('hidden'))field.focus({preventScroll:true});
+      else focus?.focus({preventScroll:true});
+    }
+  }
+  function fromHash(){
+    let id:string;
+    try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
+    const match=tiles.find(btn=>btn.dataset.pick===id);
+    if(match)open(match,true);
+  }
+  tiles.forEach(btn=>btn.addEventListener('click',()=>open(btn)));
+  options.forEach(btn=>btn.addEventListener('click',()=>{key=btn.dataset.key??'desktop';render();}));
+  closeButton.addEventListener('click',()=>close());
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close();});
+  dialog.addEventListener('click',e=>{if(e.target===dialog)close();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mode==='desktop'){e.preventDefault();close();}});
+  function filter(){
+    const terms=field.value.normalize('NFKC').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let visible=0;
+    cards.forEach(card=>{const show=(activeCat===''||card.dataset.cat===activeCat)&&terms.every(term=>card.dataset.search?.includes(term));card.hidden=!show;if(show)visible++;});
+    empty.hidden=visible>0;clear.hidden=!field.value;
+    countEl.textContent='작품 '+visible+'개';
+    if(mode==='desktop')library.scrollTop=0;
+  }
+  chips.forEach(btn=>btn.addEventListener('click',()=>{activeCat=btn.dataset.cat??'';chips.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));filter();}));
+  function showSuggestions(){
+    const query=field.value.normalize('NFKC').trim().toLowerCase();
+    const matches=termsForSuggestions.filter(term=>{
+      const normalized=term.normalize('NFKC').toLowerCase();
+      return normalized!==query && normalized.includes(query);
+    }).slice(0,8);
+    suggestionList.replaceChildren(...matches.map(term=>{
+      const button=document.createElement('button');
+      button.type='button';
+      button.textContent=term;
+      button.addEventListener('click',()=>{
+        field.value=term;
+        filter();
+        field.focus();
+        suggestions.hidden=true;
+      });
+      return button;
+    }));
+    suggestions.hidden=matches.length===0;
+  }
+  field.addEventListener('focus',showSuggestions);
+  field.addEventListener('input',()=>{filter();showSuggestions();});
+  field.closest('.search')?.addEventListener('focusout',event=>{
+    if(!(event.relatedTarget instanceof Node) || !field.closest('.search')?.contains(event.relatedTarget)) suggestions.hidden=true;
+  });
+  suggestions.parentElement?.addEventListener('keydown',event=>{
+    if(event.key==='Escape' && !suggestions.hidden){
+      event.stopPropagation();
+      field.focus();
+      suggestions.hidden=true;
+    }
+  });
+  copyLink.addEventListener('click',async()=>{
+    const id=tile?.dataset.pick;
+    if(!id)return;
+    const link=new URL(location.href);
+    link.hash=id;
+    try {
+      await navigator.clipboard.writeText(link.href);
+      if(tile?.dataset.pick===id)copyStatus.textContent='링크를 복사했어요.';
+    } catch {
+      if(tile?.dataset.pick===id)copyStatus.textContent='링크를 복사할 수 없어요.';
+    }
+  });
+  clear.addEventListener('click',()=>{field.value='';filter();field.focus();showSuggestions();});
+  window.addEventListener('hashchange',fromHash);
+  mobile.addEventListener('change',()=>{
+    const active=tile;
+    if(mode)close(false);
+    delete doc.dataset.wallHeaderHidden;toggleModeAria();directionY=window.scrollY;
+    if(active)open(active,true);
+  });
+  requestAnimationFrame(fromHash);
+}
+</script>
+<style>
+.walls{--wall-gap:clamp(14px,3vw,34px);width:min(1600px,calc(100% - clamp(24px,4vw,64px)));margin:auto;padding:clamp(14px,2vw,24px) 0 48px;color:var(--ink)}
+.top{display:flex;align-items:center;gap:10px;margin:0 0 16px;background:var(--bg);position:relative;z-index:16}
+.search{display:flex;align-items:center;gap:7px;position:relative;width:100%}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.search input{box-sizing:border-box;min-width:0;width:100%;flex:1;height:44px;margin:0;padding:0 16px 0 43px;border:1px solid transparent;border-radius:999px;background:var(--surface);color:inherit;font:inherit;font-size:14px}
+.search :global(.search-icon){position:absolute;left:15px;color:var(--muted);pointer-events:none}
+.search-suggestions{position:absolute;top:calc(100% + 6px);inset-inline:0;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--bg);box-shadow:0 8px 24px #0002}
+.search-suggestions p{margin:0 0 6px;font-size:13px;color:var(--muted)}
+.suggestion-list{display:flex;flex-wrap:wrap;gap:6px}
+.suggestion-list :global(button){min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.search input::-webkit-search-cancel-button{display:none}
+.clear,.options button,.preview-close{border:1px solid #867b8880;background:transparent;color:inherit;border-radius:8px;min-height:40px;padding:0 10px;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;border:1px solid var(--line,#867b8880);background:var(--surface);color:inherit;border-radius:999px;min-height:36px;padding:0 14px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.chips button span{font-weight:500;color:var(--muted);margin-inline-start:2px}
+.chips button[aria-pressed=true]{background:#3d2c3c;color:#fff;border-color:#3d2c3c}
+.chips button[aria-pressed=true] span{color:#ffffffb3}
+.count{margin:0 0 12px;font-size:13px;color:var(--muted)}
+[hidden]{display:none!important}
+.columns{min-width:0}
+.preview-dock{min-width:0;min-height:0;overflow:hidden}
+.preview{min-width:0}
+.preview-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.preview-close{order:2;display:inline-flex;align-items:center;gap:5px}
+.preview-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.copy-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:inherit;font:inherit;font-size:13px;cursor:pointer}
+.copy-status,.work-meta{font-size:12px;color:var(--muted)}
+.work-description{margin:6px 0;font-size:14px;line-height:1.5}
+.work-meta{margin:0}
+.related{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.related-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.related-list :global(button){min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:inherit;text-align:left;font:inherit;font-size:13px;cursor:pointer}
+.options{display:flex;gap:6px;margin:0}
+.options button[aria-pressed=true]{background:#3d2c3c;color:#fff;border-color:#3d2c3c}
+.view{display:grid;place-items:center;overflow:hidden;border-radius:13px;background:#28222d;height:min(52dvh,540px)}
+.view.phone{background:var(--surface)}
+.view.desktop{height:auto;aspect-ratio:16/10;max-height:min(56dvh,540px)}
+.view img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center}
+.info{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:8px 0;line-height:1.35}
+h3{font-size:16px;margin:0;letter-spacing:-.03em}.info small{font-size:12px;color:var(--muted)}
+.files{display:flex;gap:5px}.files a{display:flex;align-items:center;min-height:40px;padding:0 9px;border-radius:8px;border:1px solid #867b8880;font-size:12px;font-weight:650;text-decoration:none;color:inherit}
+.files a:first-child{background:#3d2c3c;color:#fff;border-color:#3d2c3c}
+.pins{columns:5;column-gap:12px}
+.pin{position:relative;break-inside:avoid;margin-bottom:17px}
+.tile{display:block;width:100%;padding:0;border:0;text-align:left;background:transparent;color:inherit;cursor:pointer}
+.art{display:block;position:relative;overflow:hidden;border-radius:16px;aspect-ratio:1;background:var(--surface)}
+.tall .art{aspect-ratio:9/14}.wide .art{aspect-ratio:16/9}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.art::after{content:"";position:absolute;inset:0;background:#121019;opacity:0;pointer-events:none;transition:opacity .15s ease}
+.pin:hover .art::after,.pin:focus-within .art::after{opacity:.15}
+.tile:hover .art img,.tile:focus-visible .art img{transform:scale(1.04)}
+.quick-dl{position:absolute;top:10px;right:10px;z-index:2;display:flex;align-items:center;min-height:36px;padding:0 12px;border-radius:999px;gap:5px;background:#3d2c3c;color:#fff;font-size:12px;font-weight:700;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .15s ease;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.pin:hover .quick-dl,.pin:focus-within .quick-dl{opacity:1;pointer-events:auto}
+@media (hover:none){.quick-dl{display:none}}
+.tile[aria-pressed=true] .art{outline:2px solid var(--accent);outline-offset:-2px}
+.name,.tag{display:block;margin:5px 2px 0;font-size:13px;font-weight:620;line-height:1.25}.tag{font-size:11px;font-weight:500;color:var(--muted)}
+:where(.walls button,.walls a,.walls input):focus-visible{outline:2px solid #bc5f51;outline-offset:2px}
+.empty{margin:7px 0;font-size:13px}
+:global(html.wallpaper-scroll-lock){overflow:hidden;scroll-behavior:auto}
+:global(html.wallpaper-scroll-lock body){position:fixed;inset:var(--wall-page-top) 0 auto;width:100%;overflow:hidden}
+.has-desktop-preview{position:fixed;z-index:40;inset:0;width:100%;max-width:none;height:100dvh;display:flex;flex-direction:column;padding:clamp(12px,2.4vw,30px) clamp(16px,3vw,52px) 0;background:var(--bg)}
+.has-desktop-preview .columns{display:grid;grid-template-columns:minmax(260px,.92fr) minmax(0,1.2fr);gap:var(--wall-gap);flex:1;min-height:0;min-width:0}
+.has-desktop-preview .library{min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:2px 8px 20px;overflow-anchor:none}
+.has-desktop-preview .preview-dock{align-self:stretch;overflow:auto;overscroll-behavior:contain;padding:0 3px 16px}
+.has-desktop-preview .pins{columns:3}
+.mobile-preview{padding:0;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:16px;width:min(100% - 24px,560px);max-width:none;max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+.mobile-preview .preview{padding:12px}
+.mobile-preview::backdrop{background:rgba(15,12,18,.68)}
+.mobile-preview .view.phone{height:min(57dvh,550px)}
+.mobile-preview .view.desktop{max-height:40dvh}
+:global(html:has(.walls) .site-header nav a){white-space:nowrap}
+@media(max-width:1200px){.pins{columns:4}}
+@media(max-width:1020px){.has-desktop-preview .pins{columns:2}.pins{columns:3}}
+@media(max-width:760px){
+ .pins{columns:2;column-gap:10px}
+ :global(html:has(.walls) .site-header .header-inner){padding-inline:clamp(12px,3vw,24px);gap:8px}
+ :global(html:has(.walls) .site-header nav){gap:4px}
+ :global(html:has(.walls) .site-header nav ul){gap:2px}
+ :global(html:has(.walls) .site-header nav ul a){font-size:12px;padding-inline:6px}
+ .top{position:sticky;top:var(--wall-site-head,70px);z-index:16;padding:8px 0;transition:transform .2s ease}
+ :global(html:has(.walls) .site-header){transition:transform .2s ease}
+ :global(html[data-wall-header-hidden] .site-header:not(:focus-within)){transform:translateY(-105%)}
+ :global(html[data-wall-header-hidden]) .top:not(:focus-within){transform:translateY(calc(-105% - var(--wall-site-head,70px)));pointer-events:none}
+ .clear,.options button,.preview-close,.files a{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){.top,:global(html:has(.walls) .site-header){transition:none}.art img,.art::after,.quick-dl{transition:none}}
+</style>

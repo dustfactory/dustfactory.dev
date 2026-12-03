@@ -1,0 +1,20 @@
+---
+import { url } from '../../lib/url';
+import Base from '../../layouts/Base.astro';
+import { getPosts, tagCounts } from '../../lib/posts';
+const tags = tagCounts(await getPosts());
+---
+<Base title="태그" description="주제별로 모아 보기">
+  <section class="wrap page-head">
+    <p class="eyebrow">Tags</p>
+    <h1 class="page-title">태그</h1>
+    <p class="muted">주제별로 모아 볼 수 있어요.</p>
+  </section>
+  <section class="wrap">
+    <ul class="tag-index">
+      {tags.map(([t, n]) => (
+        <li><a href={url(`/tags/${encodeURIComponent(t)}/`)}><span class="tag-name">{t}</span><span class="tag-count">{n}개의 글</span></a></li>
+      ))}
+    </ul>
+  </section>
+</Base>

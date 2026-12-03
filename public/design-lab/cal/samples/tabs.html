@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko" data-brand="cal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;unsafe-inline&#39;; style-src &#39;unsafe-inline&#39;; img-src data: blob:; media-src data: blob:; font-src data:; connect-src &#39;none&#39;; form-action &#39;none&#39;; base-uri &#39;none&#39;; object-src &#39;none&#39;"><title>Tabs</title>
+<style>:root{color-scheme:light;--demo-ink:#172136;--demo-text:#435169;--demo-line:#c8d2e1;--demo-accent:#1e5cdf;--demo-soft:#eaf1ff;font:14px/1.45 system-ui,-apple-system,"Noto Sans KR",sans-serif;color:var(--demo-ink);background:#f7f8fb}
+:root[data-brand=apple]{--demo-accent:#1760dc}
+:root[data-brand=cal]{--demo-accent:#232632;--demo-soft:#e9eaf0}
+*{box-sizing:border-box}
+html{margin:0;min-width:0}
+body{margin:0;padding:16px;overflow-wrap:anywhere}
+main{max-width:550px;margin-inline:auto;min-height:108px}
+a{color:var(--demo-accent);text-underline-offset:.15em}
+button,input,select,textarea{font:inherit;max-width:100%;color:inherit}
+input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea{border:1px solid var(--demo-line);border-radius:8px;padding:7px;background:#fff}
+button{cursor:pointer;border:1px solid var(--demo-line);padding:7px 10px;background:#fff;border-radius:8px}
+button:disabled{cursor:not-allowed;opacity:.55}
+:focus-visible{outline:3px solid var(--demo-accent);outline-offset:2px}
+svg,img{max-width:100%}
+h1,h2,h3,p{margin-top:0}p:last-child{margin-bottom:0}
+:where(dialog){max-width:calc(100% - 22px);border:1px solid var(--demo-line);border-radius:12px;padding:16px}
+::backdrop{background:#2028415c}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;padding:24px;color:#202020;background:#fff;line-height:1.55}button,input,select,textarea{font:inherit}button{border:1px solid #ccc;background:white;border-radius:8px;padding:8px 12px;cursor:pointer;margin:4px}button:hover{background:#f2f2f2}button:disabled{opacity:.5;cursor:not-allowed}button[aria-pressed=true],button[aria-selected=true]{background:#222;color:white}input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),textarea,select{border:1px solid #bbb;padding:8px;border-radius:7px;max-width:100%}label{display:block;margin:10px 0}label input:not([type=checkbox]):not([type=radio]),label textarea,label select{display:block;margin-top:5px}output{display:block;margin-top:14px}h2{font-size:20px}fieldset{border:1px solid #ddd;border-radius:10px;padding:14px}.card,details{border:1px solid #ddd;border-radius:10px;padding:18px;margin:8px 0}.badge{display:inline-block;border-radius:15px;background:#eee;padding:4px 10px}dialog{border:1px solid #bbb;border-radius:14px;max-width:min(90vw,450px);padding:24px}dialog::backdrop{background:#0006}.danger{background:#a52222;color:white}:focus-visible{outline:3px solid #5577ff;outline-offset:3px}[hidden]{display:none!important}small{color:#666}</style>
+</head><body><main>
+<div role="tablist" aria-label="일정 종류"><button id="tab1" role="tab" aria-selected="true" aria-controls="panel1">예정</button><button id="tab2" role="tab" aria-selected="false" aria-controls="panel2" tabindex="-1">완료</button></div><section id="panel1" role="tabpanel" aria-labelledby="tab1">내일 10:00 디자인 리뷰</section><section id="panel2" role="tabpanel" aria-labelledby="tab2" hidden>어제 14:00 주간 회의</section>
+</main>
+<script>(()=>{
+const tab1=document.getElementById("tab1");
+const tab2=document.getElementById("tab2");
+const panel1=document.getElementById("panel1");
+const panel2=document.getElementById("panel2");
+const ts=[tab1,tab2],ps=[panel1,panel2];function select(i){ts.forEach((t,j)=>{t.setAttribute('aria-selected',String(i===j));t.tabIndex=i===j?0:-1;ps[j].hidden=i!==j});ts[i].focus()}ts.forEach((t,i)=>{t.onclick=()=>select(i);t.onkeydown=e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();select(e.key==='Home'?0:e.key==='End'?1:1-i)}}})
+})();</script>
+
+</body></html>

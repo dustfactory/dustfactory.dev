@@ -1,0 +1,497 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { ArrowExpand01Icon, Download04Icon, RotateClockwiseIcon, ThreeDViewIcon, RefreshIcon } from '@hugeicons/core-free-icons';
+import { url } from '../lib/url';
+
+const models = [
+  { id: 'mug', title: '머그컵', description: '컵의 안쪽과 손잡이를 돌려 살펴보세요.' },
+  { id: 'chair', title: '나무 의자', description: '등받이와 다리의 구조를 살펴보세요.' },
+  { id: 'book', title: '하드커버 책', description: '표지와 책등, 책장을 옆에서 살펴보세요.' },
+  { id: 'lamp', title: '스탠드 램프', description: '갓과 받침대의 형태를 살펴보세요.' },
+  { id: 'compact-camera', title: '카메라', description: '렌즈와 카메라 몸체를 돌려 살펴보세요.' },
+  { id: 'alarm-clock', title: '알람시계', description: '시계판과 테두리를 가까이에서 살펴보세요.' },
+  { id: 'watering-can', title: '물뿌리개', description: '손잡이와 물이 나오는 주둥이를 살펴보세요.' },
+  { id: 'headphones', title: '헤드폰', description: '헤드밴드와 이어컵을 돌려 살펴보세요.' },
+].map(({ title, ...model }) => ({ ...model, name: title, glb: url(`/3d/models/${model.id}.glb`), preview: url(`/3d/previews/${model.id}.png`) }));
+
+
+interface Props { variant?: 'a' | 'b'; listFirst?: boolean; }
+const { variant = 'a', listFirst = false } = Astro.props;
+const label = variant === 'a' ? '뷰어와 오른쪽 목록' : '전체 폭 뷰어와 하단 격자';
+---
+<Base canonicalPath={listFirst ? '/blog/3d/' : `/blog/3d/preview-${variant}/`} title={listFirst ? '3D 모델' : `3D 미리보기 ${variant.toUpperCase()}`} description={listFirst ? '일상 물건을 3D로 살펴보고 GLB 파일을 내려받을 수 있습니다.' : label}>
+  <section class={`wrap model-gallery ${listFirst ? 'list-first' : `layout-${variant}`}`} aria-labelledby="gallery-title" data-list-first={listFirst ? 'true' : undefined} data-library={url('/3d/model-viewer-4.1.0.min.js')} data-catalog={url('/3d/models.json')} data-defaults={JSON.stringify(models)}>
+    <h1 id="gallery-title" class="sr-only">{listFirst ? '3D 모델' : `미리보기 ${variant.toUpperCase()}`}</h1>
+    {listFirst ? <nav class="layout-previews" aria-label="레이아웃 미리보기"><span class="previews-label">레이아웃 미리보기:</span><span class="pill-group"><a href={url('/3d/preview-a/')}>A</a><a href={url('/3d/preview-b/')}>B</a></span></nav> : <nav class="preview-nav" aria-label="레이아웃 비교"><a class="btn-secondary" href={url('/3d/')}>모델 목록</a><span class="preview-nav-label">레이아웃 미리보기:</span><span class="pill-group"><a href={url('/3d/preview-a/')} aria-current={variant === 'a' ? 'page' : undefined}>A</a><a href={url('/3d/preview-b/')} aria-current={variant === 'b' ? 'page' : undefined}>B</a></span></nav>}
+    <div class="model-layout">
+      <article class="model-detail" aria-labelledby="model-title" hidden={listFirst}>
+        {listFirst && <div class="detail-toolbar">
+          <a class="back-to-list btn-secondary" href={url('/3d/')} id="back-to-list">목록으로</a>
+          <div class="layout-switcher">
+            <span class="switcher-label">레이아웃</span>
+            <div class="pill-group" role="group" aria-label="상세 뷰어 레이아웃">
+              <button type="button" data-layout="a" aria-label="레이아웃 A: 뷰어와 오른쪽 목록" aria-pressed="true">A</button>
+              <button type="button" data-layout="b" aria-label="레이아웃 B: 전체 폭 뷰어와 하단 격자" aria-pressed="false">B</button>
+            </div>
+          </div>
+        </div>}
+        <div class="viewer" id="model-stage" aria-label="3D 모델 미리보기">
+          <div class="viewport"></div>
+          <div class="viewer-status" role="status">
+            <Icon icon={ThreeDViewIcon} size={32} />
+            <span>뷰어를 여는 중…</span>
+            <button type="button" id="retry-model" class="btn-secondary" hidden>다시 불러오기</button>
+          </div>
+          <div class="viewer-controls" role="group" aria-label="뷰어 조작">
+            <button type="button" id="auto-rotate" class="btn-secondary" aria-pressed="false" disabled>
+              <Icon icon={RotateClockwiseIcon} size={18} /><span>자동 회전</span>
+            </button>
+            <div class="secondary-controls">
+              <button type="button" id="reset-camera" class="icon-btn" aria-label="처음 시점으로" title="처음 시점으로" disabled>
+                <Icon icon={RefreshIcon} size={18} />
+              </button>
+              <button type="button" id="fullscreen" class="icon-btn" aria-label="전체 화면" title="전체 화면" aria-pressed="false">
+                <Icon icon={ArrowExpand01Icon} size={18} />
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="model-summary">
+          <div class="model-identity">
+            <h2 id="model-title" tabindex="-1">모델</h2>
+            <p class="publisher badge">MEONJI</p>
+          </div>
+          <div class="summary-actions">
+            <div class="stepper" role="group" aria-label="모델 이동">
+              <button type="button" id="prev-model" class="btn-secondary step-btn" aria-label="이전 모델">‹ 이전</button>
+              <button type="button" id="next-model" class="btn-secondary step-btn" aria-label="다음 모델">다음 ›</button>
+            </div>
+            <a id="download-model" class="download btn-primary" download hidden>
+              <Icon icon={Download04Icon} size={18} /><span>GLB 다운로드</span>
+            </a>
+          </div>
+        </div>
+        <div class="model-description">
+          <p id="model-description"></p>
+          <dl class="file-details">
+            <div><dt>파일 형식</dt><dd>GLB</dd></div>
+            
+          </dl>
+        </div>
+        <div class="interaction-guide">
+          <h3>조작 방법</h3>
+          <p>드래그로 회전하고, 스크롤 또는 두 손가락으로 확대·축소하세요.</p>
+        </div>
+      </article>
+      <aside class="model-library" aria-labelledby="model-list-title">
+        <p id="catalog-status" role="status" hidden></p>
+        <div class="library-heading"><h2 id="model-list-title">{listFirst ? '모든 모델' : '모델 목록'}</h2><span id="model-count" class="badge">{models.length}개</span></div>
+        <ul class="model-list">
+          {models.map((model, i) => <li><a class="model-card" href={`#${model.id}`} data-id={model.id} aria-controls="model-stage">
+            <img src={model.preview} alt="" width="640" height="480" loading={i < 8 ? 'eager' : 'lazy'} fetchpriority={i < 3 ? 'high' : undefined} />
+            <span class="model-name">{model.name}</span><time class="model-date" hidden></time>
+          </a></li>)}
+        </ul>
+      </aside>
+    </div>
+    <p class="sr-only" id="selection-status" role="status" aria-live="polite"></p>
+    <template id="viewer-template"><model-viewer loading="eager" camera-controls disable-pan touch-action="pan-y" interaction-prompt="none" shadow-intensity="0.8" camera-orbit="0deg 75deg 105%" camera-target="auto auto auto"></model-viewer></template>
+    <noscript>3D 모델을 보려면 JavaScript를 켜 주세요. 목록에서 미리보기 이미지를 볼 수 있습니다.</noscript>
+  </section>
+</Base>
+<script>
+  type ModelViewer = HTMLElement & { cameraOrbit: string; jumpCameraToGoal: () => void; resetTurntableRotation: () => void };
+  const gallery = document.querySelector<HTMLElement>('.model-gallery[data-library]')!;
+  const stage = gallery.querySelector<HTMLElement>('.viewer')!;
+  const viewport = gallery.querySelector<HTMLElement>('.viewport')!;
+  const status = gallery.querySelector<HTMLElement>('.viewer-status')!;
+  const statusText = status.querySelector('span')!;
+  const retry = gallery.querySelector<HTMLButtonElement>('#retry-model')!;
+  const template = gallery.querySelector<HTMLTemplateElement>('#viewer-template')!;
+  const rotate = gallery.querySelector<HTMLButtonElement>('#auto-rotate')!;
+  const rotateLabel = rotate.querySelector('span')!;
+  const reset = gallery.querySelector<HTMLButtonElement>('#reset-camera')!;
+  const fullscreen = gallery.querySelector<HTMLButtonElement>('#fullscreen')!;
+  const title = gallery.querySelector<HTMLElement>('#model-title')!;
+  const description = gallery.querySelector<HTMLElement>('#model-description')!;
+  const download = gallery.querySelector<HTMLAnchorElement>('#download-model')!;
+  const announcement = gallery.querySelector<HTMLElement>('#selection-status')!;
+  type Model = { id: string; name: string; glb: string; preview: string; description: string; createdAt?: string };
+  const fallback: Model[] = JSON.parse(gallery.dataset.defaults!);
+  let models = fallback;
+  const list = gallery.querySelector<HTMLUListElement>('.model-list')!;
+  const cardTemplate = list.firstElementChild!.cloneNode(true) as HTMLLIElement;
+  const catalogStatus = gallery.querySelector<HTMLElement>('#catalog-status')!;
+  const listFirst = gallery.dataset.listFirst === 'true';
+  const detail = gallery.querySelector<HTMLElement>('.model-detail')!;
+  const back = gallery.querySelector<HTMLAnchorElement>('#back-to-list');
+  const switchers = [...gallery.querySelectorAll<HTMLButtonElement>('[data-layout]')];
+  const layoutKey = 'meonji-3d-layout';
+  type Layout = 'a' | 'b';
+  const validLayout = (value: string | null): value is Layout => value === 'a' || value === 'b';
+  let layout: Layout = 'a';
+  let lastSelectedId = '';
+  let listScroll = 0;
+  let selected: Model | undefined;
+  let autoRotate = false;
+  let selectionVersion = 0;
+  let library: Promise<unknown> | undefined;
+  const loadLibrary = () => library ??= import(/* @vite-ignore */ gallery.dataset.library!).catch(error => { library = undefined; throw error; });
+
+  function restoreLayout() {
+    const fromURL = new URL(location.href).searchParams.get('layout');
+    let saved: string | null = null;
+    try { saved = localStorage.getItem(layoutKey); } catch { /* Storage may be unavailable. */ }
+    layout = validLayout(fromURL) ? fromURL : validLayout(saved) ? saved : 'a';
+    try { localStorage.setItem(layoutKey, layout); } catch { /* URL still preserves the selection. */ }
+    switchers.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.layout === layout)));
+  }
+  function modelHref(id: string) {
+    if (!listFirst) return `#${id}`;
+    const target = new URL(location.href);
+    target.searchParams.set('layout', layout);
+    target.hash = id;
+    return target.pathname + target.search + target.hash;
+  }
+  function updateLinks() {
+    list.querySelectorAll<HTMLAnchorElement>('[data-id]').forEach(link => { link.href = modelHref(link.dataset.id!); });
+    if (back) {
+      const target = new URL(location.href);
+      target.searchParams.set('layout', layout);
+      target.hash = '';
+      back.href = target.pathname + target.search;
+    }
+  }
+
+  function showStatus(message: string, canRetry = false) {
+    statusText.textContent = message;
+    retry.hidden = !canRetry;
+    status.hidden = false;
+  }
+  async function selectModel(choice: Model) {
+    const version = ++selectionVersion;
+    selected = choice;
+    const name = choice.name;
+    title.textContent = name;
+    description.textContent = choice.description;
+    download.href = choice.glb;
+    download.download = `${choice.id}.glb`;
+    download.hidden = false;
+    rotate.disabled = reset.disabled = true;
+    viewport.replaceChildren();
+    stage.setAttribute('aria-busy', 'true');
+    showStatus('모델을 불러오는 중…');
+    try { await loadLibrary(); }
+    catch {
+      if (version === selectionVersion) { showStatus('뷰어를 열 수 없습니다. 파일을 내려받거나 다시 시도해 주세요.', true); stage.setAttribute('aria-busy', 'false'); }
+      return;
+    }
+    if (version !== selectionVersion) return;
+    const model = template.content.firstElementChild!.cloneNode(true) as ModelViewer;
+    model.setAttribute('alt', `${name} 3D 모델`);
+    model.toggleAttribute('auto-rotate', autoRotate);
+    model.addEventListener('load', () => {
+      if (version !== selectionVersion || !model.isConnected) return;
+      status.hidden = true;
+      stage.setAttribute('aria-busy', 'false');
+      rotate.disabled = reset.disabled = false;
+      announcement.textContent = `${name} 모델을 불러왔습니다.`;
+    });
+    model.addEventListener('error', () => {
+      if (version !== selectionVersion || !model.isConnected) return;
+      model.remove();
+      rotate.disabled = reset.disabled = true;
+      stage.setAttribute('aria-busy', 'false');
+      showStatus('모델을 표시할 수 없습니다. 다시 시도하거나 다른 모델을 골라 주세요.', true);
+    });
+    model.setAttribute('src', choice.glb);
+    viewport.replaceChildren(model);
+  }
+  function shuffleModels() {
+    for (let i = models.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [models[i], models[j]] = [models[j], models[i]];
+    }
+  }
+  function drawList() {
+    list.replaceChildren(...models.map((model, index) => {
+      const item = cardTemplate.cloneNode(true) as HTMLLIElement;
+      const link = item.querySelector<HTMLAnchorElement>('a')!;
+      link.href = modelHref(model.id);
+      link.dataset.id = model.id;
+      const img = item.querySelector<HTMLImageElement>('img')!;
+      img.loading = index < 8 ? 'eager' : 'lazy';
+      if (index < 3) img.fetchPriority = 'high';
+      img.src = model.preview;
+      item.querySelector('.model-name')!.textContent = model.name;
+      const date = item.querySelector<HTMLTimeElement>('time')!;
+      if (model.createdAt && /^\d{4}-\d{2}-\d{2}$/.test(model.createdAt) && !Number.isNaN(Date.parse(model.createdAt))) {
+        date.dateTime = model.createdAt;
+        date.textContent = model.createdAt.replaceAll('-', '.');
+        date.hidden = false;
+      }
+      return item;
+    }));
+    gallery.querySelector('#model-count')!.textContent = `${models.length}개`;
+  }
+  function route(scroll = false) {
+    if (listFirst) restoreLayout();
+    let id = '';
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { /* Default model. */ }
+    const choice = models.find(model => model.id === id) ?? (listFirst ? undefined : models[0]);
+    if (listFirst) {
+      if (choice && detail.hidden) listScroll = window.scrollY;
+      detail.hidden = !choice;
+      gallery.classList.toggle('layout-a', !!choice && layout === 'a');
+      gallery.classList.toggle('layout-b', !!choice && layout === 'b');
+      gallery.querySelector('#model-list-title')!.textContent = choice ? '모델 목록' : '모든 모델';
+      if (choice && new URL(location.href).searchParams.get('layout') !== layout) {
+        history.replaceState(null, '', modelHref(choice.id));
+      }
+      updateLinks();
+    }
+    list.querySelectorAll<HTMLAnchorElement>('[data-id]').forEach(link => {
+      if (link.dataset.id === choice?.id) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+    if (!choice) {
+      if (selected) lastSelectedId = selected.id;
+      selected = undefined;
+      ++selectionVersion;
+      viewport.replaceChildren();
+      stage.setAttribute('aria-busy', 'false');
+      setExpanded(false);
+      if (document.fullscreenElement === stage) void document.exitFullscreen();
+      autoRotate = false;
+      rotate.setAttribute('aria-pressed', 'false');
+      rotateLabel.textContent = '자동 회전';
+      if (scroll) {
+        window.scrollTo(0, listScroll);
+        list.querySelector<HTMLAnchorElement>(`[data-id="${lastSelectedId}"]`)?.focus({ preventScroll: true });
+      }
+      return;
+    }
+    if (selected?.id !== choice.id || selected.glb !== choice.glb || selected.name !== choice.name || selected.description !== choice.description) void selectModel(choice);
+    if (scroll) {
+      if (listFirst) { window.scrollTo(0, 0); back?.focus({ preventScroll: true }); }
+      else { stage.scrollIntoView({ block: 'start', behavior: 'instant' }); title.focus({ preventScroll: true }); }
+    }
+  }
+  list.addEventListener('click', event => {
+    const link = (event.target as Element).closest<HTMLAnchorElement>('a[data-id]');
+    if (!link || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.href !== link.href) history.pushState(null, '', link.href);
+    route(true);
+  });
+  switchers.forEach(button => button.addEventListener('click', () => {
+    const next = button.dataset.layout!;
+    if (!selected || !validLayout(next) || next === layout) return;
+    const target = new URL(location.href);
+    target.searchParams.set('layout', next);
+    history.pushState(null, '', target.pathname + target.search + target.hash);
+    route();
+    announcement.textContent = `레이아웃 ${next.toUpperCase()}로 전환했습니다.`;
+  }));
+  back?.addEventListener('click', event => {
+    if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    history.pushState(null, '', back.href);
+    route(true);
+  });
+  window.addEventListener('hashchange', () => route(true));
+  window.addEventListener('popstate', () => route(true));
+  retry.addEventListener('click', () => { if (selected) void selectModel(selected); });
+  async function loadCatalog() {
+    catalogStatus.textContent = '목록을 불러오는 중…';
+    catalogStatus.hidden = false;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const response = await fetch(gallery.dataset.catalog!, { cache: 'no-store', signal: AbortSignal.timeout(20000) });
+      if (!response.ok) throw new Error('Catalog request failed');
+      const data = await response.json();
+      const localAsset = (value: unknown, folder: string, suffix: string) => {
+        if (typeof value !== 'string') return false;
+        const asset = new URL(value, location.origin);
+        return asset.origin === location.origin && asset.pathname.startsWith(`/blog/3d/${folder}/`) && asset.pathname.endsWith(suffix);
+      };
+      if (!Array.isArray(data.models) || !data.models.length) throw new Error('Invalid catalog');
+      const ids = new Set<string>();
+      models = data.models.map((model: Model) => {
+        if (!model || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(model.id) || ids.has(model.id) || typeof model.name !== 'string' || !model.name.trim() || !localAsset(model.glb, 'models', '.glb') || !localAsset(model.preview, 'previews', '.png')) throw new Error('Invalid model');
+        ids.add(model.id);
+        return { ...model, description: typeof model.description === 'string' ? model.description : '' };
+      });
+        shuffleModels();
+        drawList();
+        route();
+        catalogStatus.hidden = true;
+        return;
+      } catch {
+        if (attempt === 0) await new Promise(resolve => setTimeout(resolve, 1000));
+      }
+    }
+    catalogStatus.textContent = '목록을 갱신하지 못해 기본 모델을 표시합니다.';
+    catalogStatus.hidden = false;
+  }
+  rotate.addEventListener('click', () => {
+    autoRotate = !autoRotate;
+    rotate.setAttribute('aria-pressed', String(autoRotate));
+    rotateLabel.textContent = autoRotate ? '회전 멈추기' : '자동 회전';
+    viewport.firstElementChild?.toggleAttribute('auto-rotate', autoRotate);
+  });
+  reset.addEventListener('click', () => {
+    const model = viewport.firstElementChild as ModelViewer | null;
+    if (!model) return;
+    model.cameraOrbit = '0deg 75deg 105%';
+    model.resetTurntableRotation();
+    model.jumpCameraToGoal();
+    announcement.textContent = '처음 시점으로 돌아왔습니다.';
+  });
+  const isExpanded = () => document.fullscreenElement === stage || stage.classList.contains('expanded');
+  function updateFullscreen() {
+    const label = isExpanded() ? '전체 화면 닫기' : '전체 화면';
+    fullscreen.setAttribute('aria-label', label);
+    fullscreen.title = label;
+    fullscreen.setAttribute('aria-pressed', String(isExpanded()));
+  }
+  function setExpanded(expanded: boolean) {
+    stage.classList.toggle('expanded', expanded);
+    document.documentElement.classList.toggle('model-expanded', expanded);
+    if (expanded) fullscreen.focus();
+    updateFullscreen();
+  }
+  fullscreen.addEventListener('click', async () => {
+    if (document.fullscreenElement === stage) await document.exitFullscreen().catch(() => {});
+    else if (isExpanded()) setExpanded(false);
+    else {
+      try { await stage.requestFullscreen(); }
+      catch { setExpanded(true); }
+    }
+  });
+  document.addEventListener('fullscreenchange', updateFullscreen);
+  document.addEventListener('keydown', event => {
+    if (!stage.classList.contains('expanded')) return;
+    if (event.key === 'Escape') { setExpanded(false); fullscreen.focus(); }
+    if (event.key === 'Tab') {
+      const buttons = [...stage.querySelectorAll<HTMLButtonElement>('button:not(:disabled):not([hidden])')];
+      const first = buttons[0], last = buttons[buttons.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    }
+  });
+  const prevBtn = gallery.querySelector<HTMLButtonElement>('#prev-model');
+  const nextBtn = gallery.querySelector<HTMLButtonElement>('#next-model');
+  function stepModel(delta: number) {
+    if (!selected) return;
+    const i = models.findIndex(model => model.id === selected!.id);
+    if (i < 0) return;
+    const target = models[(i + delta + models.length) % models.length];
+    const href = modelHref(target.id);
+    if (location.href !== new URL(href, location.href).href) history.pushState(null, '', href);
+    route(true);
+  }
+  prevBtn?.addEventListener('click', () => stepModel(-1));
+  nextBtn?.addEventListener('click', () => stepModel(1));
+  shuffleModels();
+  drawList();
+  route();
+  void loadCatalog();
+</script>
+<style>
+  .model-gallery { max-width: 1360px; padding-block: 28px 64px; }
+  h1, h2, h3, p { margin: 0; }
+  .layout-previews { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; font-size: 13px; color: var(--muted); }
+  .previews-label { font-weight: 600; }
+  .preview-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 24px; font-size: 14px; color: var(--ink-2); }
+  .preview-nav-label { font-size: 13px; font-weight: 600; color: var(--muted); }
+  .pill-group { display: inline-flex; align-items: center; gap: 2px; padding: 6px; border-radius: 999px; background: var(--surface); }
+  .pill-group button, .pill-group a { display: inline-flex; align-items: center; justify-content: center; min-height: 32px; padding: 8px 14px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; text-decoration: none; }
+  .pill-group button[aria-pressed='true'], .pill-group a[aria-current='page'] { background: var(--bg); color: var(--accent); box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+  .badge { display: inline-flex; align-items: center; min-height: 24px; padding: 4px 12px; border-radius: 999px; background: var(--surface); color: var(--ink-2); font-size: 13px; font-weight: 500; line-height: 1.4; }
+  .btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 0 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; text-decoration: none; }
+  .btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 0 20px; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent); color: var(--bg); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; text-decoration: none; }
+  .btn-secondary:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .btn-primary:hover { background: color-mix(in srgb, var(--accent) 88%, var(--ink)); border-color: color-mix(in srgb, var(--accent) 88%, var(--ink)); }
+  .btn-primary:active { background: color-mix(in srgb, var(--accent) 80%, var(--ink)); }
+  .icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; cursor: pointer; flex-shrink: 0; }
+  .icon-btn:hover { background: var(--surface); }
+  button:disabled { opacity: .5; cursor: default; }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .detail-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+  .layout-switcher { display: flex; align-items: center; gap: 8px; }
+  .switcher-label { font-size: 12px; font-weight: 600; color: var(--muted); }
+  .model-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: start; }
+  .model-detail, .model-library { min-width: 0; }
+  .viewer { position: relative; scroll-margin-top: 88px; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+  .viewport { position: absolute; inset: 0 0 62px; }
+  .viewport :global(model-viewer) { display: block; width: 100%; height: 100%; --progress-bar-color: var(--accent); --progress-bar-height: 3px; }
+  .viewer-status { position: absolute; inset: 16px 20px 78px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; color: var(--ink-2); font-size: 14px; text-align: center; }
+  .viewer-controls { position: absolute; left: 16px; right: 16px; bottom: 12px; display: flex; justify-content: space-between; gap: 8px; }
+  .secondary-controls { display: flex; gap: 8px; }
+  #auto-rotate[aria-pressed='true'] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .model-summary { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-block: 20px; border-bottom: 1px solid var(--line); }
+  .summary-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+  .stepper { display: flex; gap: 8px; }
+  .step-btn { padding: 0 12px; }
+  #model-title { font-size: 17px; font-weight: 700; line-height: 1.5; letter-spacing: -.03em; }
+  .publisher { margin-top: 6px; }
+  .model-description { margin-top: 20px; padding: 24px; border-radius: 12px; background: var(--surface); font-size: 14px; color: var(--ink-2); line-height: 1.6; }
+  .file-details { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; font-size: 12px; font-weight: 500; }
+  .file-details div { display: flex; align-items: center; gap: 8px; }
+  dt { color: var(--ink-2); } dd { margin: 0; padding: 4px 12px; border-radius: 999px; background: var(--bg); color: var(--ink); font-size: 13px; font-weight: 500; }
+  .interaction-guide { margin-top: 16px; padding: 16px 24px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
+  .interaction-guide h3 { margin-bottom: 6px; font-size: 12px; font-weight: 600; }
+  .interaction-guide p { color: var(--ink-2); font-size: 12px; line-height: 1.6; }
+  .library-heading { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 16px; }
+  .library-heading h2 { font-size: 17px; line-height: 1.5; font-weight: 700; letter-spacing: -.03em; }
+  #catalog-status { margin-bottom: 16px; color: var(--ink-2); font-size: 14px; }
+  .model-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 16px; row-gap: 20px; padding: 0; margin: 0; list-style: none; }
+  .model-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 8px; border: 1px solid transparent; border-radius: 12px; text-decoration: none; color: var(--ink); }
+  .model-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); transition: filter .15s; }
+  .model-card:hover img, .model-card:focus-visible img { filter: brightness(.85); }
+  .model-card:hover .model-name { color: var(--accent); }
+  .model-name { font-size: 14px; font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
+  .model-date { color: var(--muted); font-size: 12px; font-weight: 500; }
+  [hidden] { display: none !important; }
+  .viewer:fullscreen, .viewer.expanded { width: 100%; height: 100%; aspect-ratio: auto; border: 0; border-radius: 0; }
+  .viewer.expanded { position: fixed; inset: 0; z-index: 100; }
+  .viewer:fullscreen .viewer-controls, .viewer.expanded .viewer-controls { bottom: max(16px, env(safe-area-inset-bottom)); }
+  :global(html.model-expanded) { overflow: hidden; }
+  @media (max-width: 600px) {
+    .model-gallery { padding: 20px 20px 40px; }
+    .viewer { aspect-ratio: 1 / 1; }
+    .viewer-controls { left: 12px; right: 12px; bottom: 12px; }
+    .model-summary { gap: 12px; padding-block: 16px; }
+    .model-description { padding: 16px; }
+    .interaction-guide { padding: 12px 16px; }
+    .model-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 12px; row-gap: 20px; }
+    .btn-primary, .btn-secondary { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .model-card img { transition: none; } }
+
+  .model-card[aria-current='true'] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+  .layout-a .model-layout { grid-template-columns: minmax(0, 1fr) 280px; gap: 24px; }
+  .layout-a .model-list { grid-template-columns: minmax(0, 1fr); row-gap: 12px; }
+  .layout-a .model-card { flex-direction: row; align-items: center; gap: 12px; }
+  .layout-a .model-card img { width: 88px; height: 66px; border-radius: 8px; flex-shrink: 0; }
+  .layout-b .model-layout { gap: 28px; }
+  .layout-b .viewer { aspect-ratio: 2 / 1; }
+  .layout-b .viewer:not(:fullscreen):not(.expanded) { max-height: 62dvh; max-width: calc(62dvh * 2); margin-inline: auto; }
+  /* Align the side list with the viewer below the main page's toolbar. */
+  .list-first.layout-a .model-library { padding-top: 60px; }
+  @media (min-width: 601px) and (max-width: 950px) {
+    .list-first:not(.layout-a):not(.layout-b) .model-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 900px) {
+    .layout-a .model-layout { grid-template-columns: minmax(0, 1fr); }
+    .layout-a .model-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .list-first.layout-a .model-library { padding-top: 0; }
+  }
+  @media (max-width: 600px) {
+    .layout-a .model-list { grid-template-columns: minmax(0, 1fr); }
+    .layout-b .viewer { aspect-ratio: 1 / 1; }
+    .layout-a .model-card, .layout-b .model-card { padding: 6px; }
+  }
+</style>

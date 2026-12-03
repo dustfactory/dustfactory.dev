@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko" data-brand="toss"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;unsafe-inline&#39;; style-src &#39;unsafe-inline&#39;; img-src data: blob:; media-src data: blob:; font-src data:; connect-src &#39;none&#39;; form-action &#39;none&#39;; base-uri &#39;none&#39;; object-src &#39;none&#39;"><title>디자인 판단 실습 · 오류에서 바로 복구</title>
+<style>:root{color-scheme:light;--demo-ink:#172136;--demo-text:#435169;--demo-line:#c8d2e1;--demo-accent:#1e5cdf;--demo-soft:#eaf1ff;font:14px/1.45 system-ui,-apple-system,"Noto Sans KR",sans-serif;color:var(--demo-ink);background:#f7f8fb}
+:root[data-brand=apple]{--demo-accent:#1760dc}
+:root[data-brand=cal]{--demo-accent:#232632;--demo-soft:#e9eaf0}
+*{box-sizing:border-box}
+html{margin:0;min-width:0}
+body{margin:0;padding:16px;overflow-wrap:anywhere}
+main{max-width:550px;margin-inline:auto;min-height:108px}
+a{color:var(--demo-accent);text-underline-offset:.15em}
+button,input,select,textarea{font:inherit;max-width:100%;color:inherit}
+input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea{border:1px solid var(--demo-line);border-radius:8px;padding:7px;background:#fff}
+button{cursor:pointer;border:1px solid var(--demo-line);padding:7px 10px;background:#fff;border-radius:8px}
+button:disabled{cursor:not-allowed;opacity:.55}
+:focus-visible{outline:3px solid var(--demo-accent);outline-offset:2px}
+svg,img{max-width:100%}
+h1,h2,h3,p{margin-top:0}p:last-child{margin-bottom:0}
+:where(dialog){max-width:calc(100% - 22px);border:1px solid var(--demo-line);border-radius:12px;padding:16px}
+::backdrop{background:#2028415c}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+#demo label{font-weight:750}.line{display:flex;gap:6px;flex-wrap:wrap;margin-block:6px}.line input{flex:1 1 80px;width:0;min-width:74px}.line button{color:white;background:#1b4abf;border-color:#1b4abf}input[aria-invalid=true]{border:2px solid #ab163b!important}#msg.bad{color:#a21635}#msg.good{color:#116744}</style>
+</head><body><main>
+
+ <form id="demo" novalidate><label for="day">방문 날짜 (이번 달 1~28일)</label><div class="line"><input id="day" inputmode="numeric" aria-describedby="msg" autocomplete="off" placeholder="예: 12"><button type="submit">방문 날짜 확인</button></div><p id="msg" role="status">예: 12일이면 12만 입력하세요.</p></form>
+</main>
+<script>const form=document.querySelector('#demo'),day=document.querySelector('#day'),msg=document.querySelector('#msg');form.addEventListener('submit',e=>{e.preventDefault();const value=day.value.trim();const valid=/^[1-9][0-9]?$/.test(value)&&Number(value)<=28;day.setAttribute('aria-invalid',String(!valid));msg.className=valid?'good':'bad';msg.textContent=valid?'이번 달 '+value+'일을 선택했어요.':'1부터 28 사이의 날짜를 숫자로 입력해 주세요.';if(!valid)day.focus();});</script>
+
+</body></html>

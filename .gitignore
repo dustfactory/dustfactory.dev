@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.env
+public/wallpaper-files/
+public/3d/
+public/videos/
+.asset-link-dist/
+.astro-release.*/
+.wallpaper-release.*/
+.astro-dist-release.lock

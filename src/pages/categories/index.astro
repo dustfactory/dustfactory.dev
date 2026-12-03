@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import CategoryNav from '../../components/CategoryNav.astro';
+import PostList from '../../components/PostList.astro';
+import { getPosts } from '../../lib/posts';
+const posts = await getPosts();
+---
+<Base title="전체 글" description="IT 사용법, 개발·서버, 생활, 경제·주식, AI 뉴스, 보안 뉴스, 자산 뉴스와 일상 기록을 카테고리별로 읽어보세요.">
+  <header class="wrap page-head"><h1 class="page-title">전체 글</h1><p class="category-description">관심 있는 주제로 골라 읽어보세요.</p></header>
+  <section class="wrap section"><CategoryNav posts={posts} /><h2 class="eyebrow">전체 {posts.length}편</h2><PostList posts={posts} /></section>
+</Base>

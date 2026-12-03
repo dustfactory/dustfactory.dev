@@ -1,0 +1,3332 @@
+[
+  {
+    "id": "app-ui-001-dashboard-ledgerline-web",
+    "title": "Ledgerline",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Overview",
+      "모던 라이트",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Ledgerline — Operations pulse (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-001-dashboard-ledgerline-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-001-dashboard-ledgerline-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-002-shop-stillroom-iphone",
+    "title": "Stillroom",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Collection",
+      "크림 에디토리얼",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "Stillroom — Objects for slower days (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-002-shop-stillroom-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-002-shop-stillroom-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-003-finance-penny-atlas-android",
+    "title": "Penny Atlas",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Balance",
+      "나이트 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Penny Atlas — Your money at a glance (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-003-finance-penny-atlas-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-003-finance-penny-atlas-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-004-health-morrow-move-iphone",
+    "title": "Morrow Move",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Activity",
+      "글래스",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Morrow Move — Your movement today (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-004-health-morrow-move-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-004-health-morrow-move-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-005-music-room-tone-android",
+    "title": "Room Tone",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Player",
+      "네온 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Room Tone — A softer frequency (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-005-music-room-tone-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-005-music-room-tone-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-006-social-common-day-iphone",
+    "title": "Common Day",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Feed",
+      "뉴브루탈",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Common Day — Your neighborhood (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-006-social-common-day-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-006-social-common-day-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-007-settings-switchyard-web",
+    "title": "Switchyard",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Settings",
+      "미니멀 잉크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Switchyard — Workspace preferences (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-007-settings-switchyard-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-007-settings-switchyard-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-008-onboarding-bramble-path-iphone",
+    "title": "Bramble Path",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Welcome",
+      "소프트 파스텔",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Bramble Path — Make space for focus (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-008-onboarding-bramble-path-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-008-onboarding-bramble-path-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-009-planner-quiet-hours-web",
+    "title": "Quiet Hours",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Calendar",
+      "테크니컬 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Quiet Hours — Your week, in focus (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-009-planner-quiet-hours-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-009-planner-quiet-hours-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-010-travel-salt-atlas-web",
+    "title": "Salt Atlas",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Itinerary",
+      "블루프린트",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Salt Atlas — Plan a coastal escape (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-010-travel-salt-atlas-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-010-travel-salt-atlas-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-011-dashboard-springleaf-web",
+    "title": "Springleaf",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Report",
+      "글래스",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Springleaf — Inventory monitor (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-011-dashboard-springleaf-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-011-dashboard-springleaf-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-012-shop-field-supply-android",
+    "title": "Field Supply",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Product",
+      "네온 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Field Supply — Gear for the trail (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-012-shop-field-supply-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-012-shop-field-supply-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-013-finance-tide-ledger-iphone",
+    "title": "Tide Ledger",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Savings",
+      "뉴브루탈",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Tide Ledger — Savings pockets (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-013-finance-tide-ledger-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-013-finance-tide-ledger-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-014-health-elm-breath-android",
+    "title": "Elm Breath",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Session",
+      "미니멀 잉크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Elm Breath — Breathing routine (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-014-health-elm-breath-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-014-health-elm-breath-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-015-music-hush-tape-iphone",
+    "title": "Hush Tape",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Station",
+      "소프트 파스텔",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Hush Tape — Late-night textures (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-015-music-hush-tape-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-015-music-hush-tape-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-016-social-clove-post-android",
+    "title": "Clove Post",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Profile",
+      "테크니컬 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Clove Post — Meet the makers (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-016-social-clove-post-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-016-social-clove-post-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-017-settings-signal-loom-web",
+    "title": "Signal Loom",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Notifications",
+      "블루프린트",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Signal Loom — Notification settings (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-017-settings-signal-loom-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-017-settings-signal-loom-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-018-onboarding-open-meadow-android",
+    "title": "Open Meadow",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Topics",
+      "모던 라이트",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Open Meadow — Build a reading habit (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-018-onboarding-open-meadow-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-018-onboarding-open-meadow-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-019-planner-juniper-desk-web",
+    "title": "Juniper Desk",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Day view",
+      "크림 에디토리얼",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "Juniper Desk — Studio calendar (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-019-planner-juniper-desk-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-019-planner-juniper-desk-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-020-travel-rain-atlas-web",
+    "title": "Rain Atlas",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Trail detail",
+      "나이트 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Rain Atlas — A weekend in the hills (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-020-travel-rain-atlas-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-020-travel-rain-atlas-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-021-dashboard-blue-current-web",
+    "title": "Blue Current",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Detail",
+      "미니멀 잉크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Blue Current — Water network (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-021-dashboard-blue-current-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-021-dashboard-blue-current-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-022-shop-glass-orchard-iphone",
+    "title": "Glass Orchard",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Cart",
+      "소프트 파스텔",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Glass Orchard — Studio lighting (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-022-shop-glass-orchard-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-022-shop-glass-orchard-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-023-finance-knot-budget-android",
+    "title": "Knot Budget",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Detail",
+      "테크니컬 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Knot Budget — Monthly spending (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-023-finance-knot-budget-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-023-finance-knot-budget-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-024-health-restfield-iphone",
+    "title": "Restfield",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Sleep detail",
+      "블루프린트",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Restfield — Sleep insights (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-024-health-restfield-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-024-health-restfield-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-025-music-sundial-fm-android",
+    "title": "Sundial FM",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Queue",
+      "모던 라이트",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Sundial FM — The Sunday set (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-025-music-sundial-fm-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-025-music-sundial-fm-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-026-social-lantern-loop-iphone",
+    "title": "Lantern Loop",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Photo detail",
+      "크림 에디토리얼",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "Lantern Loop — Photo walking club (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-026-social-lantern-loop-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-026-social-lantern-loop-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-027-settings-fable-desk-web",
+    "title": "Fable Desk",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Privacy",
+      "나이트 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Fable Desk — Access and privacy (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-027-settings-fable-desk-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-027-settings-fable-desk-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-028-onboarding-wisp-studio-iphone",
+    "title": "Wisp Studio",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Project setup",
+      "글래스",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Wisp Studio — Start with a blank page (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-028-onboarding-wisp-studio-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-028-onboarding-wisp-studio-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-029-planner-wave-table-web",
+    "title": "Wave Table",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Timetable",
+      "네온 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Wave Table — Class timetable (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-029-planner-wave-table-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-029-planner-wave-table-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-030-travel-wander-desk-web",
+    "title": "Wander Desk",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Map",
+      "뉴브루탈",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Wander Desk — Museum afternoon (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-030-travel-wander-desk-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-030-travel-wander-desk-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-031-dashboard-kilnworks-web",
+    "title": "Kilnworks",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Alerts",
+      "블루프린트",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Kilnworks — Energy overview (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-031-dashboard-kilnworks-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-031-dashboard-kilnworks-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-032-shop-porch-notes-android",
+    "title": "Porch Notes",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Checkout",
+      "모던 라이트",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Porch Notes — Everyday stationery (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-032-shop-porch-notes-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-032-shop-porch-notes-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-033-finance-daybreak-pay-iphone",
+    "title": "Daybreak Pay",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Activity",
+      "크림 에디토리얼",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "Daybreak Pay — Payment activity (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-033-finance-daybreak-pay-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-033-finance-daybreak-pay-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-034-health-daywell-android",
+    "title": "Daywell",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Log",
+      "나이트 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Daywell — Hydration planner (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-034-health-daywell-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-034-health-daywell-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-035-music-echo-index-iphone",
+    "title": "Echo Index",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Album",
+      "글래스",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Echo Index — Your local records (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-035-music-echo-index-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-035-music-echo-index-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-036-social-woven-table-android",
+    "title": "Woven Table",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Compose",
+      "네온 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Woven Table — Plant exchange (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-036-social-woven-table-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-036-social-woven-table-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-037-settings-drift-console-web",
+    "title": "Drift Console",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Locale",
+      "뉴브루탈",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Drift Console — Language and time (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-037-settings-drift-console-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-037-settings-drift-console-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-038-onboarding-waffle-club-android",
+    "title": "Waffle Club",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Recipe selection",
+      "미니멀 잉크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Waffle Club — Cook your first meal (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-038-onboarding-waffle-club-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-038-onboarding-waffle-club-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-039-planner-cinder-board-web",
+    "title": "Cinder Board",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Sprint board",
+      "소프트 파스텔",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Cinder Board — Sprint schedule (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-039-planner-cinder-board-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-039-planner-cinder-board-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-040-travel-dove-passage-web",
+    "title": "Dove Passage",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Ferry plan",
+      "테크니컬 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Dove Passage — Island day trip (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-040-travel-dove-passage-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-040-travel-dove-passage-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-041-dashboard-paper-kite-web",
+    "title": "Paper Kite",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Search",
+      "나이트 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Paper Kite — Audience growth (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-041-dashboard-paper-kite-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-041-dashboard-paper-kite-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-042-shop-threadwell-iphone",
+    "title": "Threadwell",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Search",
+      "글래스",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Threadwell — Layers for winter (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-042-shop-threadwell-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-042-shop-threadwell-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-043-finance-harbor-fund-android",
+    "title": "Harbor Fund",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Goals",
+      "네온 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Harbor Fund — Savings timeline (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-043-finance-harbor-fund-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-043-finance-harbor-fund-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-044-health-stridelab-iphone",
+    "title": "Stridelab",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Recovery",
+      "뉴브루탈",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Stridelab — Run recovery (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-044-health-stridelab-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-044-health-stridelab-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-045-music-cedar-loop-android",
+    "title": "Cedar Loop",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Artist",
+      "미니멀 잉크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Cedar Loop — Acoustic sessions (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-045-music-cedar-loop-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-045-music-cedar-loop-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-046-social-byline-garden-iphone",
+    "title": "Byline Garden",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Topic",
+      "소프트 파스텔",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Byline Garden — Reading circle (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-046-social-byline-garden-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-046-social-byline-garden-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-047-settings-pine-relay-web",
+    "title": "Pine Relay",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Backup",
+      "테크니컬 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Pine Relay — Backup preferences (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-047-settings-pine-relay-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-047-settings-pine-relay-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-048-onboarding-transit-nest-iphone",
+    "title": "Transit Nest",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Route setup",
+      "블루프린트",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Transit Nest — Find a calmer commute (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-048-onboarding-transit-nest-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-048-onboarding-transit-nest-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-049-planner-sunroom-web",
+    "title": "Sunroom",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Reminders",
+      "모던 라이트",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Sunroom — Family week (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-049-planner-sunroom-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-049-planner-sunroom-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-050-travel-open-dunes-web",
+    "title": "Open Dunes",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Camp detail",
+      "크림 에디토리얼",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "Open Dunes — Desert stargazing (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-050-travel-open-dunes-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-050-travel-open-dunes-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-051-dashboard-civic-lens-web",
+    "title": "Civic Lens",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Preferences",
+      "뉴브루탈",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Civic Lens — Service response (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-051-dashboard-civic-lens-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-051-dashboard-civic-lens-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-052-shop-little-alloy-android",
+    "title": "Little Alloy",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Orders",
+      "미니멀 잉크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Little Alloy — Jewelry essentials (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-052-shop-little-alloy-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-052-shop-little-alloy-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-053-finance-paper-reserve-iphone",
+    "title": "Paper Reserve",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Budget",
+      "소프트 파스텔",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Paper Reserve — Travel budget (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-053-finance-paper-reserve-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-053-finance-paper-reserve-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-054-health-quiet-mile-android",
+    "title": "Quiet Mile",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Goals",
+      "테크니컬 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Quiet Mile — Walking goals (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-054-health-quiet-mile-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-054-health-quiet-mile-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-055-music-plum-static-iphone",
+    "title": "Plum Static",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Playlist",
+      "블루프린트",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Plum Static — Warm-up tracks (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-055-music-plum-static-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-055-music-plum-static-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-056-social-brush-lane-android",
+    "title": "Brush Lane",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Gallery",
+      "모던 라이트",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Brush Lane — Sketch club (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-056-social-brush-lane-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-056-social-brush-lane-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-057-settings-sightwell-web",
+    "title": "Sightwell",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Accessibility",
+      "크림 에디토리얼",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "Sightwell — Accessibility options (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-057-settings-sightwell-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-057-settings-sightwell-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-058-onboarding-lilt-lessons-android",
+    "title": "Lilt Lessons",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Language selection",
+      "나이트 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Lilt Lessons — A language in small steps (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-058-onboarding-lilt-lessons-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-058-onboarding-lilt-lessons-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-059-planner-tangent-web",
+    "title": "Tangent",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Agenda",
+      "글래스",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Tangent — Conference agenda (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-059-planner-tangent-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-059-planner-tangent-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-060-travel-brick-compass-web",
+    "title": "Brick Compass",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Walking route",
+      "네온 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Brick Compass — Architecture walk (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-060-travel-brick-compass-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-060-travel-brick-compass-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-061-dashboard-relay-desk-web",
+    "title": "Relay Desk",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Login",
+      "테크니컬 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Relay Desk — Delivery control (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-061-dashboard-relay-desk-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-061-dashboard-relay-desk-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-062-shop-dune-pantry-iphone",
+    "title": "Dune Pantry",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Login",
+      "블루프린트",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Dune Pantry — Pantry favorites (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-062-shop-dune-pantry-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-062-shop-dune-pantry-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-063-finance-margin-jar-android",
+    "title": "Margin Jar",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Transfer",
+      "모던 라이트",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Margin Jar — Shared expenses (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-063-finance-margin-jar-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-063-finance-margin-jar-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-064-health-lumen-stretch-iphone",
+    "title": "Lumen Stretch",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Plan",
+      "크림 에디토리얼",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "Lumen Stretch — Mobility sessions (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-064-health-lumen-stretch-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-064-health-lumen-stretch-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-065-music-low-orbit-android",
+    "title": "Low Orbit",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Search",
+      "나이트 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Low Orbit — Instrumental focus (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-065-music-low-orbit-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-065-music-low-orbit-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-066-social-sidewalk-radio-iphone",
+    "title": "Sidewalk Radio",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Search",
+      "글래스",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Sidewalk Radio — Community talks (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-066-social-sidewalk-radio-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-066-social-sidewalk-radio-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-067-settings-fold-account-web",
+    "title": "Fold Account",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Devices",
+      "네온 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Fold Account — Session management (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-067-settings-fold-account-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-067-settings-fold-account-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-068-onboarding-clover-count-iphone",
+    "title": "Clover Count",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Goal setup",
+      "뉴브루탈",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Clover Count — Give every goal a home (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-068-onboarding-clover-count-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-068-onboarding-clover-count-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-069-planner-patchwork-web",
+    "title": "Patchwork",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Shift list",
+      "미니멀 잉크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Patchwork — Volunteer shifts (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-069-planner-patchwork-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-069-planner-patchwork-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-070-travel-talus-trip-web",
+    "title": "Talus Trip",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Rail comparison",
+      "소프트 파스텔",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Talus Trip — Mountain rail weekend (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-070-travel-talus-trip-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-070-travel-talus-trip-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-071-dashboard-north-grid-web",
+    "title": "North Grid",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Timeline",
+      "크림 에디토리얼",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "North Grid — Capacity planner (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-071-dashboard-north-grid-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-071-dashboard-north-grid-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-072-shop-common-stem-android",
+    "title": "Common Stem",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Favorites",
+      "나이트 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Common Stem — Flowers in season (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-072-shop-common-stem-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-072-shop-common-stem-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-073-finance-calm-receipt-iphone",
+    "title": "Calm Receipt",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Rewards",
+      "글래스",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Calm Receipt — Cashback summary (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-073-finance-calm-receipt-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-073-finance-calm-receipt-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-074-health-moss-habit-android",
+    "title": "Moss Habit",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Check-in",
+      "네온 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Moss Habit — Daily habit check (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-074-health-moss-habit-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-074-health-moss-habit-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-075-music-cassette-bay-iphone",
+    "title": "Cassette Bay",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Library",
+      "뉴브루탈",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Cassette Bay — Street recordings (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-075-music-cassette-bay-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-075-music-cassette-bay-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-076-social-tiny-plate-android",
+    "title": "Tiny Plate",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Recipe detail",
+      "미니멀 잉크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Tiny Plate — Cooking together (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-076-social-tiny-plate-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-076-social-tiny-plate-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-077-settings-seaboard-web",
+    "title": "Seaboard",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Integrations",
+      "소프트 파스텔",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Seaboard — Connected services (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-077-settings-seaboard-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-077-settings-seaboard-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-078-onboarding-fern-field-android",
+    "title": "Fern Field",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Garden setup",
+      "테크니컬 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Fern Field — Plan your first garden (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-078-onboarding-fern-field-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-078-onboarding-fern-field-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-079-planner-maple-time-web",
+    "title": "Maple Time",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Study plan",
+      "블루프린트",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Maple Time — Study calendar (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-079-planner-maple-time-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-079-planner-maple-time-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-080-travel-harbor-wren-web",
+    "title": "Harbor Wren",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Market list",
+      "모던 라이트",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Harbor Wren — Old town markets (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-080-travel-harbor-wren-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-080-travel-harbor-wren-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-081-dashboard-dockspan-web",
+    "title": "Dockspan",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Setup",
+      "네온 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Dockspan — Warehouse signals (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-081-dashboard-dockspan-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-081-dashboard-dockspan-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-082-shop-rivulet-iphone",
+    "title": "Rivulet",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Delivery",
+      "뉴브루탈",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Rivulet — Rain-ready gear (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-082-shop-rivulet-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-082-shop-rivulet-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-083-finance-lark-vault-android",
+    "title": "Lark Vault",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Bills",
+      "미니멀 잉크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Lark Vault — Recurring bills (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-083-finance-lark-vault-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-083-finance-lark-vault-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-084-health-pulse-grove-iphone",
+    "title": "Pulse Grove",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Progress",
+      "소프트 파스텔",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Pulse Grove — Training readiness (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-084-health-pulse-grove-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-084-health-pulse-grove-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-085-music-aster-phase-android",
+    "title": "Aster Phase",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Player",
+      "테크니컬 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Aster Phase — Velocity radio (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-085-music-aster-phase-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-085-music-aster-phase-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-086-social-trail-thread-iphone",
+    "title": "Trail Thread",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Map detail",
+      "블루프린트",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Trail Thread — Hiking notes (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-086-social-trail-thread-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-086-social-trail-thread-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-087-settings-copper-panel-web",
+    "title": "Copper Panel",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Theme",
+      "모던 라이트",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Copper Panel — Appearance settings (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-087-settings-copper-panel-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-087-settings-copper-panel-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-088-onboarding-star-compass-iphone",
+    "title": "Star Compass",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Location",
+      "크림 에디토리얼",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "Star Compass — Learn your night sky (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-088-onboarding-star-compass-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-088-onboarding-star-compass-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-089-planner-hawthorn-web",
+    "title": "Hawthorn",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Task detail",
+      "나이트 다크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Hawthorn — Garden tasks (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-089-planner-hawthorn-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-089-planner-hawthorn-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-090-travel-dawn-ferry-web",
+    "title": "Dawn Ferry",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Cycling map",
+      "글래스",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Dawn Ferry — Lakeside cycling (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-090-travel-dawn-ferry-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-090-travel-dawn-ferry-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-091-dashboard-piquant-web",
+    "title": "Piquant",
+    "category": "App UI",
+    "tags": [
+      "대시보드",
+      "Activity",
+      "소프트 파스텔",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "소프트 파스텔",
+    "alt": "Piquant — Restaurant summary (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-091-dashboard-piquant-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-091-dashboard-piquant-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-092-shop-form-shelf-android",
+    "title": "Form Shelf",
+    "category": "App UI",
+    "tags": [
+      "쇼핑",
+      "Profile",
+      "테크니컬 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "테크니컬 다크",
+    "alt": "Form Shelf — Small space furniture (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-092-shop-form-shelf-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-092-shop-form-shelf-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-093-finance-open-nickel-iphone",
+    "title": "Open Nickel",
+    "category": "App UI",
+    "tags": [
+      "핀테크",
+      "Card settings",
+      "블루프린트",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "블루프린트",
+    "alt": "Open Nickel — Card controls (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-093-finance-open-nickel-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-093-finance-open-nickel-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-094-health-willow-rest-android",
+    "title": "Willow Rest",
+    "category": "App UI",
+    "tags": [
+      "헬스",
+      "Profile",
+      "모던 라이트",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "모던 라이트",
+    "alt": "Willow Rest — Mindful break (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-094-health-willow-rest-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-094-health-willow-rest-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-095-music-quiet-transmit-iphone",
+    "title": "Quiet Transmit",
+    "category": "App UI",
+    "tags": [
+      "음악",
+      "Mix detail",
+      "크림 에디토리얼",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "크림 에디토리얼",
+    "alt": "Quiet Transmit — Slow morning mix (iPhone, 1179 × 2556)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-095-music-quiet-transmit-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-095-music-quiet-transmit-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-096-social-paper-porch-android",
+    "title": "Paper Porch",
+    "category": "App UI",
+    "tags": [
+      "SNS",
+      "Event detail",
+      "나이트 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "나이트 다크",
+    "alt": "Paper Porch — Local events (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-096-social-paper-porch-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-096-social-paper-porch-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-097-settings-caret-space-web",
+    "title": "Caret Space",
+    "category": "App UI",
+    "tags": [
+      "설정",
+      "Shortcuts",
+      "글래스",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "글래스",
+    "alt": "Caret Space — Keyboard shortcuts (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-097-settings-caret-space-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-097-settings-caret-space-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-098-onboarding-parcel-pal-android",
+    "title": "Parcel Pal",
+    "category": "App UI",
+    "tags": [
+      "온보딩",
+      "Parcel setup",
+      "네온 다크",
+      "Android",
+      "앱 UI 시안"
+    ],
+    "style": "네온 다크",
+    "alt": "Parcel Pal — Track your first delivery (Android, 1236 × 2745)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 Android 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "Android",
+        "width": 1236,
+        "height": 2745,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-098-onboarding-parcel-pal-android-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-098-onboarding-parcel-pal-android-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-099-planner-slate-room-web",
+    "title": "Slate Room",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Review",
+      "뉴브루탈",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "뉴브루탈",
+    "alt": "Slate Room — Edit schedule (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-099-planner-slate-room-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-099-planner-slate-room-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-100-travel-mile-letters-web",
+    "title": "Mile Letters",
+    "category": "App UI",
+    "tags": [
+      "여행",
+      "Saved cafes",
+      "미니멀 잉크",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "미니멀 잉크",
+    "alt": "Mile Letters — Cafe crawl guide (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-100-travel-mile-letters-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-100-travel-mile-letters-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-101-planner-shelfday-web",
+    "title": "Shelfday",
+    "category": "App UI",
+    "tags": [
+      "일정",
+      "Pickup booking",
+      "에디토리얼",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "에디토리얼",
+    "alt": "Shelfday — 예약 도서 수령 시간 선택 (웹, 1440 × 900)",
+    "date": "2026-11-30",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-101-planner-shelfday-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-101-planner-shelfday-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-102-gyeol-museum-iphone",
+    "title": "결 박물관",
+    "category": "App UI",
+    "tags": [
+      "문화",
+      "전시 해설",
+      "HTML 시안",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "결 박물관 — 상설전 해설 (iPhone, 1179 × 2556)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-102-gyeol-museum-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-102-gyeol-museum-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-103-gyeot-bike-iphone",
+    "title": "곁바퀴",
+    "category": "App UI",
+    "tags": [
+      "모빌리티",
+      "지도",
+      "HTML 시안",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "곁바퀴 — 하천 대여소 지도 (iPhone, 1179 × 2556)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-103-gyeot-bike-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-103-gyeot-bike-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-104-bamtum-sky-iphone",
+    "title": "밤틈",
+    "category": "App UI",
+    "tags": [
+      "날씨",
+      "예보",
+      "HTML 시안",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "밤틈 — 관측 예보 (iPhone, 1179 × 2556)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-104-bamtum-sky-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-104-bamtum-sky-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-105-gamgwang-film-iphone",
+    "title": "감광",
+    "category": "App UI",
+    "tags": [
+      "사진",
+      "기록",
+      "HTML 시안",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "감광 — 필름 기록 (iPhone, 1179 × 2556)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-105-gamgwang-film-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-105-gamgwang-film-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-106-seoga-library-iphone",
+    "title": "서가온",
+    "category": "App UI",
+    "tags": [
+      "도서",
+      "예약",
+      "HTML 시안",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "서가온 — 예약 도서 (iPhone, 1179 × 2556)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-106-seoga-library-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-106-seoga-library-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-107-haru-power-iphone",
+    "title": "하루전력",
+    "category": "App UI",
+    "tags": [
+      "에너지",
+      "대시보드",
+      "HTML 시안",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "하루전력 — 집 전력 (iPhone, 1179 × 2556)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-107-haru-power-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-107-haru-power-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-108-sentence-lab-iphone",
+    "title": "문장소리",
+    "category": "App UI",
+    "tags": [
+      "학습",
+      "연습",
+      "HTML 시안",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "문장소리 — 맞춤법 연습 (iPhone, 1179 × 2556)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-108-sentence-lab-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-108-sentence-lab-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-109-greenhouse-notes-iphone",
+    "title": "온실 수첩",
+    "category": "App UI",
+    "tags": [
+      "식물",
+      "노트",
+      "HTML 시안",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "온실 수첩 — 이번 주 관찰 (iPhone, 1179 × 2556)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 iPhone 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-109-greenhouse-notes-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-109-greenhouse-notes-iphone-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-110-haeul-council-web",
+    "title": "해울시의회",
+    "category": "App UI",
+    "tags": [
+      "공공",
+      "검색",
+      "HTML 시안",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "해울시의회 — 의정 기록실 (웹, 1440 × 900)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-110-haeul-council-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-110-haeul-council-web-desktop-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "app-ui-111-kanbat-editor-web",
+    "title": "칸밭",
+    "category": "App UI",
+    "tags": [
+      "도구",
+      "편집기",
+      "HTML 시안",
+      "웹",
+      "앱 UI 시안"
+    ],
+    "style": "HTML 시안",
+    "alt": "칸밭 — 레벨 편집기 (웹, 1440 × 900)",
+    "date": "2026-12-03",
+    "description": "한 화면에 담은 창작 웹 앱 UI 시안. 조작할 수 있는 앱이 아닙니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "웹",
+        "width": 1440,
+        "height": 900,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-111-kanbat-editor-web-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-111-kanbat-editor-web-desktop-download.webp"
+        }
+      }
+    ]
+  }
+]

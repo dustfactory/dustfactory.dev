@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko" data-brand="toss"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;unsafe-inline&#39;; style-src &#39;unsafe-inline&#39;; img-src data: blob:; media-src data: blob:; font-src data:; connect-src &#39;none&#39;; form-action &#39;none&#39;; base-uri &#39;none&#39;; object-src &#39;none&#39;"><title>Agreement</title>
+<style>:root{color-scheme:light;--demo-ink:#172136;--demo-text:#435169;--demo-line:#c8d2e1;--demo-accent:#1e5cdf;--demo-soft:#eaf1ff;font:14px/1.45 system-ui,-apple-system,"Noto Sans KR",sans-serif;color:var(--demo-ink);background:#f7f8fb}
+:root[data-brand=apple]{--demo-accent:#1760dc}
+:root[data-brand=cal]{--demo-accent:#232632;--demo-soft:#e9eaf0}
+*{box-sizing:border-box}
+html{margin:0;min-width:0}
+body{margin:0;padding:16px;overflow-wrap:anywhere}
+main{max-width:550px;margin-inline:auto;min-height:108px}
+a{color:var(--demo-accent);text-underline-offset:.15em}
+button,input,select,textarea{font:inherit;max-width:100%;color:inherit}
+input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea{border:1px solid var(--demo-line);border-radius:8px;padding:7px;background:#fff}
+button{cursor:pointer;border:1px solid var(--demo-line);padding:7px 10px;background:#fff;border-radius:8px}
+button:disabled{cursor:not-allowed;opacity:.55}
+:focus-visible{outline:3px solid var(--demo-accent);outline-offset:2px}
+svg,img{max-width:100%}
+h1,h2,h3,p{margin-top:0}p:last-child{margin-bottom:0}
+:where(dialog){max-width:calc(100% - 22px);border:1px solid var(--demo-line);border-radius:12px;padding:16px}
+::backdrop{background:#2028415c}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#191f28;font:16px/1.55 system-ui,sans-serif;padding:24px}main{max-width:390px;margin:auto}h2{font-size:24px;line-height:1.35;margin:8px 0 22px}h3{font-size:18px}p{color:#6b7684}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:12px 17px;background:#f2f4f6;color:#333d4b}button.primary{background:#3182f6;color:white}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #90c2ff;outline-offset:3px}button:active{transform:scale(.98)}.wide{width:100%}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.stack{display:grid;gap:12px}.card{background:#f2f4f6;padding:18px;border-radius:18px}.muted,small{color:#6b7684}.blue{color:#3182f6}.pill{display:inline-block;background:#e8f3ff;color:#1b64da;padding:3px 9px;border-radius:7px;font-size:13px}.solid{background:#3182f6;color:white}input:not([type=checkbox]):not([type=range]),textarea,select{width:100%;border:1px solid #d1d6db;border-radius:12px;padding:13px;background:white;color:#191f28}input[type=checkbox]{width:21px;height:21px;accent-color:#3182f6}input[type=range]{width:100%;accent-color:#3182f6}label{display:block}.line{border-bottom:1px solid #e5e8eb;padding:16px 0}output{display:block;margin-top:14px;color:#1b64da}dialog{border:0;border-radius:22px;padding:24px;max-width:360px;width:calc(100% - 32px)}dialog::backdrop{background:#0008}.close{float:right}progress{width:100%;height:14px;accent-color:#3182f6}.dots{display:flex;gap:8px}.dots button{flex:1}.selected{background:#e8f3ff!important;color:#1b64da!important}.icon{width:44px;height:44px;display:grid;place-items:center;background:#e8f3ff;border-radius:14px;font-size:23px}a{color:#1b64da}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head><body><main><h2>서비스 이용 동의</h2><label class="card"><input id="all" type="checkbox"> 모두 동의</label><div class="stack" style="margin:20px 0"><label><input class="term required" type="checkbox"> [필수] 이용 약관</label><details><summary>약관 예시 보기</summary><p>설명용 가상 약관이며 실제 계약은 체결되지 않아요.</p></details><label><input class="term required" type="checkbox"> [필수] 개인정보 안내</label><label><input class="term" type="checkbox"> [선택] 혜택 소식</label></div><button id="continue" class="primary wide" disabled>동의하고 계속 (데모)</button><output></output><details class="line"><summary>레거시 V3 구조 비교</summary><p>과거의 단일 동의 항목 구조를 비교하는 예시예요. 신규 개발은 V4 문서를 확인하세요.</p><label><input type="checkbox"> [선택] 예전 방식의 소식 동의</label></details><details style="margin-top:26px;font-size:13px"><summary>공식 문서와 이 데모의 범위 (2개)</summary><ul><li><strong>V3</strong> · 과거 동의 항목·그룹 구성. 공식 문서가 유지보수 종료와 V4 사용을 명시한다.</li><li><strong>V4</strong> · 현재 안내되는 동의 UI. 설명·배지·체크박스·필수 여부와 그룹 펼치기를 조합한다.</li></ul><p>위 변형은 이 화면의 조작·구조와 연결된 학습 예시입니다. 원본 패키지 API나 네이티브 기능 실행을 뜻하지 않습니다.</p></details></main>
+<script>const all=document.querySelector('#all'),terms=[...document.querySelectorAll('.term')];function sync(){all.checked=terms.every(x=>x.checked);all.indeterminate=!all.checked&&terms.some(x=>x.checked);document.querySelector('#continue').disabled=![...document.querySelectorAll('.required')].every(x=>x.checked)}all.onchange=()=>{terms.forEach(x=>x.checked=all.checked);sync()};terms.forEach(x=>x.onchange=sync);document.querySelector('#continue').onclick=()=>document.querySelector('output').textContent='필수 항목을 확인했어요. 실제 동의는 전송하지 않았어요.';</script>
+
+</body></html>

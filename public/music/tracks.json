@@ -1,0 +1,1272 @@
+{
+  "tracks": [
+    {
+      "title": "비 그친 창가의 먼지",
+      "genre": "재즈 로파이",
+      "description": "재즈 로파이 · 로즈 피아노와 비브라폰이 비 그친 창가의 고요함을 채워요.",
+      "duration": 152.4,
+      "date": "2026-11-27",
+      "file": "window-seat-after-rain.mp3",
+      "cover": "window-seat-after-rain.webp",
+      "prompt": {
+        "style": "Instrumental late-night jazz lo-fi at 74 BPM, dry brushed snare and upright bass, muted Rhodes and a sleepy vibraphone answering two-note phrases. One short room-tone intro, a minor-to-major turn halfway, intimate dynamics and a clean resolved ending. Vinyl dust suggests the room, not an all-covering effect. No voices or spoken samples.",
+        "lyricsSummary": "가사 없는 연주곡"
+      },
+      "album": "",
+      "trackNumber": null,
+      "instrumental": true
+    },
+    {
+      "title": "2시 17분의 마지막 전철",
+      "genre": "한국어 시티팝",
+      "description": "한국어 시티팝 · 젖은 골목 위로 마지막 열차가 지나가는 밤을 베이스와 색소폰으로 그렸어요.",
+      "duration": 106.4,
+      "date": "2026-11-27",
+      "file": "last-train-at-0217.mp3",
+      "cover": "last-train-at-0217.webp",
+      "prompt": {
+        "style": "Korean city pop, 112 BPM. The groove arrives at once: syncopated electric bass, thin clean guitar chords, acoustic snare and warm polyphonic synth. Soft low-register lead, natural Korean consonants, short chorus with an open vowel, no ad-libs. Use a two-bar instrumental turnaround and a restrained saxophone outro. No imitation of a specific artist.",
+        "lyricsSummary": "비어 가는 도시에서 마지막 전철이 끊겨도 마음만은 서두르지 않는 밤."
+      },
+      "message": "하루 끝에 막차를 놓친 너에게, 오늘만큼은 서두르지 않고 네 속도로 돌아가도 괜찮다고 말하는 노래.",
+      "album": "",
+      "trackNumber": null,
+      "instrumental": false,
+      "lyrics": "[Verse]\n간판 하나 남은 골목\n물이 고인 데를 돌아\n유리 너머 빈 의자가\n아무 말 없이 달려가\n\n[Chorus]\n두 시 십칠 분의 불빛\n오늘은 나를 두고 가\n빨리 가야 할 곳 없는 밤\n젖은 신발로 천천히 가\n\n[Verse]\n내일 신을 신발 곁에\n접어 둔 영수증 하나\n한 줄 남은 불을 끄면\n오늘은 여기까지야\n\n[Chorus]\n두 시 십칠 분의 불빛\n오늘은 나를 두고 가\n빨리 가야 할 곳 없는 밤\n젖은 신발로 천천히 가",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 1.964,
+          "end": 4.744
+        },
+        {
+          "line": 2,
+          "start": 6.314,
+          "end": 8.951
+        },
+        {
+          "line": 3,
+          "start": 10.629,
+          "end": 13.289
+        },
+        {
+          "line": 4,
+          "start": 13.648,
+          "end": 16.55
+        },
+        {
+          "line": 7,
+          "start": 19.773,
+          "end": 22.191
+        },
+        {
+          "line": 8,
+          "start": 22.85,
+          "end": 26.225
+        },
+        {
+          "line": 9,
+          "start": 26.887,
+          "end": 29.116
+        },
+        {
+          "line": 10,
+          "start": 30.908,
+          "end": 33.84
+        },
+        {
+          "line": 13,
+          "start": 53.897,
+          "end": 56.526
+        },
+        {
+          "line": 14,
+          "start": 57.934,
+          "end": 60.876
+        },
+        {
+          "line": 15,
+          "start": 62.541,
+          "end": 64.953
+        },
+        {
+          "line": 16,
+          "start": 65.563,
+          "end": 68.336
+        },
+        {
+          "line": 19,
+          "start": 71.694,
+          "end": 74.075
+        },
+        {
+          "line": 20,
+          "start": 74.694,
+          "end": 78.104
+        },
+        {
+          "line": 21,
+          "start": 78.809,
+          "end": 81.046
+        },
+        {
+          "line": 22,
+          "start": 82.77,
+          "end": 85.731
+        }
+      ]
+    },
+    {
+      "title": "바다가 없는 등대",
+      "genre": "드론 앰비언트",
+      "description": "드론 앰비언트 · 드문드문 울리는 피아노가 바다를 잃은 등대의 넓은 여백을 그려요.",
+      "duration": 164.4,
+      "date": "2026-11-27",
+      "file": "lighthouse-with-no-shore.mp3",
+      "cover": "lighthouse-with-no-shore.webp",
+      "prompt": {
+        "style": "Beatless ambient composition as if a coastal beacon sweeps a valley after the sea has receded. Start with a single bowed vibraphone tone. Distance is made by staggered felt-piano echoes and low analog drift, not by louder drones. If melody arrives let it be three notes only. Sparse, no percussion, no voice, no rain sample, no cinematic climax. Dissolve slowly to near silence.",
+        "lyricsSummary": "가사 없는 음향 풍경"
+      },
+      "album": "",
+      "trackNumber": null,
+      "instrumental": true
+    },
+    {
+      "title": "Twine and Paper",
+      "genre": "영어 어쿠스틱 포크",
+      "description": "영어 어쿠스틱 포크 · 기타와 첼로 위로 이삿짐 상자에 남은 기억을 영어로 노래해요.",
+      "duration": 141.88,
+      "date": "2026-11-27",
+      "file": "twine-and-paper.mp3",
+      "cover": "twine-and-paper.webp",
+      "prompt": {
+        "style": "An English folk song at ~92 BPM in a gentle 6/8 pulse. Close recorded nylon string guitar first, cello in the second verse, shoe heel on floorboards rather than drum kit. Vulnerable dry lead, one unison double on the final refrain only. Slight roomy breath between lines; end with hands on strings, no long fade and no vocal runs.",
+        "lyricsSummary": "함께 쓰던 테이블에서 이삿짐 상자를 묶으며 사소한 기억을 떠올리는 노래."
+      },
+      "message": "함께 살던 집에서 짐을 싸는 사람에게, 추억을 전부 챙겨 가지 않아도 된다고 말하는 노래.",
+      "album": "",
+      "trackNumber": null,
+      "instrumental": false,
+      "lyrics": "[Verse]\nI found the ring your coffee left\nIt almost fits my open hand\nI wrap the cups in yesterday\nThe ink comes off like sand\n\n[Refrain]\nTwine and paper, cross the corners\nLeave the heavy things for last\nNot every box needs a label\nNot every room needs a past\n\n[Verse]\nWe took the table down in pieces\nI kept one screw inside my coat\nThe winter light fell through the doorway\nLike a word we never wrote\n\n[Refrain]\nTwine and paper, cross the corners\nLeave the heavy things for last\nNot every box needs a label\nNot every room needs a past",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 16.986,
+          "end": 20.245
+        },
+        {
+          "line": 2,
+          "start": 21.24,
+          "end": 24.033
+        },
+        {
+          "line": 3,
+          "start": 25.198,
+          "end": 28.156
+        },
+        {
+          "line": 4,
+          "start": 29.871,
+          "end": 32.365
+        },
+        {
+          "line": 7,
+          "start": 36.739,
+          "end": 39.799
+        },
+        {
+          "line": 8,
+          "start": 40.72,
+          "end": 43.764
+        },
+        {
+          "line": 9,
+          "start": 45.13,
+          "end": 47.834
+        },
+        {
+          "line": 10,
+          "start": 49.156,
+          "end": 51.936
+        },
+        {
+          "line": 13,
+          "start": 85.249,
+          "end": 88.374
+        },
+        {
+          "line": 14,
+          "start": 89.287,
+          "end": 92.186
+        },
+        {
+          "line": 15,
+          "start": 93.421,
+          "end": 96.804
+        },
+        {
+          "line": 16,
+          "start": 97.604,
+          "end": 100.04
+        },
+        {
+          "line": 19,
+          "start": 104.898,
+          "end": 108.272
+        },
+        {
+          "line": 20,
+          "start": 109.03,
+          "end": 112.331
+        },
+        {
+          "line": 21,
+          "start": 113.521,
+          "end": 116.23
+        },
+        {
+          "line": 22,
+          "start": 117.618,
+          "end": 120.656
+        }
+      ]
+    },
+    {
+      "title": "표는 두고 가",
+      "file": "keep-the-stub.mp3",
+      "cover": "after-the-last-screening.webp",
+      "duration": 117.12,
+      "date": "2026-11-27",
+      "genre": "한국어 브러시드 소울",
+      "description": "브러시드 소울 · 영화관 끝자리에 남은 기억을 담은 한국어 노래.",
+      "album": "마지막 상영 뒤",
+      "trackNumber": 1,
+      "instrumental": false,
+      "prompt": {
+        "style": "Warm sparse Korean brushed soul at 86 BPM, dry alto voice, playful syncopated lip of a hollow body guitar, brushed side stick, upright bass, a distinct descending three-note motif at the opening, muted organ only in chorus; unresolved breath at end.",
+        "lyricsSummary": "폐관 소식을 듣고 표를 챙겨 두려는 단골에게, 그곳에서 했던 작은 일상을 기억하는 것만으로 충분하다고 말한다."
+      },
+      "message": "폐관 소식을 듣고 표를 챙겨 두려는 단골에게, 그곳에서 했던 작은 일상을 기억하는 것만으로 충분하다고 말한다.",
+      "lyrics": "[Verse 1]\n일곱 시 표를 반으로 접어\n늘 앉던 끝자리로 들어가\n끝나면 네가 할 말도 알아\n오늘 영화는 별로였다고\n\n[Chorus]\n표는 두고 가, 챙기지 않아도 돼\n불이 켜질 때까지 앉아 있던 거\n그거 하나면 돼, 우리가 여기 왔다는 건\n종이 한 장 없어도 잊지 않아\n\n[Verse 2]\n자판기 아래 굴러간 동전\n직원이 불을 밝혀 찾아 줘\n영화 제목은 벌써 가물한데\n그 사람 손은 기억이 나\n\n[Chorus]\n표는 두고 가, 챙기지 않아도 돼\n불이 켜질 때까지 앉아 있던 거\n그거 하나면 돼, 우리가 여기 왔다는 건\n종이 한 장 없어도 잊지 않아",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 1.034,
+          "end": 5.28
+        },
+        {
+          "line": 2,
+          "start": 6.781,
+          "end": 10.418
+        },
+        {
+          "line": 3,
+          "start": 12.408,
+          "end": 16.321
+        },
+        {
+          "line": 4,
+          "start": 18.034,
+          "end": 21.815
+        },
+        {
+          "line": 7,
+          "start": 23.194,
+          "end": 28.751
+        },
+        {
+          "line": 8,
+          "start": 28.967,
+          "end": 33.112
+        },
+        {
+          "line": 9,
+          "start": 34.396,
+          "end": 40.041
+        },
+        {
+          "line": 10,
+          "start": 40.041,
+          "end": 44.557
+        },
+        {
+          "line": 13,
+          "start": 47.242,
+          "end": 51.148
+        },
+        {
+          "line": 14,
+          "start": 52.198,
+          "end": 56.058
+        },
+        {
+          "line": 15,
+          "start": 57.879,
+          "end": 59.852
+        },
+        {
+          "line": 16,
+          "start": 63.583,
+          "end": 67.325
+        },
+        {
+          "line": 19,
+          "start": 68.803,
+          "end": 72.996
+        },
+        {
+          "line": 20,
+          "start": 74.34,
+          "end": 78.709
+        },
+        {
+          "line": 21,
+          "start": 79.999,
+          "end": 85.655
+        },
+        {
+          "line": 22,
+          "start": 85.655,
+          "end": 90.211
+        }
+      ]
+    },
+    {
+      "title": "빈 객석의 커튼콜",
+      "file": "curtain-call-for-nobody.mp3",
+      "cover": "after-the-last-screening.webp",
+      "duration": 133.04,
+      "date": "2026-11-27",
+      "genre": "피아노·현악 실내악",
+      "description": "내려가는 피아노 선율에 현악이 포개지며 빈 객석을 천천히 비추는 연주곡.",
+      "album": "마지막 상영 뒤",
+      "trackNumber": 2,
+      "instrumental": true,
+      "prompt": {
+        "style": "Instrumental mechanical chamber miniature in 5/4, 118 BPM, prepared piano felt taps and one close cello pizzicato, snare-free. The descending three piano notes enter displaced on the last beat, projection-machine rhythm suggested by brushes inside the strings. An almost comic pause before the final bowed note. No vocals.",
+        "lyricsSummary": "가사 없는 연주곡"
+      },
+      "message": "아무도 남지 않은 객석에도, 마지막 인사를 건넬 이유가 있다는 장면을 소리로 그린다."
+    },
+    {
+      "title": "You Can Leave First",
+      "file": "you-can-leave-first.mp3",
+      "cover": "after-the-last-screening.webp",
+      "duration": 127.2,
+      "date": "2026-11-27",
+      "genre": "영어 미니멀 신스팝",
+      "description": "미니멀 신스팝 · 퇴근을 망설이는 동료에게 건네는 짧은 영어 노래.",
+      "album": "마지막 상영 뒤",
+      "trackNumber": 3,
+      "instrumental": false,
+      "prompt": {
+        "style": "English minimal synthpop at 106 BPM. Short straight lead, two dry mono synth voices and a detuned pulse, small homemade kick, octave vocal double only on the title hook. Bring faint descending motif as sound of two lights being switched off. Avoid big rising pads; end on a cut to silence.",
+        "lyricsSummary": "마지막 정리를 함께 하려는 동료에게, 끝까지 남아 있어야만 마음이 증명되는 건 아니라고 말한다."
+      },
+      "message": "마지막 정리를 함께 하려는 동료에게, 끝까지 남아 있어야만 마음이 증명되는 건 아니라고 말한다.",
+      "lyrics": "[Verse 1]\nYou count the keys on the counter twice\nI turn the sign where the buses pass\nYour coat is on but you check each row\nLike the place might mind if you go\n\n[Chorus]\nYou can leave first, you don't have to stay\nI can turn the final light away\nYou don't owe the room a longer night\nYou showed up, and that was enough\n\n[Verse 2]\nI scrape a gum star off seat thirteen\nYou left a thermos for me by the screen\nYou text the bus is pulling in\nI say go, not see you again\n\n[Chorus]\nYou can leave first, you don't have to stay\nI'll switch off the light, then find my way\nYou don't owe the room a longer night\nYou showed up, and that was enough",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 10.359,
+          "end": 13.263
+        },
+        {
+          "line": 2,
+          "start": 19.284,
+          "end": 22.112
+        },
+        {
+          "line": 3,
+          "start": 28.107,
+          "end": 31.226
+        },
+        {
+          "line": 4,
+          "start": 34.766,
+          "end": 39.823
+        },
+        {
+          "line": 7,
+          "start": 43.401,
+          "end": 46.69
+        },
+        {
+          "line": 8,
+          "start": 47.896,
+          "end": 51.148
+        },
+        {
+          "line": 9,
+          "start": 52.334,
+          "end": 55.748
+        },
+        {
+          "line": 10,
+          "start": 56.752,
+          "end": 62.228
+        },
+        {
+          "line": 13,
+          "start": 71.523,
+          "end": 75.695
+        },
+        {
+          "line": 14,
+          "start": 80.426,
+          "end": 84.483
+        },
+        {
+          "line": 15,
+          "start": 88.226,
+          "end": 91.376
+        },
+        {
+          "line": 16,
+          "start": 92.7,
+          "end": 95.762
+        },
+        {
+          "line": 19,
+          "start": 96.846,
+          "end": 100.145
+        },
+        {
+          "line": 20,
+          "start": 100.976,
+          "end": 104.566
+        },
+        {
+          "line": 21,
+          "start": 105.767,
+          "end": 109.195
+        },
+        {
+          "line": 22,
+          "start": 110.197,
+          "end": 115.669
+        }
+      ]
+    },
+    {
+      "title": "문 맞은편의 아침",
+      "file": "morning-door-open.mp3",
+      "cover": "after-the-last-screening.webp",
+      "duration": 177.76,
+      "date": "2026-11-27",
+      "genre": "어쿠스틱 앰비언트 듀오",
+      "description": "손가락으로 뜯는 기타와 부드러운 피아노로, 잠긴 문 밖의 다음 하루를 여는 연주곡.",
+      "album": "마지막 상영 뒤",
+      "trackNumber": 4,
+      "instrumental": true,
+      "prompt": {
+        "style": "Instrumental fingerpicked nylon guitar and mallet marimba duet with open time then slow 6/8, around 62 BPM. Reverse the descending three-note motif into a simple ascending one over a room-tone silence. No drums, voices, environmental samples, cinematic swell, or glossy pad. Resolve into clean natural chord decay.",
+        "lyricsSummary": "가사 없는 연주곡"
+      },
+      "message": "문을 잠그고 나온 사람에게, 작별이 끝났다고 그다음 하루까지 비어 있는 건 아니라고 전한다."
+    },
+    {
+      "title": "Esmalte prestado",
+      "file": "borrowed-blue-nail-polish.mp3",
+      "cover": "borrowed-blue-nail-polish.webp",
+      "duration": 131.56,
+      "date": "2026-11-27",
+      "genre": "스페인어 어쿠스틱 보사노바",
+      "description": "스페인어 보사노바 · 공연 직전 빌린 파란 매니큐어를 소재로, 떨리는 손을 숨기지 않아도 된다고 건네는 말.",
+      "album": "",
+      "trackNumber": null,
+      "instrumental": false,
+      "prompt": {
+        "style": "Unhurried small-room Spanish-language bossa at 96 BPM. Nylon-string offbeat chords, shaker from verse 2, rounded upright bass and short alto flute responses, street-room immediacy; a clear understated alto lead speaking mostly plain vowels, no scat, no big-jazz-fusion guitar solo. Two bars of space before the hook.",
+        "lyricsSummary": "첫 공연을 앞두고 손을 숨기는 친구에게, 떨리는 손으로도 첫 마디를 시작해도 된다고 말한다."
+      },
+      "message": "첫 공연을 앞두고 손을 숨기는 친구에게, 떨리는 손으로도 첫 마디를 시작해도 된다고 말한다.",
+      "lyrics": "[Verso 1]\nMe prestas tu esmalte azul\nEn el baño del segundo piso\nSe me va el pincel por el borde\nOigo al técnico probar el micro\n\n[Estribillo]\nSi te tiemblan las manos, canta igual\nNadie te pide que las escondas\nDi la primera palabra, nada más\nLa siguiente llega cuando la nombras\n\n[Verso 2]\nSubes con una uña sin pintar\nBusco tu mirada desde atrás\nLa luz te cambia el color de la piel\nY me miras, y empiezas al fin\n\n[Estribillo]\nSi te tiemblan las manos, canta igual\nNadie te pide que las escondas\nDi la primera palabra, nada más\nLa siguiente llega cuando la nombras",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 16.204,
+          "end": 20.421
+        },
+        {
+          "line": 2,
+          "start": 22.131,
+          "end": 24.99
+        },
+        {
+          "line": 3,
+          "start": 27.085,
+          "end": 30.746
+        },
+        {
+          "line": 4,
+          "start": 31.886,
+          "end": 35.802
+        },
+        {
+          "line": 7,
+          "start": 35.955,
+          "end": 40.406
+        },
+        {
+          "line": 8,
+          "start": 41.863,
+          "end": 45.861
+        },
+        {
+          "line": 9,
+          "start": 46.116,
+          "end": 51.752
+        },
+        {
+          "line": 10,
+          "start": 51.752,
+          "end": 55.995
+        },
+        {
+          "line": 13,
+          "start": 67.987,
+          "end": 72.205
+        },
+        {
+          "line": 14,
+          "start": 73.749,
+          "end": 77.013
+        },
+        {
+          "line": 15,
+          "start": 77.813,
+          "end": 81.922
+        },
+        {
+          "line": 16,
+          "start": 82.529,
+          "end": 86.857
+        },
+        {
+          "line": 19,
+          "start": 88.758,
+          "end": 93.246
+        },
+        {
+          "line": 20,
+          "start": 94.737,
+          "end": 98.768
+        },
+        {
+          "line": 21,
+          "start": 98.998,
+          "end": 103.332
+        },
+        {
+          "line": 22,
+          "start": 104.604,
+          "end": 109.064
+        }
+      ]
+    },
+    {
+      "title": "먼지길 2km",
+      "file": "two-kilometers-of-dust.mp3",
+      "cover": "two-kilometers-of-dust.webp",
+      "duration": 167.92,
+      "date": "2026-11-27",
+      "genre": "발라폰 브레이크비트",
+      "description": "발라폰과 통통 튀는 브레이크비트가 동네의 낯선 지름길을 따라가요.",
+      "album": "",
+      "trackNumber": null,
+      "instrumental": true,
+      "prompt": {
+        "style": "Instrumental sparse balafon and dry 126 BPM swung broken-beat. A rolling 3+3+2 accent over a simple two-note double-bass answer; drop to clicks only in the second middle section. Flecks of modern filtered field texture but no intelligible voices, chant, named artist, generic cinematic layer or drum-fill overload. Tight playful resolved outro.",
+        "lyricsSummary": "가사 없는 연주곡"
+      }
+    },
+    {
+      "title": "터진 안감",
+      "file": "split-lining.mp3",
+      "cover": "one-visible-stitch.webp",
+      "duration": 84.72,
+      "date": "2026-11-27",
+      "genre": "한국어 바리톤 기타 팝",
+      "description": "드라이한 바리톤 기타가, 터진 안감과 함께 수선집을 찾아가는 발걸음을 받쳐요.",
+      "album": "바늘 한 칸",
+      "trackNumber": 1,
+      "instrumental": false,
+      "prompt": {
+        "style": "Brisk 121 BPM Korean dry garage pop, lower-register baritone guitar, alternating muted and open strings, slim kick and snare with small hi-hat, clearly spoken first words and compact melody. A clipped two-note offbeat hook and short instrumental tag rather than a wall of sound.",
+        "lyricsSummary": "낡은 가방을 숨기려는 새내기에게, 작은 고장은 혼자 감추기보다 편하게 도움을 청해도 된다고 말한다."
+      },
+      "message": "낡은 가방을 숨기려는 새내기에게, 작은 고장은 혼자 감추기보다 편하게 도움을 청해도 된다고 말한다.",
+      "lyrics": "[Verse]\n버스 카드가 또 안 보여\n가방을 식탁 위에 뒤집어\n안감 밑에서 동전이 나와\n지난달 영수증도 쏟아져\n\n[Chorus]\n숨기지 말고 들고 가자\n이 구멍 좀 봐 주세요\n작은 데부터 도와 달라고\n오늘은 그냥 말해 보자\n\n[Verse]\n새 직장에 메고 갈 가방\n모서리는 오래전에 닳았어\n한 블록 뒤 작은 수선집\n문 앞에서 손을 놓지 않아\n\n[Chorus]\n숨기지 말고 들고 가자\n이 구멍 좀 봐 주세요\n작은 데부터 도와 달라고\n오늘은 그냥 말해 보자",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 2.638,
+          "end": 4.91
+        },
+        {
+          "line": 2,
+          "start": 5.346,
+          "end": 8.256
+        },
+        {
+          "line": 3,
+          "start": 10.297,
+          "end": 12.837
+        },
+        {
+          "line": 4,
+          "start": 13.214,
+          "end": 16.131
+        },
+        {
+          "line": 7,
+          "start": 17.964,
+          "end": 20.929
+        },
+        {
+          "line": 8,
+          "start": 21.695,
+          "end": 23.951
+        },
+        {
+          "line": 9,
+          "start": 25.644,
+          "end": 28.788
+        },
+        {
+          "line": 10,
+          "start": 29.164,
+          "end": 31.763
+        },
+        {
+          "line": 13,
+          "start": 34.099,
+          "end": 36.727
+        },
+        {
+          "line": 14,
+          "start": 37.117,
+          "end": 40.106
+        },
+        {
+          "line": 15,
+          "start": 41.525,
+          "end": 44.58
+        },
+        {
+          "line": 16,
+          "start": 45.095,
+          "end": 47.775
+        },
+        {
+          "line": 19,
+          "start": 49.734,
+          "end": 52.681
+        },
+        {
+          "line": 20,
+          "start": 53.467,
+          "end": 55.351
+        },
+        {
+          "line": 21,
+          "start": 57.392,
+          "end": 60.563
+        },
+        {
+          "line": 22,
+          "start": 60.938,
+          "end": 63.502
+        }
+      ]
+    },
+    {
+      "title": "Two Pins",
+      "file": "two-pins.mp3",
+      "cover": "one-visible-stitch.webp",
+      "duration": 102.32,
+      "date": "2026-11-27",
+      "genre": "나무 타악·미니멀 실내악",
+      "description": "나무를 두드리는 소리 두 번이 박자를 찾으며 말 없는 수선대 풍경을 그려요.",
+      "album": "바늘 한 칸",
+      "trackNumber": 2,
+      "instrumental": true,
+      "prompt": {
+        "style": "A quiet small instrumental percussion study. Absolutely no singer, humming, choir, talking or words. The main subject is two close dry clicks on a seamstress table: vary their timing, then settle to a patient simple pulse. Soft muted upright piano plucks, brush only on low wood, no bass drum groove, no harmonic strings, no sweeping synth, no cinematic pads, no handclaps. Keep it spare and unhurried. Finish with two dry taps followed by a complete natural silence, no cutoff or click.",
+        "lyricsSummary": "가사 없는 연주곡"
+      },
+      "message": "수선대 앞에서 초조하게 기다리는 사람에게, 손끝이 제 속도를 찾도록 잠시 기다려도 된다는 장면을 그린다."
+    },
+    {
+      "title": "잘 보이는 실",
+      "file": "visible-orange-thread.mp3",
+      "cover": "one-visible-stitch.webp",
+      "duration": 166.8,
+      "date": "2026-11-27",
+      "genre": "한국어 키보드 소울",
+      "description": "따뜻한 건반 위로, 수선 자국을 감추지 않고 가방을 다시 메자는 노래.",
+      "album": "바늘 한 칸",
+      "trackNumber": 3,
+      "instrumental": false,
+      "prompt": {
+        "style": "Korean mature two-voice acoustic soul, tender 6/8 around 78 BPM. Warm reed organ, short electric guitar chords, restrained brushes, upright bass. Two people distinctly trading lines, join gently at the last chorus only. End with four full bars of organ and brushed rhythm, no lead ad-libs.",
+        "lyricsSummary": "수선한 티가 날까 걱정하는 사람에게, 오렌지색 실이 보여도 그대로 다시 들고 나가자고 말한다."
+      },
+      "message": "수선한 티가 날까 걱정하는 사람에게, 오렌지색 실이 보여도 그대로 다시 들고 나가자고 말한다.",
+      "lyrics": "[Verse 1]\n카운터 위로 가방이 건너와\n살짝 벌어진 데를 펼쳐 봐\n검은 천 사이 주황색 한 줄\n나는 손가락으로 따라가\n\n[Chorus]\n보이는 실은 그냥 두자\n감추려고 뒤집지 말자\n네가 내일 다시 메고 나가면\n이 자국도 하루를 따라가\n\n[Verse 2]\n집 앞에서 고리를 잠그고\n귤 두 알을 가방에 넣어\n계단을 뛸 때 동전 소리만\n이제는 안감 밖에 남아\n\n[Chorus]\n보이는 실은 그냥 두자\n감추려고 뒤집지 말자\n네가 내일 다시 메고 나가면\n이 자국도 하루를 따라가",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 15.47,
+          "end": 19.896
+        },
+        {
+          "line": 2,
+          "start": 22.093,
+          "end": 25.279
+        },
+        {
+          "line": 3,
+          "start": 27.999,
+          "end": 33.502
+        },
+        {
+          "line": 4,
+          "start": 34.751,
+          "end": 38.455
+        },
+        {
+          "line": 7,
+          "start": 41.037,
+          "end": 45.368
+        },
+        {
+          "line": 8,
+          "start": 47.809,
+          "end": 52.046
+        },
+        {
+          "line": 9,
+          "start": 54.822,
+          "end": 58.827
+        },
+        {
+          "line": 10,
+          "start": 61.378,
+          "end": 65.4
+        },
+        {
+          "line": 13,
+          "start": 83.053,
+          "end": 89.673
+        },
+        {
+          "line": 14,
+          "start": 89.673,
+          "end": 92.587
+        },
+        {
+          "line": 15,
+          "start": 95.41,
+          "end": 101.005
+        },
+        {
+          "line": 16,
+          "start": 102.843,
+          "end": 105.797
+        },
+        {
+          "line": 19,
+          "start": 108.781,
+          "end": 113.034
+        },
+        {
+          "line": 20,
+          "start": 115.566,
+          "end": 119.814
+        },
+        {
+          "line": 21,
+          "start": 122.658,
+          "end": 126.575
+        },
+        {
+          "line": 22,
+          "start": 129.137,
+          "end": 133.23
+        }
+      ]
+    },
+    {
+      "title": "빈 상자부터",
+      "file": "dont-label-the-box.mp3",
+      "cover": "dont-label-the-box.webp",
+      "duration": 91.2,
+      "date": "2026-11-27",
+      "genre": "한국어 드라이 펑크 팝",
+      "description": "짧은 스네어와 뮤트 기타 사이로, 정리를 미루는 마음에 말을 거는 곡.",
+      "album": "",
+      "trackNumber": null,
+      "instrumental": false,
+      "prompt": {
+        "style": "Fast wiry Korean funk-pop, 134 BPM, choked guitar and handclaps that drop out entirely during verse two, single acoustic bass that pushes the backbeat. Compact sung chorus, clipped last consonants then four-bar instrumental break to finish.",
+        "lyricsSummary": "완벽한 계획을 세울 때까지 시작을 못 하는 사람에게, 가장 빈 상자부터 집어 보라고 말한다."
+      },
+      "message": "완벽한 계획을 세울 때까지 시작을 못 하는 사람에게, 가장 빈 상자부터 집어 보라고 말한다.",
+      "lyrics": "[Verse]\n상자 세 개를 펴 놓고\n어디에 뭘 담을지 써\n테이프부터 색을 골라\n정작 안에는 아무것도 없어\n\n[Chorus]\n빈 상자부터 하나만 들어\n지금 눈앞의 컵부터 담아\n완벽하게 이름 붙이지 않아도\n한 칸은 벌써 비었잖아\n\n[Verse]\n책 세 권을 틀리게 넣고\n다시 빼다가 웃어 버려\n빈 책장이 햇빛을 받아\n거기 손을 한 번 올려\n\n[Chorus]\n빈 상자부터 하나만 들어\n지금 눈앞의 컵부터 담아\n완벽하게 이름 붙이지 않아도\n한 칸은 벌써 비었잖아",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 8.193,
+          "end": 10.618
+        },
+        {
+          "line": 2,
+          "start": 10.885,
+          "end": 13.133
+        },
+        {
+          "line": 3,
+          "start": 15.325,
+          "end": 17.441
+        },
+        {
+          "line": 4,
+          "start": 17.785,
+          "end": 20.408
+        },
+        {
+          "line": 7,
+          "start": 21.612,
+          "end": 24.434
+        },
+        {
+          "line": 8,
+          "start": 25.185,
+          "end": 27.963
+        },
+        {
+          "line": 9,
+          "start": 28.791,
+          "end": 31.293
+        },
+        {
+          "line": 10,
+          "start": 32.389,
+          "end": 36.59
+        },
+        {
+          "line": 13,
+          "start": 36.59,
+          "end": 39.373
+        },
+        {
+          "line": 14,
+          "start": 39.8,
+          "end": 41.979
+        },
+        {
+          "line": 15,
+          "start": 43.834,
+          "end": 46.711
+        },
+        {
+          "line": 16,
+          "start": 46.953,
+          "end": 49.156
+        },
+        {
+          "line": 19,
+          "start": 50.246,
+          "end": 53.125
+        },
+        {
+          "line": 20,
+          "start": 53.82,
+          "end": 56.599
+        },
+        {
+          "line": 21,
+          "start": 57.435,
+          "end": 61.214
+        },
+        {
+          "line": 22,
+          "start": 61.214,
+          "end": 63.411
+        }
+      ]
+    },
+    {
+      "title": "Kitchen Frequency",
+      "file": "long-distance-from-a-kitchen.mp3",
+      "cover": "long-distance-from-a-kitchen.webp",
+      "duration": 198.0,
+      "date": "2026-11-27",
+      "genre": "모듈러풍 다운템포 테크노",
+      "description": "필터가 걸린 신스와 일정한 박동으로, 부엌 라디오의 신호를 기다리는 순간을 그린 연주곡.",
+      "album": "",
+      "trackNumber": null,
+      "instrumental": true,
+      "prompt": {
+        "style": "Instrumental off-grid deep microhouse at 104 BPM with soft modular sine pings shaping deliberate silence; tiny relay clicks and one mid-song sub pulse, but no lush pads, no voices or radio speech. Precisely spaced hi-hat ghosts and only one slow filter sweep suggest finding a signal.",
+        "lyricsSummary": "가사 없는 연주곡"
+      }
+    },
+    {
+      "title": "먼저 난 발자국",
+      "file": "the-first-footprint.mp3",
+      "cover": "low-tide-shift.webp",
+      "duration": 168.36,
+      "date": "2026-11-27",
+      "genre": "기타·드론 앰비언트",
+      "description": "낮은 드론 위로 먼 기타 소리가 이어지며, 어두운 모래의 첫 발자국을 그리는 곡.",
+      "album": "물이 빠진 자리",
+      "trackNumber": 1,
+      "instrumental": true,
+      "prompt": {
+        "style": "Wordless chamber pulse at 65 BPM, bass clarinet breath, low bowed strings, two tactile mallet notes, quiet frame drum; one north-south melodic line against time, soft luminous resolution, no voices or film climaxes.",
+        "lyricsSummary": "가사 없는 연주곡"
+      },
+      "message": "아무도 먼저 나서지 않는 것처럼 보일 때, 어둠 속에도 이미 누군가 남긴 작은 길이 있다는 풍경을 들려준다."
+    },
+    {
+      "title": "La casilla vacía",
+      "file": "missing-reading-morning.mp3",
+      "cover": "low-tide-shift.webp",
+      "duration": 137.52,
+      "date": "2026-11-27",
+      "genre": "스페인어 미니멀 탱고",
+      "description": "장식이 적은 스페인어 탱고. 보지 못한 수위는 꾸며 적지 말자고 전해요.",
+      "album": "물이 빠진 자리",
+      "trackNumber": 2,
+      "instrumental": false,
+      "prompt": {
+        "style": "Spanish-language minimal tango at 91 BPM, close dry whispered baritone but clear syllables, bandoneon with dry offbeat attacks, cello col legno, an occasional rim click. No strings wash or parody flourish, instrumental four bars after final hook.",
+        "lyricsSummary": "처음으로 혼자 수위를 재는 동료에게, 놓친 숫자는 채워 꾸미기보다 빈칸으로 정확히 남기라고 전한다."
+      },
+      "message": "처음으로 혼자 수위를 재는 동료에게, 놓친 숫자는 채워 꾸미기보다 빈칸으로 정확히 남기라고 전한다.",
+      "lyrics": "[Verso]\nLa tabla se moja a las seis\nTe paso el lápiz que no se borró\nLa segunda marca quedó bajo el agua\nY ya no recuerdas si bajó\n\n[Refrán]\nDeja la casilla vacía\nEscribe que no alcanzaste a ver\nMañana vuelvo contigo\nMás vale un hueco que inventar\n\n[Verso]\nEl viento dobla la hoja gris\nAprietas la esquina con la mano\nAnota la hora y guarda el lápiz\nEl dato que falta queda señalado\n\n[Refrán]\nDeja la casilla vacía\nEscribe que no alcanzaste a ver\nMañana vuelvo contigo\nMás vale un hueco que inventar",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 20.789,
+          "end": 23.142
+        },
+        {
+          "line": 2,
+          "start": 24.79,
+          "end": 27.76
+        },
+        {
+          "line": 3,
+          "start": 29.203,
+          "end": 32.414
+        },
+        {
+          "line": 4,
+          "start": 33.454,
+          "end": 36.646
+        },
+        {
+          "line": 7,
+          "start": 39.018,
+          "end": 41.691
+        },
+        {
+          "line": 8,
+          "start": 43.27,
+          "end": 45.92
+        },
+        {
+          "line": 9,
+          "start": 48.197,
+          "end": 50.794
+        },
+        {
+          "line": 10,
+          "start": 51.033,
+          "end": 54.561
+        },
+        {
+          "line": 13,
+          "start": 65.685,
+          "end": 68.342
+        },
+        {
+          "line": 14,
+          "start": 69.606,
+          "end": 72.562
+        },
+        {
+          "line": 15,
+          "start": 74.075,
+          "end": 76.872
+        },
+        {
+          "line": 16,
+          "start": 77.447,
+          "end": 81.091
+        },
+        {
+          "line": 19,
+          "start": 83.255,
+          "end": 85.89
+        },
+        {
+          "line": 20,
+          "start": 87.508,
+          "end": 90.154
+        },
+        {
+          "line": 21,
+          "start": 92.419,
+          "end": 94.965
+        },
+        {
+          "line": 22,
+          "start": 95.141,
+          "end": 98.845
+        }
+      ]
+    },
+    {
+      "title": "다음 사람의 아침",
+      "file": "hand-over-the-waterline.mp3",
+      "cover": "low-tide-shift.webp",
+      "duration": 154.08,
+      "date": "2026-11-27",
+      "genre": "한국어 칼림바 포크 팝",
+      "description": "가벼운 뜯는 현과 낮은 화음으로, 밤 근무를 마치고 도구를 넘기는 아침을 그려요.",
+      "album": "물이 빠진 자리",
+      "trackNumber": 3,
+      "instrumental": false,
+      "prompt": {
+        "style": "Korean folk-pop at 109 BPM, metal tines from a kalimba, picked steel-string and light hand percussion, two-part harmony only on the last repeated phrase, remove drums for bridge, short outro with rising acoustic notes.",
+        "lyricsSummary": "밤 근무를 끝내고 불안한 사람에게, 제대로 적은 기록과 도구를 건네고 집으로 가도 된다고 말한다."
+      },
+      "message": "밤 근무를 끝내고 불안한 사람에게, 제대로 적은 기록과 도구를 건네고 집으로 가도 된다고 말한다.",
+      "lyrics": "[Verse]\n관측표를 비닐에 넣어\n젖지 않게 모서리를 눌러\n연필 두 자루 옆에 두고\n네가 앉을 의자를 펴\n\n[Chorus]\n이 기록은 이제 네게 줄게\n안 본 것은 안 봤다고 적었어\n물이 다시 들어오는 동안\n나는 집 쪽으로 걸어갈게\n\n[Verse]\n네가 물때를 먼저 묻고\n나는 가장 늦은 줄을 짚어\n발밑 물이 차오르는 걸\n우린 한동안 말없이 봐\n\n[Chorus]\n이 기록은 이제 네게 줄게\n안 본 것은 안 봤다고 적었어\n물이 다시 들어오는 동안\n나는 집 쪽으로 걸어갈게",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 17.199,
+          "end": 20.164
+        },
+        {
+          "line": 2,
+          "start": 21.614,
+          "end": 24.05
+        },
+        {
+          "line": 3,
+          "start": 26.625,
+          "end": 29.137
+        },
+        {
+          "line": 4,
+          "start": 29.462,
+          "end": 31.453
+        },
+        {
+          "line": 7,
+          "start": 34.674,
+          "end": 38.105
+        },
+        {
+          "line": 8,
+          "start": 43.281,
+          "end": 47.063
+        },
+        {
+          "line": 9,
+          "start": 59.38,
+          "end": 62.276
+        },
+        {
+          "line": 10,
+          "start": 64.371,
+          "end": 67.294
+        },
+        {
+          "line": 13,
+          "start": 79.366,
+          "end": 82.163
+        },
+        {
+          "line": 14,
+          "start": 83.742,
+          "end": 86.252
+        },
+        {
+          "line": 15,
+          "start": 88.49,
+          "end": 91.256
+        },
+        {
+          "line": 16,
+          "start": 91.544,
+          "end": 93.811
+        },
+        {
+          "line": 19,
+          "start": 96.824,
+          "end": 100.151
+        },
+        {
+          "line": 20,
+          "start": 105.372,
+          "end": 109.195
+        },
+        {
+          "line": 21,
+          "start": 112.582,
+          "end": 115.67
+        },
+        {
+          "line": 22,
+          "start": 117.326,
+          "end": 120.53
+        }
+      ]
+    },
+    {
+      "title": "A Chair Back Outside",
+      "file": "return-the-small-chair.mp3",
+      "cover": "return-the-small-chair.webp",
+      "duration": 114.0,
+      "date": "2026-11-27",
+      "genre": "영어 펀치드 인디 록",
+      "description": "두 대의 거친 기타와 발 구르는 박자로, 낯선 이웃에게 의자 하나를 내어 놓아요.",
+      "album": "",
+      "trackNumber": null,
+      "instrumental": false,
+      "prompt": {
+        "style": "English bright guitar indie rock with a driving but small-room 143 BPM groove, floor tom and two dry mono guitars in call-response, no arena sheen, clear words in a plain almost spoken lead. A group response only on full refrain, play four bars after the final words before a drum-stop ending.",
+        "lyricsSummary": "가게 문을 닫고 함께 쉬고 싶은 이웃에게, 빈 의자 하나를 문밖에 내놓는 것으로도 초대가 된다고 말한다."
+      },
+      "message": "가게 문을 닫고 함께 쉬고 싶은 이웃에게, 빈 의자 하나를 문밖에 내놓는 것으로도 초대가 된다고 말한다.",
+      "lyrics": "[Verse]\nYou pull the shutters halfway down\nI stack the cups and count the till\nThe folding chair is in the way\nI carry it outside and leave it still\n\n[Chorus]\nThere's a chair out here if you want it\nI won't ask where you have been\nSit down, face the quiet street\nI'll be here when the light goes thin\n\n[Verse]\nYou set your keys beside your shoe\nWe watch a night bus cross the square\nNothing we need to solve tonight\nThere's room beside the folding chair\n\n[Chorus]\nThere's a chair out here if you want it\nI won't ask where you have been\nSit down, face the quiet street\nI'll be here when the light goes thin",
+      "lyricsTiming": [
+        {
+          "line": 1,
+          "start": 13.86,
+          "end": 16.297
+        },
+        {
+          "line": 2,
+          "start": 17.163,
+          "end": 19.411
+        },
+        {
+          "line": 3,
+          "start": 20.611,
+          "end": 22.891
+        },
+        {
+          "line": 4,
+          "start": 23.123,
+          "end": 26.337
+        },
+        {
+          "line": 7,
+          "start": 26.573,
+          "end": 29.235
+        },
+        {
+          "line": 8,
+          "start": 29.902,
+          "end": 32.379
+        },
+        {
+          "line": 9,
+          "start": 33.184,
+          "end": 35.699
+        },
+        {
+          "line": 10,
+          "start": 36.256,
+          "end": 39.222
+        },
+        {
+          "line": 13,
+          "start": 49.248,
+          "end": 51.681
+        },
+        {
+          "line": 14,
+          "start": 52.623,
+          "end": 55.196
+        },
+        {
+          "line": 15,
+          "start": 55.976,
+          "end": 58.619
+        },
+        {
+          "line": 16,
+          "start": 58.619,
+          "end": 61.814
+        },
+        {
+          "line": 19,
+          "start": 61.98,
+          "end": 64.714
+        },
+        {
+          "line": 20,
+          "start": 65.331,
+          "end": 67.74
+        },
+        {
+          "line": 21,
+          "start": 68.608,
+          "end": 71.211
+        },
+        {
+          "line": 22,
+          "start": 71.642,
+          "end": 76.335
+        }
+      ]
+    },
+    {
+      "title": "북쪽 없는 나침반",
+      "file": "pocket-compass-without-north.mp3",
+      "cover": "pocket-compass-without-north.webp",
+      "duration": 168.0,
+      "date": "2026-11-27",
+      "genre": "현악·아르페지오 실내악",
+      "description": "짧게 튕기는 음과 길게 긋는 현이 교차하는 곡. 방향을 정하기 전에 주변의 소리를 듣는 장면을 그려요.",
+      "album": "",
+      "trackNumber": null,
+      "instrumental": true,
+      "prompt": {
+        "style": "Instrumental independent chamber minimalism in irregular 3+2 at ~83 BPM, isolated hammered dulcimer strokes with long resonance and a bowed viola harmonics answer, no vocals, synth or booming percussion. Open spare sonic field; briefly narrow to two notes, then finish on an airy held second.",
+        "lyricsSummary": "가사 없는 연주곡"
+      }
+    }
+  ],
+  "albums": [
+    {
+      "title": "마지막 상영 뒤",
+      "slug": "after-the-last-screening",
+      "concept": "폐관하는 동네 영화관의 마지막 근무를 따라가며, 한 공간을 기억하는 데 서로 다른 방식의 작별이 필요하다는 이야기.",
+      "cover": "after-the-last-screening.webp"
+    },
+    {
+      "title": "바늘 한 칸",
+      "slug": "one-visible-stitch",
+      "concept": "터진 가방을 동네 수선집에 맡겼다가 다시 메기까지, 도움을 청하고 기다리고 수선 자국과 살아가는 세 장면.",
+      "cover": "one-visible-stitch.webp"
+    },
+    {
+      "title": "물이 빠진 자리",
+      "slug": "low-tide-shift",
+      "concept": "새벽 수위 관측조가 모래 위 발자국, 가장 오래된 관측표, 돌아온 물을 차례로 보고 기록을 후임에게 넘기는 세 곡.",
+      "cover": "low-tide-shift.webp"
+    }
+  ]
+}

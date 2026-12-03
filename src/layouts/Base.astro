@@ -1,0 +1,58 @@
+---
+import { url } from '../lib/url';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+interface Props { canonicalPath?: string; title?: string; description?: string; image?: { src: string; alt: string; width: number; height: number }; noindex?: boolean; }
+const { canonicalPath, title, description = SITE_DESCRIPTION, image, noindex = false } = Astro.props;
+const imageUrl = image ? new URL(url(image.src), Astro.site) : undefined;
+const fullTitle = title ? `${title} | ${SITE_TITLE}` : SITE_TITLE;
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="google-site-verification" content="EAnVSPz_5ntB2Q2DVJX6Oy675eSKMVgWvfG5X3eFeWY" />
+    <meta name="msvalidate.01" content="659387B94FA652B1430895A0395E701D" />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex,follow" />}
+    <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href={url('/rss.xml')} />
+    <link rel="sitemap" href={url('/sitemap-index.xml')} />
+    <link rel="stylesheet" href={url('/fonts/pretendardvariable-dynamic-subset.css')} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    {image && imageUrl && <>
+      <meta property="og:image" content={imageUrl} />
+      <meta property="og:image:alt" content={image.alt} />
+      <meta property="og:image:width" content={image.width} />
+      <meta property="og:image:height" content={image.height} />
+      <meta property="og:image:type" content="image/webp" />
+      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:image" content={imageUrl} />
+      <meta name="twitter:image:alt" content={image.alt} />
+    </>}
+    <meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F0F0E" media="(prefers-color-scheme: dark)" />
+    <script is:inline>
+      (function () {
+        var s = localStorage.getItem('theme');
+        var dark = s ? s === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
+    <script type="application/ld+json" set:html={JSON.stringify({"@context": "https://schema.org", "@graph": [{"@type": "Blog", "@id": "https://dustfactory.dev/blog/#blog", "url": "https://dustfactory.dev/blog/", "name": "Doyou's Blog", "inLanguage": "ko", "author": {"@id": "https://dustfactory.dev/#person"}}, {"@type": "Person", "@id": "https://dustfactory.dev/#person", "name": "Doyou Kim", "alternateName": ["김도유", "dustfactory"], "url": "https://dustfactory.dev/", "sameAs": ["https://github.com/dustfactory", "https://dustfactory.dev/blog/"]}]})} />
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <Header currentPath={canonicalPath} />
+    <main id="main"><slot /></main>
+    <Footer />
+  </body>
+</html>

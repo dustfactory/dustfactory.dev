@@ -1,0 +1,30 @@
+---
+import { categoryFor } from '../lib/categories';
+import { url } from '../lib/url';
+import { formatDate, readingMinutes, type Post } from '../lib/posts';
+interface Props { posts: Post[]; }
+const { posts } = Astro.props;
+---
+<ol class="post-list">
+  {posts.map((p, i) => (
+    <li class="post-item">
+      <a href={url(`/posts/${p.id}/`)} class:list={["post-link", { "has-thumbnail": p.data.thumbnail }]}>
+        <span class="post-index" aria-hidden="true">{String(posts.length - i).padStart(2, '0')}</span>
+        <div class="post-body">
+          <h3 class="post-title">{p.data.title}</h3>
+          <p class="post-desc">{p.data.description}</p>
+          <p class="post-meta">
+            <span class="post-category">{categoryFor(p).label}</span>
+            <span class="dot" aria-hidden="true"></span>
+            <time datetime={p.data.pubDate.toISOString()}>{formatDate(p.data.pubDate)}</time>
+            <span class="dot" aria-hidden="true"></span>
+            <span>{readingMinutes(p.body)}분 읽기</span>
+            {p.data.tags.length > 0 && <span class="dot" aria-hidden="true"></span>}
+            {p.data.tags.length > 0 && <span class="post-tags">{p.data.tags.map((t) => `#${t}`).join('  ')}</span>}
+          </p>
+        </div>
+        {p.data.thumbnail && <img class="post-thumbnail" src={url(p.data.thumbnail.src)} alt={p.data.thumbnail.alt} width={p.data.thumbnail.width} height={p.data.thumbnail.height} loading="lazy" decoding="async" />}
+      </a>
+    </li>
+  ))}
+</ol>

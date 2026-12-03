@@ -1,0 +1,482 @@
+---
+import Icon from '../components/Icon.astro';
+import { SITE_TITLE } from '../consts';
+import { url } from '../lib/url';
+import {
+  MusicNote01Icon, PlayIcon, PauseIcon, SkipBackIcon, SkipForwardIcon,
+  VolumeHighIcon, VolumeMuteIcon, ShuffleIcon, RepeatIcon, RepeatOneIcon,
+  Home01Icon, BookOpen01Icon, Menu01Icon, ArrowDown01Icon, Playlist01Icon,
+} from '@hugeicons/core-free-icons';
+
+const title = `Music | ${SITE_TITLE}`;
+const description = 'Suno로 만든 곡을 모아 두는 도유의 음악 페이지.';
+const canonical = new URL('/music/', Astro.site);
+const nav = [
+  { href: '/music/', label: 'Music', icon: MusicNote01Icon, current: true },
+  { href: url('/'), label: '블로그', icon: BookOpen01Icon },
+  { href: '/', label: '홈', icon: Home01Icon },
+];
+---
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101011" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
+  <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href={url('/rss.xml')} />
+  <link rel="sitemap" href={url('/sitemap-index.xml')} />
+  <link rel="stylesheet" href={url('/fonts/pretendardvariable-dynamic-subset.css')} />
+  <link rel="stylesheet" href={url('/music/albums-v1.css')} />
+  <link rel="stylesheet" href={url('/music/lyrics-v1.css')} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+</head>
+<body>
+  <div class="music" data-music data-catalog={url('/music/tracks.json')}>
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <header class="music-header">
+      <details class="mobile-menu">
+        <summary aria-label="메뉴"><Icon icon={Menu01Icon} size={22} /></summary>
+        <nav aria-label="주요 메뉴">
+          {nav.map(item => <a href={item.href} aria-current={item.current ? 'page' : undefined}><Icon icon={item.icon} />{item.label}</a>)}
+        </nav>
+      </details>
+      <a class="brand" href="/music/"><Icon icon={MusicNote01Icon} size={21} />Dustfactory Music</a>
+    </header>
+    <aside class="rail">
+      <nav aria-label="주요 메뉴">
+        {nav.map(item => <a href={item.href} aria-current={item.current ? 'page' : undefined}><Icon icon={item.icon} /><span>{item.label}</span></a>)}
+      </nav>
+    </aside>
+
+    <main id="main" class="music-grid">
+      <section class="collection" aria-labelledby="music-title">
+        <div class="art collection-art" data-artwork>
+          <img alt="" width="400" height="400" hidden />
+          <span class="art-placeholder" aria-hidden="true"></span>
+        </div>
+        <h1 id="music-title">Music</h1>
+        <p class="music-intro">Suno로 만든 곡을 모아 둡니다.</p>
+      </section>
+
+      <section class="library" aria-labelledby="tracks-heading">
+        <div class="section-head">
+          <h2 id="tracks-heading" tabindex="-1">곡 목록</h2>
+          <span class="count" data-count aria-label="곡 수">0곡</span>
+        </div>
+        <p class="catalog-status" data-catalog-status role="status">아직 공개한 곡이 없어요.</p>
+        <div data-tracks hidden>
+          <section class="release-group" data-album-section aria-labelledby="album-heading" hidden>
+            <h3 id="album-heading">앨범</h3>
+            <div data-albums></div>
+          </section>
+          <section class="release-group" data-single-section aria-labelledby="single-heading" hidden>
+            <h3 id="single-heading">싱글</h3>
+            <ol class="tracks" data-singles></ol>
+          </section>
+        </div>
+        <template data-album-template>
+          <details class="album">
+            <summary class="album-summary">
+              <span class="album-art"><img alt="" width="56" height="56" loading="lazy" hidden /><span><Icon icon={MusicNote01Icon} size={20} /></span></span>
+              <span class="album-copy"><strong></strong><small></small></span>
+              <span class="album-meta"><small></small><Icon icon={ArrowDown01Icon} size={18} class="album-chevron" /></span>
+            </summary>
+            <ol class="tracks"></ol>
+          </details>
+        </template>
+        <template data-track-template>
+          <li>
+            <button type="button" class="track">
+              <span class="track-number" aria-hidden="true"></span>
+              <span class="track-art"><img alt="" width="40" height="40" loading="lazy" hidden /><span><Icon icon={MusicNote01Icon} size={17} /></span></span>
+              <span class="track-text"><strong></strong><small></small></span>
+              <span class="track-duration"></span>
+            </button>
+          </li>
+        </template>
+        <noscript><p class="catalog-status">곡을 재생하려면 자바스크립트를 켜 주세요.</p></noscript>
+      </section>
+
+    </main>
+
+    <audio preload="none"></audio>
+    <div class="dock" data-dock aria-label="음악 플레이어" role="region">
+      <div class="deck" data-deck>
+        <div class="now">
+          <div class="art current-art" data-artwork>
+            <img alt="" width="52" height="52" hidden />
+            <span class="art-placeholder" aria-hidden="true"></span>
+          </div>
+          <div class="now-info">
+            <p data-current-title>선택된 곡 없음</p>
+            <p data-current-desc hidden></p>
+            <span class="lyric-kind" data-instrumental-label hidden>연주곡</span>
+            <button type="button" class="lyrics-toggle" data-lyrics-toggle aria-expanded="false" aria-controls="player-lyrics" hidden>가사</button>
+          </div>
+          <button class="expand-player" type="button" data-open-player aria-label="지금 재생 열기" aria-haspopup="dialog" aria-controls="now-playing" disabled></button>
+        </div>
+        <div class="progress">
+          <input data-seek aria-label="재생 위치" aria-valuetext="0:00" type="range" min="0" max="0" step="0.1" value="0" disabled />
+          <div class="times"><span data-elapsed>0:00</span><span data-duration>0:00</span></div>
+        </div>
+        <div class="controls" aria-label="재생 제어" role="group">
+          <button class="control mode" type="button" data-shuffle aria-label="셔플" title="셔플" aria-pressed="false" disabled><Icon icon={ShuffleIcon} size={20} /></button>
+          <button class="control" type="button" data-prev aria-label="이전 곡" title="이전 곡" disabled><Icon icon={SkipBackIcon} size={22} /></button>
+          <button class="control primary" type="button" data-play aria-label="재생" title="재생" disabled><Icon icon={PlayIcon} size={26} class="play-glyph" /><Icon icon={PauseIcon} size={26} class="pause-glyph" /></button>
+          <button class="control" type="button" data-next aria-label="다음 곡" title="다음 곡" disabled><Icon icon={SkipForwardIcon} size={22} /></button>
+          <button class="control mode" type="button" data-repeat data-mode="off" aria-label="반복: 끔" title="반복: 끔" disabled><Icon icon={RepeatIcon} size={20} class="repeat-glyph" /><Icon icon={RepeatOneIcon} size={20} class="repeat-one-glyph" /></button>
+        </div>
+        <div class="volume">
+          <button class="control volume-button" type="button" data-mute aria-label="음소거" aria-pressed="false" title="음소거" disabled><Icon icon={VolumeHighIcon} size={19} class="volume-glyph" /><Icon icon={VolumeMuteIcon} size={19} class="muted-glyph" /></button>
+          <input data-volume aria-label="볼륨" type="range" min="0" max="1" step="0.01" value="0.8" disabled />
+        </div>
+
+        <section class="lyrics-panel" data-lyrics-panel id="player-lyrics" aria-labelledby="lyrics-heading" hidden>
+          <div class="lyrics-panel-head"><h2 id="lyrics-heading">가사</h2><button class="control lyrics-close" type="button" data-lyrics-close aria-label="가사 닫기"><Icon icon={ArrowDown01Icon} size={19} /></button></div>
+          <div class="lyrics-copy" data-lyrics-copy tabindex="0" aria-label="곡 가사"></div>
+        </section>
+        <p class="playback-status" data-playback-status role="status"></p>
+      </div>
+    </div>
+
+    <dialog id="now-playing" aria-labelledby="now-playing-title" data-player-dialog>
+      <div class="dialog-header">
+        <button class="control" type="button" data-close-player aria-label="지금 재생 닫기" autofocus><Icon icon={ArrowDown01Icon} size={24} /></button>
+        <h2 id="now-playing-title">지금 재생</h2>
+      </div>
+      <div data-player-slot></div>
+      <button class="queue-button" type="button" data-show-queue>
+        <Icon icon={Playlist01Icon} />곡 목록
+      </button>
+    </dialog>
+  </div>
+  <script type="module" src={url('/music/player-v5.js')} is:inline></script>
+</body>
+</html>
+
+<style is:global>
+  :root {
+    color-scheme: dark;
+    --base: #101011;
+    --rail: #141415;
+    --dock: #222223;
+    --line: #ffffff19;
+    --ink: #f5f3f2;
+    --muted: #b6b2b3;
+    --accent: #dfb6a2;
+    --header-height: 64px;
+    --rail-width: 184px;
+    --dock-height: 78px;
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    background: var(--base);
+    color: var(--ink);
+    font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .skip { position: fixed; z-index: 5; top: 8px; left: 8px; padding: 10px; background: var(--dock); }
+  .skip:not(:focus) { clip-path: inset(50%); }
+
+  .music {
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+    grid-template-rows: var(--header-height) 1fr;
+    background: radial-gradient(ellipse 940px 540px at 49% 0, #292224, transparent);
+    padding-bottom: calc(var(--dock-height) + var(--safe-bottom));
+  }
+  .music-header {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-inline: 22px;
+    background: var(--rail);
+    border-bottom: 1px solid var(--line);
+  }
+  .brand { display: inline-flex; align-items: center; gap: 9px; font-size: 17px; font-weight: 720; letter-spacing: -.025em; }
+  .brand svg { color: var(--accent); flex: none; }
+  .rail { background: var(--rail); border-right: 1px solid var(--line); padding: 17px 12px; }
+  .rail nav, .mobile-menu nav { display: grid; gap: 4px; }
+  .rail a, .mobile-menu nav a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 44px;
+    padding: 0 12px;
+    border-radius: 7px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 580;
+  }
+  .rail a:hover, .mobile-menu nav a:hover, nav [aria-current="page"] { background: #ffffff12; }
+  .rail [aria-current="page"], .mobile-menu [aria-current="page"] { color: var(--ink); }
+  .mobile-menu { display: none; }
+
+  .music-grid {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr);
+    align-items: start;
+    align-content: start;
+    gap: clamp(36px, 5.5vw, 88px);
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+    padding: clamp(44px, 7vh, 88px) clamp(28px, 4.6vw, 78px) 48px;
+  }
+  .collection { min-width: 0; text-align: center; }
+  .art {
+    position: relative;
+    flex: none;
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: #292426;
+    border-radius: 8px;
+  }
+  .art img, .art-placeholder { display: block; width: 100%; height: 100%; }
+  .art img { object-fit: cover; }
+  .art-placeholder {
+    background:
+      radial-gradient(ellipse at 62% 37%, #efbca77d 0%, transparent 46%),
+      repeating-radial-gradient(ellipse at 54% 55%, #ead7ce17 0 1px, transparent 1px 4px),
+      conic-gradient(from 25deg at 54% 55%, #452e37, #865e64, #302737, #67485d, #452e37);
+  }
+  .art-placeholder::before {
+    content: "";
+    position: absolute;
+    inset: 18%;
+    border-radius: 50%;
+    border: 1px solid #f9d9ca55;
+    box-shadow: 0 0 0 8px #281a3326, inset 0 0 0 14px #c6a9ab17;
+    background: radial-gradient(circle, #f2c4a5 0 3%, #382530 3.5% 14%, #e0a68d6b 14.5%, transparent 56%);
+  }
+  .collection-art { width: min(100%, 416px); margin-inline: auto; }
+  h1 { margin: 19px 0 5px; font-size: clamp(30px, 3.2vw, 46px); line-height: 1.05; letter-spacing: -.045em; }
+  .music-intro { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+
+  .library { min-width: 0; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 12px 0 14px; border-bottom: 1px solid var(--line); }
+  .section-head h2 { font-size: 19px; margin: 0; letter-spacing: -.02em; }
+  .count, .catalog-status { color: var(--muted); font-size: 14px; }
+  .catalog-status { margin: 0; padding-block: 20px; }
+  .tracks { list-style: none; margin: 0; padding: 0; }
+  .tracks li { border-bottom: 1px solid var(--line); }
+  .track {
+    display: grid;
+    grid-template-columns: 24px 44px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 67px;
+    padding: 8px;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: var(--ink);
+    text-align: left;
+    cursor: pointer;
+  }
+  .track:hover, .track[aria-current="true"] { background: #ffffff12; }
+  .track[aria-current="true"] strong { color: var(--accent); }
+  .track-number, .track-duration { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .track-art { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 4px; overflow: hidden; background: #302a2b; color: var(--muted); }
+  .track-art img { width: 100%; height: 100%; object-fit: cover; }
+  .track-text { min-width: 0; }
+  .track-text strong, .track-text small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .track-text strong { font-size: 15px; font-weight: 640; }
+  .track-text small { color: var(--muted); font-size: 12px; margin-top: 4px; }
+
+  .dock {
+    position: fixed;
+    z-index: 2;
+    inset: auto 0 0;
+    padding: 0 env(safe-area-inset-right, 0px) var(--safe-bottom) env(safe-area-inset-left, 0px);
+    background: var(--dock);
+    box-shadow: 0 -1px 0 var(--line);
+  }
+  .deck {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: 12px;
+    min-height: var(--dock-height);
+    padding: 5px clamp(16px, 2vw, 32px) 0;
+  }
+  .now { display: flex; align-items: center; gap: 12px; min-width: 0; position: relative; }
+  .current-art { width: 48px; border-radius: 5px; }
+  .now-info { min-width: 0; }
+  .now-info p { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  [data-current-title] { font-size: 15px; font-weight: 660; }
+  [data-current-desc] { color: var(--muted); font-size: 13px; padding-top: 3px; }
+  .expand-player { display: none; }
+  .controls, .volume, .times { display: flex; align-items: center; }
+  .controls { justify-content: center; gap: clamp(4px, 1vw, 15px); }
+  .control {
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .control:disabled { cursor: default; opacity: .36; }
+  .control:not(:disabled):hover { background: #ffffff17; }
+  .control.primary { width: 50px; height: 50px; background: var(--ink); color: var(--base); }
+  .control.primary:not(:disabled):hover { background: #dedbd9; }
+  .mode[aria-pressed="true"], [data-repeat]:not([data-mode="off"]) { color: var(--accent); background: #dfb6a217; }
+  .pause-glyph, [data-playing="true"] .play-glyph,
+  .repeat-one-glyph, [data-mode="one"] .repeat-glyph,
+  .muted-glyph, [data-mute][aria-pressed="true"] .volume-glyph { display: none; }
+  [data-playing="true"] .pause-glyph, [data-mode="one"] .repeat-one-glyph,
+  [data-mute][aria-pressed="true"] .muted-glyph { display: block; }
+
+  .volume { justify-self: end; width: min(100%, 140px); }
+  input[type="range"] {
+    --range-fill: var(--ink);
+    --range-track: #ffffff32;
+    --position: 0%;
+    display: block;
+    appearance: none;
+    background: transparent;
+    width: 100%;
+    min-width: 0;
+    height: 24px;
+    margin: 0;
+    cursor: pointer;
+  }
+  input[type="range"]:disabled { cursor: default; opacity: .45; }
+  input[type="range"]::-webkit-slider-runnable-track {
+    height: 3px;
+    background: linear-gradient(to right, var(--range-fill) var(--position), var(--range-track) var(--position));
+  }
+  input[type="range"]::-moz-range-track { height: 3px; background: var(--range-track); }
+  input[type="range"]::-moz-range-progress { height: 3px; background: var(--range-fill); }
+  input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 11px;
+    height: 11px;
+    margin-top: -4px;
+    background: var(--range-fill);
+    border-radius: 50%;
+  }
+  input[type="range"]::-moz-range-thumb { width: 11px; height: 11px; border: 0; border-radius: 50%; background: var(--range-fill); }
+  .dock .progress { position: absolute; inset: 0 0 auto; }
+  .dock .progress input {
+    --range-fill: var(--accent);
+    position: absolute;
+    inset: 0 0 auto;
+    height: 18px;
+    transform: translateY(-7px);
+  }
+  .dock .progress input:focus-visible { outline-offset: -2px; }
+  .dock .progress input:disabled::-webkit-slider-thumb { opacity: 0; }
+  .dock .progress input:disabled::-moz-range-thumb { opacity: 0; }
+  .times { justify-content: space-between; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .dock .times { position: absolute; right: clamp(16px, 2vw, 32px); top: -23px; gap: 8px; padding: 3px 6px; background: var(--base); border-radius: 4px; pointer-events: none; }
+  .dock .times span + span::before { content: "/"; margin-right: 8px; }
+  .dock:has(input:disabled) .times { display: none; }
+  .dock .deck:not(:hover):not(:focus-within) .times { opacity: 0; }
+  .playback-status { margin: 0; color: var(--ink); font-size: 13px; line-height: 1.4; }
+  .playback-status:empty { display: none; }
+  .dock .playback-status { position: absolute; inset: auto 12px calc(100% + 24px); width: fit-content; padding: 9px 12px; background: var(--dock); border-radius: 5px; }
+
+  body:has(dialog[open]) { overflow: hidden; }
+  #now-playing {
+    position: fixed;
+    inset: 0;
+    color: var(--ink);
+    background: radial-gradient(ellipse at top, #34282b, var(--base) 62%);
+    border: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    padding: max(8px, env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) calc(22px + var(--safe-bottom)) max(20px, env(safe-area-inset-left, 0px));
+  }
+  .dialog-header { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; max-width: 520px; margin: auto; }
+  .dialog-header h2 { margin: 0; text-align: center; font-size: 14px; font-weight: 620; }
+  #now-playing .deck { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 10px 0 16px; max-width: 520px; margin-inline: auto; }
+  #now-playing .now { flex-direction: column; align-items: stretch; gap: 18px; }
+  #now-playing .current-art { width: min(100%, 44dvh, 380px); margin-inline: auto; }
+  #now-playing [data-current-title] { font-size: clamp(21px, 5vw, 30px); white-space: normal; overflow-wrap: anywhere; }
+  #now-playing [data-current-desc] { white-space: normal; overflow-wrap: anywhere; }
+  #now-playing .controls { justify-content: space-between; gap: 0; }
+  #now-playing .primary { width: 58px; height: 58px; }
+  #now-playing .volume { justify-self: stretch; width: 100%; }
+  .queue-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: min(100%, 520px);
+    min-height: 48px;
+    margin-inline: auto;
+    border: 0;
+    border-top: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    font-weight: 630;
+    cursor: pointer;
+  }
+  .queue-button:hover { background: #ffffff12; }
+
+  @media (max-width: 1099px) {
+    :root { --rail-width: 76px; }
+    .rail { padding-inline: 7px; }
+    .rail a { flex-direction: column; justify-content: center; gap: 5px; padding: 8px 2px; min-height: 58px; font-size: 11px; }
+    .music-grid { gap: clamp(26px, 4.6vw, 54px); }
+    .dock .volume { width: min(100%, 108px); }
+  }
+
+  @media (max-width: 719px) {
+    :root { --header-height: 58px; --dock-height: 66px; }
+    .music { display: block; background-size: 100% 430px; background-repeat: no-repeat; padding-bottom: 0; }
+    .music[data-has-tracks] { padding-bottom: calc(var(--dock-height) + var(--safe-bottom)); }
+    .music-header { height: var(--header-height); padding-inline: 10px; }
+    .rail { display: none; }
+    .mobile-menu { display: block; position: relative; z-index: 3; }
+    .mobile-menu summary { display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; list-style: none; border-radius: 6px; }
+    .mobile-menu summary::-webkit-details-marker { display: none; }
+    .mobile-menu nav { position: absolute; top: calc(100% + 8px); left: 0; min-width: 168px; padding: 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--dock); box-shadow: 0 8px 24px #0006; }
+    .music-grid { grid-template-columns: minmax(0, 1fr); padding: 28px 18px 32px; gap: 24px; }
+    .collection { display: grid; grid-template-columns: minmax(0, 1fr); text-align: left; }
+    h1 { grid-row: 1; margin: 0 0 5px; }
+    .music-intro { grid-row: 2; }
+    .collection-art { width: min(66%, 238px); margin: 20px auto 0; }
+    .section-head { padding-top: 4px; }
+    .track { grid-template-columns: 40px minmax(0, 1fr) auto; gap: 9px; padding-inline: 3px; }
+    .track-number { display: none; }
+    .track-art { width: 40px; height: 40px; }
+    .music:not([data-has-tracks]) .dock { display: none; }
+    .dock .deck { grid-template-columns: minmax(0, 1fr) auto; gap: 4px; padding: 2px 10px 0 12px; }
+    .dock .current-art { width: 44px; }
+    .dock .now { gap: 9px; }
+    .dock .expand-player { display: block; position: absolute; inset: -5px 0; width: 100%; background: transparent; border: 0; border-radius: 4px; cursor: pointer; }
+    .dock .progress { position: absolute; top: 0; left: 0; width: 100%; height: 2px; background: linear-gradient(to right, var(--accent) var(--played, 0%), #ffffff28 var(--played, 0%)); }
+    .dock .progress input, .dock .times, .dock .volume, .dock .mode, .dock [data-prev] { display: none; }
+    .dock .controls { gap: 0; }
+    .dock .control.primary { width: 44px; height: 44px; color: var(--ink); background: transparent; }
+    .dock .control.primary:hover { background: #ffffff17; }
+  }
+
+  @media (min-width: 720px) {
+    .rail { position: sticky; top: 0; align-self: start; min-height: calc(100svh - var(--header-height) - var(--dock-height) - var(--safe-bottom)); }
+  }
+</style>

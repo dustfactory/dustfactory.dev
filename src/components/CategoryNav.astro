@@ -1,0 +1,18 @@
+---
+import { categoryCounts } from '../lib/categories';
+import type { Post } from '../lib/posts';
+import { url } from '../lib/url';
+interface Props { posts: Post[]; active?: string; }
+const { posts, active = 'all' } = Astro.props;
+---
+<nav class="category-nav" aria-label="글 카테고리">
+  <a href={url('/categories/')} aria-current={active === 'all' ? 'page' : undefined}>전체 <span>{posts.length}</span></a>
+  {categoryCounts(posts).map(c => <a href={url(`/categories/${c.id}/`)} aria-current={active === c.id ? 'page' : undefined}>{c.label} <span>{c.count}</span></a>)}
+</nav>
+<style>
+.category-nav { display:flex; flex-wrap:wrap; gap:8px; padding:0 0 24px; }
+.category-nav a { display:inline-flex; align-items:center; gap:7px; min-height:44px; padding:8px 13px; border:1px solid var(--line); border-radius:8px; font-size:14px; color:var(--ink-2); }
+.category-nav a:hover { border-color:var(--ink); }
+.category-nav a[aria-current='page'] { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+.category-nav span { font-size:12px; font-variant-numeric:tabular-nums; opacity:.75; }
+</style>

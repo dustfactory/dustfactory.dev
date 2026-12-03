@@ -1,0 +1,73 @@
+---
+interface Props { post: string; }
+const {post}=Astro.props;
+---
+<section class="comments" data-post={post} aria-labelledby="comments-title">
+  <h2 id="comments-title">댓글</h2>
+  <p class="comment-note">닉네임과 댓글은 공개돼요. 비밀번호는 수정·삭제할 때 필요하며 복구할 수 없어요. 다른 곳에서 쓰는 비밀번호는 피해주세요.</p>
+  <p class="comment-note">접속 주소는 도배 방지를 위해 잠시 메모리에서만 처리하고 댓글에는 저장하지 않아요. 개인정보나 광고성 댓글은 남기지 말아 주세요.</p>
+  <form class="comment-form">
+    <div class="comment-fields">
+      <label>닉네임<input name="nickname" maxlength="30" required autocomplete="off" /></label>
+      <label>댓글 비밀번호<input name="password" type="password" minlength="10" maxlength="128" required autocomplete="new-password" placeholder="10자 이상" /></label>
+    </div>
+    <label>댓글<textarea name="body" rows="4" maxlength="2000" required></textarea></label>
+    <label class="trap" aria-hidden="true">웹사이트<input name="website" tabindex="-1" autocomplete="off" /></label>
+    <button type="submit">댓글 남기기</button>
+  </form>
+  <p class="comment-status" role="status" aria-live="polite"></p>
+  <div class="comment-list"></div>
+  <button class="comment-more" type="button" hidden>이전 댓글 보기</button>
+  <noscript>댓글을 읽거나 작성하려면 JavaScript를 켜 주세요.</noscript>
+</section>
+<script>
+const root=document.querySelector<HTMLElement>('.comments');
+if(root) {
+ const form=root.querySelector<HTMLFormElement>('form')!;
+ const status=root.querySelector<HTMLElement>('.comment-status')!;
+ const list=root.querySelector<HTMLElement>('.comment-list')!;
+ const more=root.querySelector<HTMLButtonElement>('.comment-more')!;
+ const endpoint='/blog-comments/comments'; let next: string|null=null;
+ type Comment={id:string;nickname:string;body:string;created:string;updated:string|null};
+ const node=(tag:string,text:string)=>{const el=document.createElement(tag);el.textContent=text;return el;};
+ async function request(method:string,data:object) {
+  const response=await fetch(endpoint,{method,headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const result=await response.json();if(!response.ok)throw Error(result.error || '처리하지 못했어요.');return result;
+ }
+ function render(comment:Comment) {
+  const item=node('article','');item.className='comment-item';
+  const header=node('div','');header.className='comment-meta';header.append(node('strong',comment.nickname));
+  const date=node('time',new Date(comment.created).toLocaleDateString('ko-KR')+(comment.updated?' · 수정됨':''));header.append(date);
+  const body=node('p',comment.body);body.className='comment-body';item.append(header,body);
+  const edit=node('button','수정') as HTMLButtonElement, remove=node('button','삭제') as HTMLButtonElement;
+  edit.type=remove.type='button';item.append(edit,remove);
+  function editor(mode:'PATCH'|'DELETE') {
+   item.querySelector('.comment-editor')?.remove();
+   const panel=document.createElement('form');panel.className='comment-editor';
+   const passLabel=node('label','댓글 비밀번호'),pass=document.createElement('input');pass.type='password';pass.minLength=10;pass.maxLength=128;pass.required=true;pass.autocomplete='current-password';passLabel.append(pass);panel.append(passLabel);
+   const text=document.createElement('textarea');text.value=comment.body;text.maxLength=2000;text.required=true;text.rows=4;
+   if(mode==='PATCH'){const label=node('label','수정할 댓글');label.append(text);panel.append(label);}else panel.append(node('p','이 댓글을 삭제할까요? 삭제하면 되돌릴 수 없어요.'));
+   const submit=node('button',mode==='PATCH'?'수정 저장':'삭제 확인') as HTMLButtonElement;submit.type='submit';
+   const cancel=node('button','취소') as HTMLButtonElement;cancel.type='button';cancel.onclick=()=>{panel.remove();(mode==='PATCH'?edit:remove).focus();};panel.append(submit,cancel);
+   panel.onsubmit=async e=>{e.preventDefault();submit.disabled=true;try{await request(mode,{id:comment.id,password:pass.value,body:text.value});await load();status.textContent=mode==='PATCH'?'수정했어요.':'삭제했어요.';}catch(e){status.textContent=(e as Error).message;}finally{submit.disabled=false;pass.value='';}};
+   item.append(panel);pass.focus();
+  }
+  edit.onclick=()=>editor('PATCH');remove.onclick=()=>editor('DELETE');return item;
+ }
+ async function load(append=false) {
+  const query=new URLSearchParams({post:root!.dataset.post!});if(append&&next)query.set('before',next);
+  const response=await fetch(endpoint+'?'+query);const data=await response.json();if(!response.ok)throw Error(data.error||'댓글을 불러오지 못했어요.');
+  if(!append)list.replaceChildren();for(const comment of data.comments)list.append(render(comment));next=data.next;more.hidden=!next;
+  if(!list.childElementCount)list.append(node('p','아직 댓글이 없어요.'));
+ }
+ form.onsubmit=async e=>{e.preventDefault();const button=form.querySelector<HTMLButtonElement>('button')!;button.disabled=true;status.textContent='저장하고 있어요.';
+  const fields=new FormData(form);
+  try{await request('POST',{post:root.dataset.post,nickname:fields.get('nickname'),password:fields.get('password'),body:fields.get('body'),website:fields.get('website')});form.reset();await load();status.textContent='댓글을 남겼어요.';}catch(e){status.textContent=(e as Error).message;}finally{button.disabled=false;}
+ };
+ more.onclick=async()=>{more.disabled=true;try{await load(true);}catch(e){status.textContent=(e as Error).message;}finally{more.disabled=false;}};
+ load().catch(()=>{status.textContent='지금은 댓글을 불러올 수 없어요. 잠시 후 새로고침해 주세요.';});
+}
+</script>
+<style is:global>
+.comments{scroll-margin-top:88px;max-width:680px;margin:64px auto 0;border-top:1px solid var(--line);padding-top:32px}.comments h2{font-size:24px;font-weight:600}.comment-note{color:var(--muted);font-size:14px}.comment-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.comments label{display:block;font-size:14px;margin-bottom:16px}.comments input,.comments textarea{display:block;width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:6px;box-sizing:border-box}.comments textarea{resize:vertical;min-height:100px}.comments button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:8px 14px;cursor:pointer;margin-right:8px}.comments button:disabled{opacity:.5;cursor:wait}.comment-form>button{background:var(--ink);color:var(--bg)}.comment-item{padding:24px 0;border-bottom:1px solid var(--line)}.comment-meta{display:flex;gap:12px;flex-wrap:wrap;font-size:14px}.comment-meta time{color:var(--muted)}.comment-body{white-space:pre-wrap;overflow-wrap:anywhere}.comment-editor{margin-top:16px;padding:16px;background:var(--surface);border-radius:8px}.trap{position:absolute!important;left:-10000px!important}.comment-status{font-size:14px;min-height:24px}.comment-more{margin-top:16px}@media(max-width:480px){.comment-fields{grid-template-columns:1fr;gap:0}.comments{margin-top:40px}}
+</style>

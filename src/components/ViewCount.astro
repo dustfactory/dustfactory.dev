@@ -1,0 +1,34 @@
+---
+interface Props { post: string; }
+const { post } = Astro.props;
+---
+<span class="view-count" data-post={post} hidden title="측정 시작 이후 글을 연 횟수입니다. 방문자 수와 다르며 같은 탭의 재열람은 제외합니다.">
+  <span class="view-count-value"></span>
+</span>
+<script>
+ const el=document.querySelector<HTMLElement>('.view-count');
+ if(el?.dataset.post){
+  const endpoint='/blog-comments/views?post='+encodeURIComponent(el.dataset.post);
+  const key='blog-view:'+el.dataset.post;
+  const render=(data:{count:number;startedAt:string})=>{
+   if(!Number.isSafeInteger(data.count)||data.count<0||!Number.isFinite(Date.parse(data.startedAt)))return;
+   el.querySelector('.view-count-value')!.textContent=`조회 ${data.count.toLocaleString('ko-KR')}`;
+   el.title=`${new Date(data.startedAt).toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul'})}부터 측정한 열람 횟수. 방문자 수가 아니며 같은 탭의 재열람은 제외합니다. 쿠키·접속 주소는 집계에 저장하지 않습니다.`;
+   el.hidden=false;
+  };
+  fetch(endpoint).then(r=>r.ok?r.json():null).then(d=>{if(d)render(d)}).catch(()=>{});
+  let done=false; let timer:ReturnType<typeof setTimeout>|undefined;
+  const count=async()=>{
+   if(done||document.visibilityState!=='visible')return;
+   try{if(sessionStorage.getItem(key))return;}catch{ return; } // Storage disabled: read only, avoid repeat inflation.
+   done=true;
+   try{
+    const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});
+    if(r.ok){render(await r.json());sessionStorage.setItem(key,'1');}
+   }catch{} // Uncertain POST is not automatically retried.
+  };
+  const schedule=()=>{clearTimeout(timer);if(document.visibilityState==='visible')timer=setTimeout(count,2000);};
+  document.addEventListener('visibilitychange',schedule);schedule();
+ }
+</script>
+<style>.view-count[hidden]{display:none!important}</style>

@@ -1,0 +1,28 @@
+<script>
+  document.querySelectorAll<HTMLPreElement>('.prose pre').forEach((pre) => {
+    const code = pre.querySelector('code');
+    if (!code || pre.dataset.toolsReady) return;
+    pre.dataset.toolsReady = 'true';
+    const original = code.textContent || '';
+    const lang = pre.dataset.language || code.className.replace('language-', '') || 'code';
+    const box = document.createElement('div'); box.className = 'code-tools';
+    const toolbar = document.createElement('div'); toolbar.className = 'code-toolbar';
+    const label = document.createElement('span'); label.textContent = lang.toUpperCase(); toolbar.append(label);
+    const status = document.createElement('span'); status.className = 'code-status'; status.setAttribute('role', 'status');
+    const copy = document.createElement('button'); copy.type = 'button'; copy.textContent = '코드 복사';
+    copy.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(original); status.textContent = '복사했어요'; }
+      catch { const range = document.createRange(); range.selectNodeContents(code); const selection = getSelection(); selection?.removeAllRanges(); selection?.addRange(range); status.textContent = '복사 권한이 없어요. 선택된 코드를 직접 복사해 주세요.'; }
+    });
+    toolbar.append(copy); pre.before(box); box.append(toolbar, pre, status);
+  });
+</script>
+<style is:global>
+  .code-tools { min-width: 0; margin-bottom: 1.4em; }
+  .code-tools pre { margin-bottom: .4em; }
+  .code-toolbar { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px; font-size:12px; }
+  .code-toolbar>span { margin-right:auto; }
+  .code-tools button { min-height:44px; padding:7px 12px; border:1px solid var(--line); border-radius:8px; background:var(--code-bg); color:var(--ink); cursor:pointer; font:inherit; font-size:13px; }
+  .code-tools button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .code-status { display:block; font-size:12px; }
+</style>

@@ -1,0 +1,58 @@
+---
+import Icon from './Icon.astro';
+import { Sun03Icon, Moon02Icon } from '@hugeicons/core-free-icons';
+import { url } from '../lib/url';
+import { SITE_TITLE } from '../consts';
+const { currentPath } = Astro.props as { currentPath?: string };
+const path = (currentPath ?? Astro.url.pathname.replace(/^\/blog/, '')) || '/';
+const nav = [
+  { href: '/', label: '글' },
+  { href: '/categories/', label: '카테고리' },
+  { href: '/wallpapers/', label: '배경화면' },
+  { href: '/about/', label: '소개' },
+];
+const active = (h: string) => (h === '/' ? path === '/' || path.startsWith('/posts') : path.startsWith(h.replace(/\/$/, '')));
+---
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href={url('/')} class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">{SITE_TITLE}</span>
+    </a>
+    <nav aria-label="주요 메뉴">
+      <ul>
+        {nav.map((n) => (
+          <li><a href={url(n.href)} aria-current={active(n.href) ? 'page' : undefined}>{n.label}</a></li>
+        ))}
+        <li><a href="/music/" aria-current={active('/music') ? 'page' : undefined}>Music</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="테마 전환">
+        <Icon icon={Sun03Icon as any} class="i-sun" />
+        <Icon icon={Moon02Icon as any} class="i-moon" />
+      </button>
+    </nav>
+  </div>
+</header>
+<script>
+  document.querySelector('.theme-toggle')?.addEventListener('click', () => {
+    const root = document.documentElement;
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    localStorage.setItem('theme', next);
+  });
+</script>
+
+<style>
+  .header-inner nav ul a { white-space: nowrap; }
+  .header-inner nav ul > li { flex: 0 0 auto; }
+  @media (max-width: 520px) {
+    .header-inner { height: auto; flex-wrap: wrap; gap: 6px; padding-block: 12px 10px; }
+    .header-inner nav { width: 100%; min-width: 0; justify-content: space-between; gap: 4px; }
+    .header-inner nav ul { gap: 1px; flex-wrap: wrap; }
+    .header-inner nav ul a { font-size: 13px; padding: 8px 9px; white-space: nowrap; }
+    .theme-toggle { flex: 0 0 36px; width: 36px; height: 36px; margin-left: 0; }
+  }
+  @media (max-width: 370px) {
+    .header-inner nav ul a { padding-inline: 6px; }
+  }
+</style>

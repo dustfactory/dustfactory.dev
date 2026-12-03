@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { GithubIcon, RssIcon, ArrowUpRight01Icon, QuillWrite02Icon } from '@hugeicons/core-free-icons';
+import { url } from '../lib/url';
+import { GITHUB, AUTHOR, SITE_TITLE } from '../consts';
+---
+<Base title="소개" description={`${SITE_TITLE}를 쓰는 사람`}>
+  <section class="wrap page-head about-head">
+    <span class="about-badge"><Icon icon={QuillWrite02Icon as any} size={36} /></span>
+    <div>
+      <p class="eyebrow">About</p>
+      <h1 class="page-title">{AUTHOR}</h1>
+    </div>
+  </section>
+  <section class="wrap prose about-prose">
+    <p>읽고, 만들고, 배운 것들을 천천히 적어 두는 공간이에요.</p>
+    <p>앱과 게임을 만드는 개발자 김도유예요. 일하면서 배운 것, 읽은 책과 글, 집에서 굴리는 작은 서버와 도구들에 대해 적습니다.</p>
+    <h2>여기서 다루는 것</h2>
+    <ul>
+      <li>일하면서 배운 것</li>
+      <li>읽은 책과 글에 대한 짧은 메모</li>
+      <li>집에서 굴리는 작은 서버와 도구들</li>
+    </ul>
+    <h2>연락</h2>
+    <div class="link-row">
+      <a class="link-card" href={GITHUB} rel="noopener"><Icon icon={GithubIcon as any} />GitHub<Icon icon={ArrowUpRight01Icon as any} size={16} class="trail" /></a>
+      <a class="link-card" href={url('/rss.xml')}><Icon icon={RssIcon as any} />RSS 구독<Icon icon={ArrowUpRight01Icon as any} size={16} class="trail" /></a>
+    </div>
+  </section>
+</Base>

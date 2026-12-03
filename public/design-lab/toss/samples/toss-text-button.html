@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko" data-brand="toss"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;unsafe-inline&#39;; style-src &#39;unsafe-inline&#39;; img-src data: blob:; media-src data: blob:; font-src data:; connect-src &#39;none&#39;; form-action &#39;none&#39;; base-uri &#39;none&#39;; object-src &#39;none&#39;"><title>TextButton</title>
+<style>:root{color-scheme:light;--demo-ink:#172136;--demo-text:#435169;--demo-line:#c8d2e1;--demo-accent:#1e5cdf;--demo-soft:#eaf1ff;font:14px/1.45 system-ui,-apple-system,"Noto Sans KR",sans-serif;color:var(--demo-ink);background:#f7f8fb}
+:root[data-brand=apple]{--demo-accent:#1760dc}
+:root[data-brand=cal]{--demo-accent:#232632;--demo-soft:#e9eaf0}
+*{box-sizing:border-box}
+html{margin:0;min-width:0}
+body{margin:0;padding:16px;overflow-wrap:anywhere}
+main{max-width:550px;margin-inline:auto;min-height:108px}
+a{color:var(--demo-accent);text-underline-offset:.15em}
+button,input,select,textarea{font:inherit;max-width:100%;color:inherit}
+input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea{border:1px solid var(--demo-line);border-radius:8px;padding:7px;background:#fff}
+button{cursor:pointer;border:1px solid var(--demo-line);padding:7px 10px;background:#fff;border-radius:8px}
+button:disabled{cursor:not-allowed;opacity:.55}
+:focus-visible{outline:3px solid var(--demo-accent);outline-offset:2px}
+svg,img{max-width:100%}
+h1,h2,h3,p{margin-top:0}p:last-child{margin-bottom:0}
+:where(dialog){max-width:calc(100% - 22px);border:1px solid var(--demo-line);border-radius:12px;padding:16px}
+::backdrop{background:#2028415c}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#191f28;font:16px/1.55 system-ui,sans-serif;padding:24px}main{max-width:390px;margin:auto}h2{font-size:24px;line-height:1.35;margin:8px 0 22px}h3{font-size:18px}p{color:#6b7684}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:12px 17px;background:#f2f4f6;color:#333d4b}button.primary{background:#3182f6;color:white}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #90c2ff;outline-offset:3px}button:active{transform:scale(.98)}.wide{width:100%}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.stack{display:grid;gap:12px}.card{background:#f2f4f6;padding:18px;border-radius:18px}.muted,small{color:#6b7684}.blue{color:#3182f6}.pill{display:inline-block;background:#e8f3ff;color:#1b64da;padding:3px 9px;border-radius:7px;font-size:13px}.solid{background:#3182f6;color:white}input:not([type=checkbox]):not([type=range]),textarea,select{width:100%;border:1px solid #d1d6db;border-radius:12px;padding:13px;background:white;color:#191f28}input[type=checkbox]{width:21px;height:21px;accent-color:#3182f6}input[type=range]{width:100%;accent-color:#3182f6}label{display:block}.line{border-bottom:1px solid #e5e8eb;padding:16px 0}output{display:block;margin-top:14px;color:#1b64da}dialog{border:0;border-radius:22px;padding:24px;max-width:360px;width:calc(100% - 32px)}dialog::backdrop{background:#0008}.close{float:right}progress{width:100%;height:14px;accent-color:#3182f6}.dots{display:flex;gap:8px}.dots button{flex:1}.selected{background:#e8f3ff!important;color:#1b64da!important}.icon{width:44px;height:44px;display:grid;place-items:center;background:#e8f3ff;border-radius:14px;font-size:23px}a{color:#1b64da}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.text{padding:8px 0;background:none;color:#1b64da}</style>
+</head><body><main><h2>포인트가 궁금하세요?</h2><button id="more" class="text">사용 방법 보기 →</button><p id="detail" hidden>포인트는 사용 가능한 혜택에서 쓸 수 있어요. 이 데모에서는 실제 사용되지 않아요.</p><button id="cancel" class="text" style="text-decoration:underline">안내 접기</button></main>
+<script>document.querySelector('#more').onclick=()=>document.querySelector('#detail').hidden=false;document.querySelector('#cancel').onclick=()=>document.querySelector('#detail').hidden=true</script>
+
+</body></html>

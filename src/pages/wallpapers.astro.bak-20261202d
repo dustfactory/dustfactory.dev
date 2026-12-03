@@ -1,0 +1,422 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { Cancel01Icon, Download04Icon, Link01Icon, Search01Icon } from '@hugeicons/core-free-icons';
+import list from '../data/wallpapers.json';
+import appUi from '../data/app-ui-wallpapers.json';
+import { url } from '../lib/url';
+type Variant = { key:string; label:string; width:number; height:number; preview:string; source:{type:'demo'|'local';file:string}|{type:'drive';key:string} };
+type Item = { id:string; title:string; category:string; tags:string[]; style:string; date:string; alt:string; variants:Variant[] };
+const items=[...(list as Item[]),...(appUi as Item[])].sort((a,b)=>b.date.localeCompare(a.date));
+const uiCount=appUi.length;
+const norm=(value:string)=>value.normalize('NFKC').trim().toLowerCase();
+const cats=Object.entries((list as Item[]).reduce<Record<string,number>>((m,i)=>{m[i.category]=(m[i.category]??0)+1;return m;}, {})).sort((a,b)=>b[1]-a[1]).slice(0,10);
+const suggestedTags = [...new Set(items.flatMap(item => item.tags))];
+const suggestedTerms = [...new Set([...cats.map(([name]) => name), ...suggestedTags])];
+const originalFile = (variant: Variant) => variant.source.type === 'demo'
+  ? variant.source.file.replace(/\.svg$/, '.png')
+  : variant.source.type === 'local' ? variant.source.file : undefined;
+---
+<Base title="배경화면 아카이브" description="휴대폰과 데스크톱용 오리지널 배경화면. 작품과 스타일을 검색하고 기기별 구도를 볼 수 있어요.">
+<section class="walls" aria-labelledby="wall-title">
+  <h1 class="visually-hidden" id="wall-title">배경화면</h1>
+  <header class="top">
+    <div class="search" role="search" aria-label="배경화면 검색">
+      <label for="wall-search" class="visually-hidden">작품 검색</label>
+      <Icon icon={Search01Icon} class="search-icon" size={19} />
+      <input id="wall-search" type="search" placeholder="제목, 태그, 스타일" autocomplete="off"/>
+      <button type="button" class="clear icon-btn" aria-label="검색어 지우기" hidden><Icon icon={Cancel01Icon} size={16} /><span class="visually-hidden">지우기</span></button>
+      <div class="search-suggestions" data-terms={JSON.stringify(suggestedTerms)} hidden>
+        <p>추천 검색어</p>
+        <div class="suggestion-list"></div>
+      </div>
+    </div>
+  </header>
+  <div class="chips" role="group" aria-label="카테고리">
+    <button type="button" data-cat="" aria-pressed="true">전체 <span>{items.length}</span></button>
+    {uiCount>0&&<button type="button" data-cat="App UI" aria-pressed="false">App UI <span>{uiCount}</span></button>}
+    {cats.map(([name,count])=><button type="button" data-cat={name} aria-pressed="false">{name} <span>{count}</span></button>)}
+  </div>
+  <p class="count badge" role="status">작품 {items.length}개</p>
+  <div class="columns">
+    <aside class="preview-dock" aria-label="선택한 작품" hidden>
+      <div class="preview" id="wall-preview">
+        <h2 class="visually-hidden" id="wall-preview-heading">선택한 작품 미리보기</h2>
+        <div class="preview-toolbar">
+          <button type="button" class="preview-close btn-secondary">닫기 <Icon icon={Cancel01Icon} size={16} /></button>
+          <div class="options pill-group" role="group" aria-label="미리보기 기기">
+            <button type="button" data-key="desktop" aria-pressed="true">데스크톱</button>
+            <button type="button" data-key="phone" aria-pressed="false">휴대폰</button>
+          </div>
+        </div>
+        <div class="preview-actions">
+          <button class="copy-link btn-secondary" type="button"><Icon icon={Link01Icon} size={17} /> 링크 복사</button>
+          <span class="copy-status" role="status"></span>
+        </div>
+        <p class="selection-status visually-hidden" role="status"></p>
+        {items.map(item=><div class="detail" data-detail={item.id} hidden>
+          {item.variants.map(v=><div data-variant={v.key} hidden>
+            <div class:list={['view',v.key]} style={`--ar:${v.width / v.height}`}><img data-src={url(v.preview)} alt={item.alt} width={v.width} height={v.height}/></div>
+            <div class="info">
+              <div><h3>{item.title}</h3><span class="badge dims">{v.width} × {v.height}</span></div>
+              {v.source.type === 'demo' ? <div class="files"><a class="btn-primary" href={url(v.source.file.replace(/\.svg$/,'.png'))} download aria-label={item.title+' '+v.label+' PNG 다운로드'}>PNG</a><a class="btn-secondary" href={url(v.source.file)} download aria-label={item.title+' '+v.label+' SVG 다운로드'}>SVG</a></div> : v.source.type === 'local' ? <div class="files"><a class="btn-primary" href={url(v.source.file)} download aria-label={item.title+' '+v.label+' WebP 다운로드'}>WebP 다운로드</a></div> : <small>원본 비공개</small>}
+            </div>
+          </div>)}
+          <p class="work-description">{item.alt}</p>
+          <p class="work-meta">MEONJI · {item.category} · {item.style}</p>
+        </div>)}
+        <section class="related" aria-labelledby="related-heading" hidden>
+          <h3 id="related-heading">같은 카테고리의 작품</h3>
+          <div class="related-list"></div>
+        </section>
+      </div>
+    </aside>
+    <section class="library" aria-labelledby="list-title">
+      <h2 id="list-title" class="visually-hidden">작품 목록</h2>
+      <div class="pins">
+        {items.map((item,i)=>{const v=item.variants.find(v=>v.key===(i%3===0?'phone':'desktop'))??item.variants[0];const file=originalFile(v);return <article id={item.id} class:list={['pin']} data-search={norm([item.title,item.category,item.style,...item.tags].join(' '))} data-cat={item.category}>
+          <button type="button" class="tile" data-pick={item.id} data-name={item.title} aria-controls="wall-preview" aria-pressed="false">
+            <span class="art" style={`aspect-ratio:${v.width}/${v.height}`}><img src={url(v.preview)} alt="" width={v.width} height={v.height} decoding="async" loading={i<8?'eager':'lazy'} fetchpriority={i<3?'high':undefined} /></span>
+            <span class="name">{item.title}</span><span class="tag">{item.style} · {item.tags[0]}</span>
+          </button>
+          {file && <a class="quick-dl btn-primary" href={url(file)} download aria-label={item.title+' '+v.label+' 원본 다운로드'}><Icon icon={Download04Icon} size={16} /> 원본</a>}
+        </article>})}
+      </div>
+      <p class="empty" role="status" hidden>일치하는 작품이 없어요. 다른 제목이나 태그로 찾아보세요.</p>
+    </section>
+  </div>
+  <dialog class="mobile-preview" aria-labelledby="wall-preview-heading"></dialog>
+</section>
+</Base>
+<script>
+const root=document.querySelector<HTMLElement>('.walls');
+if(root){
+  const $=<T extends HTMLElement>(selector:string)=>root.querySelector<T>(selector)!;
+  const doc=document.documentElement, siteHeader=document.querySelector<HTMLElement>('.site-header');
+  const behind=[siteHeader,...document.querySelectorAll<HTMLElement>('body > footer, body > .skip')].filter(e=>e!==null);
+  const inertBefore=new Map<HTMLElement,boolean>();
+  const mobile=matchMedia('(max-width: 760px)');
+  const pins=$<HTMLElement>('.pins'), library=$<HTMLElement>('.library'), dock=$<HTMLElement>('.preview-dock');
+  const preview=$<HTMLElement>('#wall-preview'), dialog=$<HTMLDialogElement>('.mobile-preview');
+  const closeButton=$<HTMLButtonElement>('.preview-close'), status=$<HTMLElement>('.selection-status');
+  const field=$<HTMLInputElement>('#wall-search'), clear=$<HTMLButtonElement>('.clear'), empty=$<HTMLElement>('.empty');
+  const chips=[...root.querySelectorAll<HTMLButtonElement>('.chips [data-cat]')];
+  const suggestions=$<HTMLElement>('.search-suggestions');
+  const suggestionList=$<HTMLElement>('.suggestion-list');
+  const termsForSuggestions: string[]=JSON.parse(suggestions.dataset.terms ?? '[]');
+  const copyLink=$<HTMLButtonElement>('.copy-link');
+  const copyStatus=$<HTMLElement>('.copy-status');
+  const related=$<HTMLElement>('.related');
+  const relatedList=$<HTMLElement>('.related-list');
+  let relatedFor: string|undefined;
+  const countEl=$<HTMLElement>('.count');
+  let activeCat='';
+  const cards=[...pins.querySelectorAll<HTMLElement>('.pin')];
+  for(let i=cards.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[cards[i],cards[j]]=[cards[j],cards[i]];}
+  const fragment=document.createDocumentFragment();
+  cards.forEach(card=>fragment.append(card));pins.append(fragment);
+  const tiles=[...pins.querySelectorAll<HTMLButtonElement>('[data-pick]')];
+  const details=[...preview.querySelectorAll<HTMLElement>('[data-detail]')];
+  const options=[...preview.querySelectorAll<HTMLButtonElement>('[data-key]')];
+  let mode:'mobile'|'desktop'|undefined, tile:HTMLButtonElement|undefined, key='desktop';
+  let pageY=0, firstPaneY=0, directionY=window.scrollY, suppressDirectionUntil=0;
+  function syncHeaderHeight(){
+    if(siteHeader)root.style.setProperty('--wall-site-head',siteHeader.getBoundingClientRect().height+'px');
+  }
+  syncHeaderHeight();
+  if(siteHeader)new ResizeObserver(syncHeaderHeight).observe(siteHeader);
+  function headerDirection(){
+    if(mode || performance.now()<suppressDirectionUntil)return;
+    const y=Math.max(0,window.scrollY);
+    if(y<=8){
+      delete doc.dataset.wallHeaderHidden;directionY=y;
+    }else if(Math.abs(y-directionY)>=9){
+      if(y>directionY)doc.dataset.wallHeaderHidden='true';
+      else delete doc.dataset.wallHeaderHidden;
+      directionY=y;
+    }
+  }
+  function toggleModeAria(){tiles.forEach(btn=>mobile.matches?btn.setAttribute('aria-haspopup','dialog'):btn.removeAttribute('aria-haspopup'));}
+  toggleModeAria();
+  window.addEventListener('scroll',headerDirection,{passive:true});
+  function render(){
+    const id=tile?.dataset.pick;
+    const selectedDetail=details.find(detail=>detail.dataset.detail===id);
+    const supported=[...selectedDetail?.querySelectorAll<HTMLElement>('[data-variant]')??[]].map(panel=>panel.dataset.variant);
+    if(supported.length&&!supported.includes(key))key=supported[0]??key;
+    options.forEach(btn=>btn.hidden=supported.length===1);
+    details.forEach(detail=>{
+      detail.hidden=detail.dataset.detail!==id;
+      detail.querySelectorAll<HTMLElement>('[data-variant]').forEach(panel=>{
+        panel.hidden=panel.dataset.variant!==key;
+        if(detail.hidden||panel.hidden)return;
+        const img=panel.querySelector<HTMLImageElement>('img[data-src]');
+        if(img?.dataset.src){img.src=img.dataset.src;delete img.dataset.src;}
+      });
+    });
+    tiles.forEach(btn=>btn.setAttribute('aria-pressed',String(btn===tile)));
+    options.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.key===key)));
+    if(relatedFor!==id){
+      relatedFor=id;
+      const category=tile?.closest<HTMLElement>('.pin')?.dataset.cat;
+      const matches=category ? tiles.filter(candidate=>candidate!==tile && candidate.closest<HTMLElement>('.pin')?.dataset.cat===category).slice(0,4) : [];
+      relatedList.replaceChildren(...matches.map(candidate=>{
+        const button=document.createElement('button');
+        button.type='button';
+        button.textContent=candidate.dataset.name ?? '';
+        button.addEventListener('click',()=>{
+          open(candidate);
+          if(mode==='mobile')dialog.scrollTop=0;
+          else dock.scrollTop=0;
+          closeButton.focus({preventScroll:true});
+        });
+        return button;
+      }));
+      related.hidden=matches.length===0;
+    }
+    copyStatus.textContent='';
+    status.textContent=tile ? tile.dataset.name+' 미리보기' : '';
+  }
+  function lockPage(){
+    pageY=window.scrollY;
+    doc.style.setProperty('--wall-page-top',-pageY+'px');
+    doc.classList.add('wallpaper-scroll-lock');
+  }
+  function unlockPage(y:number){
+    doc.classList.remove('wallpaper-scroll-lock');
+    doc.style.removeProperty('--wall-page-top');
+    suppressDirectionUntil=performance.now()+210;
+    window.scrollTo({top:y,behavior:'instant'});
+    directionY=window.scrollY;
+  }
+  function open(btn:HTMLButtonElement,viaLink=false){
+    const next=mobile.matches?'mobile':'desktop';
+    if(mode&&mode!==next)close(false);
+    if(mode===next){tile=btn;render();return;}
+    if(viaLink)btn.scrollIntoView({block:'center',behavior:'instant'});
+    const before=btn.getBoundingClientRect().top;
+    tile=btn;mode=next;key=next==='mobile'?'phone':'desktop';
+    lockPage();
+    if(mode==='mobile'){
+      dialog.append(preview);render();dialog.showModal();dialog.scrollTop=0;closeButton.focus({preventScroll:true});
+    }else{
+      root.classList.add('has-desktop-preview');dock.hidden=false;library.tabIndex=0;render();
+      behind.forEach(e=>{inertBefore.set(e,e.inert);e.inert=true;});
+      const bounds=library.getBoundingClientRect();
+      const anchor=Math.max(bounds.top+6,Math.min(before,bounds.bottom-100));
+      library.scrollTop+=btn.getBoundingClientRect().top-anchor;
+      firstPaneY=library.scrollTop;
+      closeButton.focus({preventScroll:true});
+    }
+  }
+  function close(restoreFocus=true){
+    if(!mode)return;
+    const was=mode, selected=tile, saved=pageY;
+    let resumeTile:HTMLElement|undefined, resumeTop=0;
+    if(was==='desktop'&&Math.abs(library.scrollTop-firstPaneY)>28){
+      const region=library.getBoundingClientRect();
+      resumeTile=cards.filter(card=>{
+        const r=card.getBoundingClientRect();
+        return !card.hidden&&r.top>=region.top-6&&r.top<region.bottom-20;
+      }).sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0];
+      if(resumeTile)resumeTop=Math.max(region.top,resumeTile.getBoundingClientRect().top);
+    }
+    mode=undefined;tile=undefined;render();
+    if(dialog.open)dialog.close();
+    if(preview.parentElement!==dock)dock.append(preview);
+    root.classList.remove('has-desktop-preview');dock.hidden=true;library.removeAttribute('tabindex');
+    inertBefore.forEach((previous,e)=>{e.inert=previous;});inertBefore.clear();
+    unlockPage(saved);
+    if(resumeTile){
+      window.scrollTo({top:window.scrollY+resumeTile.getBoundingClientRect().top-resumeTop,behavior:'instant'});
+      directionY=window.scrollY;
+    }
+    if(restoreFocus){
+      const focus=(resumeTile?.querySelector<HTMLButtonElement>('.tile'))??selected;
+      if(focus?.closest('.pin')?.hasAttribute('hidden'))field.focus({preventScroll:true});
+      else focus?.focus({preventScroll:true});
+    }
+  }
+  function fromHash(){
+    let id:string;
+    try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
+    const match=tiles.find(btn=>btn.dataset.pick===id);
+    if(match)open(match,true);
+  }
+  tiles.forEach(btn=>btn.addEventListener('click',()=>open(btn)));
+  options.forEach(btn=>btn.addEventListener('click',()=>{key=btn.dataset.key??'desktop';render();}));
+  closeButton.addEventListener('click',()=>close());
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close();});
+  dialog.addEventListener('click',e=>{if(e.target===dialog)close();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mode==='desktop'){e.preventDefault();close();}});
+  function filter(){
+    const terms=field.value.normalize('NFKC').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let visible=0;
+    cards.forEach(card=>{const show=(activeCat===''||card.dataset.cat===activeCat)&&terms.every(term=>card.dataset.search?.includes(term));card.hidden=!show;if(show)visible++;});
+    empty.hidden=visible>0;clear.hidden=!field.value;
+    countEl.textContent='작품 '+visible+'개';
+    if(mode==='desktop')library.scrollTop=0;
+  }
+  chips.forEach(btn=>btn.addEventListener('click',()=>{activeCat=btn.dataset.cat??'';chips.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));filter();}));
+  function showSuggestions(){
+    const query=field.value.normalize('NFKC').trim().toLowerCase();
+    const matches=termsForSuggestions.filter(term=>{
+      const normalized=term.normalize('NFKC').toLowerCase();
+      return normalized!==query && normalized.includes(query);
+    }).slice(0,8);
+    suggestionList.replaceChildren(...matches.map(term=>{
+      const button=document.createElement('button');
+      button.type='button';
+      button.textContent=term;
+      button.addEventListener('click',()=>{
+        field.value=term;
+        filter();
+        field.focus();
+        suggestions.hidden=true;
+      });
+      return button;
+    }));
+    suggestions.hidden=matches.length===0;
+  }
+  field.addEventListener('focus',showSuggestions);
+  field.addEventListener('input',()=>{filter();showSuggestions();});
+  field.closest('.search')?.addEventListener('focusout',event=>{
+    if(!(event.relatedTarget instanceof Node) || !field.closest('.search')?.contains(event.relatedTarget)) suggestions.hidden=true;
+  });
+  suggestions.parentElement?.addEventListener('keydown',event=>{
+    if(event.key==='Escape' && !suggestions.hidden){
+      event.stopPropagation();
+      field.focus();
+      suggestions.hidden=true;
+    }
+  });
+  copyLink.addEventListener('click',async()=>{
+    const id=tile?.dataset.pick;
+    if(!id)return;
+    const link=new URL(location.href);
+    link.hash=id;
+    try {
+      await navigator.clipboard.writeText(link.href);
+      if(tile?.dataset.pick===id)copyStatus.textContent='링크를 복사했어요.';
+    } catch {
+      if(tile?.dataset.pick===id)copyStatus.textContent='링크를 복사할 수 없어요.';
+    }
+  });
+  clear.addEventListener('click',()=>{field.value='';filter();field.focus();showSuggestions();});
+  window.addEventListener('hashchange',fromHash);
+  mobile.addEventListener('change',()=>{
+    const active=tile;
+    if(mode)close(false);
+    delete doc.dataset.wallHeaderHidden;toggleModeAria();directionY=window.scrollY;
+    if(active)open(active,true);
+  });
+  if(new URLSearchParams(location.search).get('category')==='App UI'){
+    chips.find(btn=>btn.dataset.cat==='App UI')?.click();
+  }
+  requestAnimationFrame(fromHash);
+}
+</script>
+<style>
+.walls{--wall-accent-hover:color-mix(in srgb,var(--accent) 88%,var(--ink));--wall-gap:clamp(14px,3vw,34px);width:min(1600px,calc(100% - clamp(24px,4vw,64px)));margin:auto;padding:clamp(14px,2vw,24px) 0 48px;color:var(--ink)}
+.top{display:flex;align-items:center;gap:10px;margin:0 0 16px;background:var(--bg);position:sticky;top:var(--wall-site-head,70px);z-index:16;padding:8px 0;transition:transform .2s ease}
+.search{display:flex;align-items:center;gap:7px;position:relative;width:100%}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.search input{box-sizing:border-box;min-width:0;width:100%;flex:1;height:44px;margin:0;padding:0 44px 0 43px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);color:inherit;font:inherit;font-size:14px}
+.search input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.search :global(.search-icon){position:absolute;left:15px;color:var(--muted);pointer-events:none}
+.search-suggestions{position:absolute;top:calc(100% + 6px);inset-inline:0;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--bg);box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.search-suggestions p{margin:0 0 8px;font-size:13px;color:var(--muted)}
+.suggestion-list{display:flex;flex-wrap:wrap;gap:6px}
+.suggestion-list :global(button){min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:13px;font-weight:500;cursor:pointer}
+.search input::-webkit-search-cancel-button{display:none}
+.btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;text-decoration:none}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 20px;border:1px solid var(--accent);border-radius:8px;background:var(--accent);color:var(--bg);font:inherit;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;text-decoration:none}
+.btn-secondary:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.btn-primary:hover{background:var(--wall-accent-hover);border-color:var(--wall-accent-hover)}
+.btn-primary:active{background:color-mix(in srgb,var(--accent) 80%,var(--ink))}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);cursor:pointer;flex-shrink:0}
+.icon-btn:hover{background:var(--surface)}
+.clear{position:absolute;right:4px;top:50%;transform:translateY(-50%);z-index:2}
+.pill-group{display:inline-flex;align-items:center;gap:2px;padding:6px;border-radius:999px;background:var(--surface)}
+.pill-group button{min-height:32px;padding:8px 14px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.pill-group button[aria-pressed=true]{background:var(--bg);color:var(--accent);box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.badge{display:inline-flex;align-items:center;min-height:24px;padding:4px 12px;border-radius:999px;background:var(--surface);color:var(--ink-2);font-size:13px;font-weight:500;line-height:1.4}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none;scroll-padding-inline:16px;mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent);-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent)}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.chips button span{font-weight:500;color:var(--muted);margin-inline-start:2px}
+.chips button:hover{border-color:var(--accent)}
+.chips button[aria-pressed=true]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.chips button[aria-pressed=true] span{color:inherit}
+.count{margin:0 0 12px}
+[hidden]{display:none!important}
+.columns{min-width:0}
+.preview-dock{min-width:0;min-height:0;overflow:hidden}
+.preview{min-width:0}
+.preview-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.preview-close{order:2}
+.preview-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.copy-status,.work-meta{font-size:12px;color:var(--muted)}
+.work-description{margin:8px 0;font-size:14px;line-height:1.6;color:var(--ink-2)}
+.work-meta{margin:0}
+.related{margin-top:24px;padding-top:16px;border-top:1px solid var(--line)}
+.related h3{font-size:14px;font-weight:600}
+.related-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.related-list :global(button){min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-align:left}
+.related-list :global(button:hover){background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.view{display:grid;place-items:center;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);height:min(52dvh,540px)}
+.view.desktop{height:auto;aspect-ratio:var(--ar,16/10);max-height:min(56dvh,540px);max-width:calc(min(56dvh,540px)*var(--ar,1.6));margin-inline:auto;width:100%}
+.view.phone{height:auto;aspect-ratio:var(--ar,9/20);max-height:min(52dvh,540px);max-width:calc(min(52dvh,540px)*var(--ar,.45));margin-inline:auto;width:100%}
+.has-desktop-preview .view.phone{max-height:min(44dvh,440px);max-width:calc(min(44dvh,440px)*var(--ar,.45))}
+.view img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center}
+.info{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:16px 0 8px;line-height:1.35}
+.info>div{display:flex;flex-direction:column;align-items:flex-start;gap:0}
+h3{font-size:17px;font-weight:700;margin:0;letter-spacing:-.03em}
+.dims{margin-top:6px}
+.files{display:flex;gap:8px}
+.pins{columns:5;column-gap:16px}
+.pin{position:relative;break-inside:avoid;margin-bottom:20px}
+.tile{display:block;width:100%;padding:0;border:0;text-align:left;background:transparent;color:inherit;cursor:pointer}
+.art{display:block;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);aspect-ratio:1;background:var(--surface)}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+[data-cat='App UI'] .art img{object-fit:contain}
+.art::after{content:"";position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;transition:opacity .15s ease}
+.pin:hover .art::after,.pin:focus-within .art::after{opacity:.15}
+.tile:hover .art img,.tile:focus-visible .art img{transform:scale(1.04)}
+.quick-dl{position:absolute;top:10px;right:10px;z-index:2;min-height:36px;padding:0 12px;box-shadow:0 4px 12px rgba(0,0,0,.15);opacity:0;pointer-events:none;transition:opacity .15s ease}
+.pin:hover .quick-dl,.pin:focus-within .quick-dl{opacity:1;pointer-events:auto}
+@media (hover:none){.quick-dl{display:none}}
+.tile[aria-pressed=true] .art{outline:2px solid var(--accent);outline-offset:-2px}
+.name,.tag{display:block;margin:5px 2px 0;font-size:14px;font-weight:600;line-height:1.25}.tag{font-size:12px;font-weight:500;color:var(--muted)}
+:where(.walls button,.walls a,.walls input):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty{margin:16px 0;padding:32px 16px;border-radius:12px;background:var(--surface);color:var(--ink-2);font-size:14px;text-align:center}
+:global(html.wallpaper-scroll-lock){overflow:hidden;scroll-behavior:auto}
+:global(html.wallpaper-scroll-lock body){position:fixed;inset:var(--wall-page-top) 0 auto;width:100%;overflow:hidden}
+.has-desktop-preview{position:fixed;z-index:40;inset:0;width:100%;max-width:none;height:100dvh;display:flex;flex-direction:column;padding:clamp(12px,2.4vw,30px) clamp(16px,3vw,52px) 0;background:var(--bg)}
+.has-desktop-preview .columns{display:grid;grid-template-columns:minmax(260px,.92fr) minmax(0,1.2fr);gap:var(--wall-gap);flex:1;min-height:0;min-width:0}
+.has-desktop-preview .library{min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:2px 8px 20px;overflow-anchor:none}
+.has-desktop-preview .preview-dock{align-self:stretch;overflow:auto;overscroll-behavior:contain;padding:0 3px 16px}
+.has-desktop-preview .pins{columns:3}
+.mobile-preview{padding:0;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:16px;width:min(100% - 24px,560px);max-width:none;max-height:calc(100dvh - 24px);overscroll-behavior:contain;box-shadow:0 8px 32px rgba(0,0,0,.18)}
+.mobile-preview .preview{padding:16px}
+.mobile-preview::backdrop{background:rgba(0,0,0,.68)}
+.mobile-preview .view.phone{height:auto;max-height:min(57dvh,550px);max-width:calc(min(57dvh,550px)*var(--ar,.45))}
+.mobile-preview .view.desktop{max-height:40dvh;max-width:calc(40dvh*var(--ar,1.6))}
+:global(html:has(.walls) .site-header nav a){white-space:nowrap}
+:global(html:has(.walls) .site-header){transition:transform .2s ease}
+:global(html[data-wall-header-hidden] .site-header:not(:focus-within)){transform:translateY(-105%)}
+:global(html[data-wall-header-hidden]) .top:not(:focus-within){transform:translateY(calc(-1 * var(--wall-site-head,70px)))}
+@media(max-width:1200px){.pins{columns:4}}
+@media(max-width:1020px){.has-desktop-preview .pins{columns:2}.pins{columns:3}}
+@media(max-width:760px){
+ .pins{columns:2;column-gap:12px}
+ :global(html:has(.walls) .site-header .header-inner){padding-inline:clamp(12px,3vw,24px);gap:8px}
+ :global(html:has(.walls) .site-header nav){gap:4px}
+ :global(html:has(.walls) .site-header nav ul){gap:2px}
+ :global(html:has(.walls) .site-header nav ul a){font-size:12px;padding-inline:6px}
+ .top{padding:8px 0}
+ .btn-primary,.btn-secondary,.chips button{min-height:44px}
+ .icon-btn{width:40px;height:40px}
+}
+@media(prefers-reduced-motion:reduce){.top,:global(html:has(.walls) .site-header){transition:none}.art img,.art::after,.quick-dl{transition:none}}
+</style>

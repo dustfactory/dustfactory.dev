@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko" data-brand="toss"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;unsafe-inline&#39;; style-src &#39;unsafe-inline&#39;; img-src data: blob:; media-src data: blob:; font-src data:; connect-src &#39;none&#39;; form-action &#39;none&#39;; base-uri &#39;none&#39;; object-src &#39;none&#39;"><title>Chart</title>
+<style>:root{color-scheme:light;--demo-ink:#172136;--demo-text:#435169;--demo-line:#c8d2e1;--demo-accent:#1e5cdf;--demo-soft:#eaf1ff;font:14px/1.45 system-ui,-apple-system,"Noto Sans KR",sans-serif;color:var(--demo-ink);background:#f7f8fb}
+:root[data-brand=apple]{--demo-accent:#1760dc}
+:root[data-brand=cal]{--demo-accent:#232632;--demo-soft:#e9eaf0}
+*{box-sizing:border-box}
+html{margin:0;min-width:0}
+body{margin:0;padding:16px;overflow-wrap:anywhere}
+main{max-width:550px;margin-inline:auto;min-height:108px}
+a{color:var(--demo-accent);text-underline-offset:.15em}
+button,input,select,textarea{font:inherit;max-width:100%;color:inherit}
+input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea{border:1px solid var(--demo-line);border-radius:8px;padding:7px;background:#fff}
+button{cursor:pointer;border:1px solid var(--demo-line);padding:7px 10px;background:#fff;border-radius:8px}
+button:disabled{cursor:not-allowed;opacity:.55}
+:focus-visible{outline:3px solid var(--demo-accent);outline-offset:2px}
+svg,img{max-width:100%}
+h1,h2,h3,p{margin-top:0}p:last-child{margin-bottom:0}
+:where(dialog){max-width:calc(100% - 22px);border:1px solid var(--demo-line);border-radius:12px;padding:16px}
+::backdrop{background:#2028415c}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#191f28;font:16px/1.55 system-ui,sans-serif;padding:24px}main{max-width:390px;margin:auto}h2{font-size:24px;line-height:1.35;margin:8px 0 22px}h3{font-size:18px}p{color:#6b7684}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:12px 17px;background:#f2f4f6;color:#333d4b}button.primary{background:#3182f6;color:white}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #90c2ff;outline-offset:3px}button:active{transform:scale(.98)}.wide{width:100%}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.stack{display:grid;gap:12px}.card{background:#f2f4f6;padding:18px;border-radius:18px}.muted,small{color:#6b7684}.blue{color:#3182f6}.pill{display:inline-block;background:#e8f3ff;color:#1b64da;padding:3px 9px;border-radius:7px;font-size:13px}.solid{background:#3182f6;color:white}input:not([type=checkbox]):not([type=range]),textarea,select{width:100%;border:1px solid #d1d6db;border-radius:12px;padding:13px;background:white;color:#191f28}input[type=checkbox]{width:21px;height:21px;accent-color:#3182f6}input[type=range]{width:100%;accent-color:#3182f6}label{display:block}.line{border-bottom:1px solid #e5e8eb;padding:16px 0}output{display:block;margin-top:14px;color:#1b64da}dialog{border:0;border-radius:22px;padding:24px;max-width:360px;width:calc(100% - 32px)}dialog::backdrop{background:#0008}.close{float:right}progress{width:100%;height:14px;accent-color:#3182f6}.dots{display:flex;gap:8px}.dots button{flex:1}.selected{background:#e8f3ff!important;color:#1b64da!important}.icon{width:44px;height:44px;display:grid;place-items:center;background:#e8f3ff;border-radius:14px;font-size:23px}a{color:#1b64da}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.chart{display:flex;gap:10px;height:210px;align-items:end}.chart button{height:100%;flex:1;padding:0;background:none;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:8px}.bar{height:var(--height);width:100%;background:#b0d4ff;border-radius:8px 8px 0 0}.active .bar{background:#3182f6}</style>
+</head><body><main><h2>주간 소비 비교</h2><div class="chart" role="group" aria-label="요일별 소비 막대 차트"><button data-name="월" data-value="150" style="--height:37.5%" aria-label="월 15000원"><span class="bar"></span><small>월</small></button><button data-name="화" data-value="240" style="--height:60.0%" aria-label="화 24000원"><span class="bar"></span><small>화</small></button><button data-name="수" data-value="100" style="--height:25.0%" aria-label="수 10000원"><span class="bar"></span><small>수</small></button><button data-name="목" data-value="380" style="--height:95.0%" aria-label="목 38000원"><span class="bar"></span><small>목</small></button><button data-name="금" data-value="210" style="--height:52.5%" aria-label="금 21000원"><span class="bar"></span><small>금</small></button></div><output aria-live="polite">막대를 눌러 금액을 확인하세요.</output><details style="margin-top:26px;font-size:13px"><summary>공식 문서와 이 데모의 범위 (1개)</summary><ul><li><strong>Bar Chart</strong> · 막대 높이로 값을 비교하고 특정 막대의 색상·주석으로 관심 항목을 강조한다.</li></ul><p>위 변형은 이 화면의 조작·구조와 연결된 학습 예시입니다. 원본 패키지 API나 네이티브 기능 실행을 뜻하지 않습니다.</p></details></main>
+<script>document.querySelectorAll('[data-value]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-value]').forEach(x=>x.classList.toggle('active',x===b));document.querySelector('output').textContent=b.dataset.name+'요일 '+(+b.dataset.value*100).toLocaleString()+'원'})</script>
+
+</body></html>

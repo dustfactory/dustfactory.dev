@@ -1,0 +1,87 @@
+---
+import CategoryNav from '../components/CategoryNav.astro';
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import Icon from '../components/Icon.astro';
+import { ArrowRight02Icon } from '@hugeicons/core-free-icons';
+import { getPosts, tagCounts } from '../lib/posts';
+import { url } from '../lib/url';
+import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+const posts = await getPosts();
+const tags = tagCounts(posts);
+---
+<Base>
+  <div class="home">
+    <section class="wrap home-intro">
+      <h1>{SITE_TITLE}</h1>
+      <p>{SITE_DESCRIPTION}</p>
+    </section>
+
+    <section class="wrap home-posts" aria-labelledby="recent-posts">
+      <CategoryNav posts={posts} active="home" />
+      <div class="home-section-head">
+        <h2 id="recent-posts">최근 글</h2>
+        <span class="home-count">{posts.length}편</span>
+      </div>
+      <PostList posts={posts.slice(0, 8)} />
+    </section>
+
+    <section class="wrap home-topics" aria-labelledby="topics">
+      <div class="home-section-head">
+        <h2 id="topics">태그</h2>
+        <a class="more" href={url('/tags/')}>전체 보기 <Icon icon={ArrowRight02Icon as any} size={16} /></a>
+      </div>
+      <ul class="home-tag-list">
+        {tags.map(([t, n]) => (
+          <li><a href={url(`/tags/${encodeURIComponent(t)}/`)}>{t}<span>{n}</span></a></li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Base>
+<style>
+  /* Homepage only: quiet editorial chrome lets the illustrated covers carry the color. */
+  .home-intro { padding-top: 52px; padding-bottom: 40px; }
+  .home-intro h1 { margin: 0; font-size: clamp(32px, 4.2vw, 48px); font-weight: 650; letter-spacing: -.045em; line-height: 1.2; }
+  .home-intro p { margin: 12px 0 0; color: var(--ink-2); font-size: 16px; }
+  .home-section-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .home-section-head h2 { margin: 0; font-size: 16px; font-weight: 600; }
+  .home-count { color: var(--ink-2); font-size: 13px; }
+  .home :global(.post-index) { display: none; }
+  .home :global(.post-link) { grid-template-columns: minmax(0, 1fr); padding: 28px 0; transition: none; }
+  .home :global(.post-link.has-thumbnail) { grid-template-columns: 160px minmax(0, 1fr); column-gap: 28px; row-gap: 0; align-items: start; }
+  .home :global(.has-thumbnail .post-body) { display: contents; }
+  .home :global(.has-thumbnail .post-title) { grid-column: 2; grid-row: 1; }
+  .home :global(.has-thumbnail .post-desc) { grid-column: 2; grid-row: 2; }
+  .home :global(.has-thumbnail .post-meta) { grid-column: 2; grid-row: 3; }
+  .home :global(.post-thumbnail) { grid-column: 1; grid-row: 1 / 4; width: 160px; height: 160px; border: 0; border-radius: 6px; object-fit: contain; }
+  .home :global(.post-title) { background: none; display: block; font-size: 23px; font-weight: 600; line-height: 1.45; letter-spacing: -.025em; }
+  .home :global(.post-link:hover .post-title) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+  .home :global(.post-desc) { margin-top: 10px; font-size: 15px; line-height: 1.7; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .home :global(.post-meta) { margin-top: 12px; font-size: 13px; color: var(--ink-2); gap: 8px; }
+  .home :global(.post-tags) { color: var(--ink-2); }
+  .home-topics { padding-top: 48px; padding-bottom: 40px; }
+  .home-tag-list { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0 0; margin: 0; list-style: none; }
+  .home-tag-list a { display: inline-flex; align-items: baseline; gap: 6px; padding: 4px 0; font-size: 14px; }
+  .home-tag-list a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .home-tag-list span { color: var(--ink-2); font-size: 12px; font-variant-numeric: tabular-nums; }
+  @media (max-width: 640px) {
+    .home-intro { padding-top: 32px; padding-bottom: 32px; }
+    .home-intro p { font-size: 14px; }
+    .home :global(.post-link) { padding: 24px 0; }
+    .home :global(.post-link.has-thumbnail) { grid-template-columns: minmax(0, 1fr) 112px; column-gap: 16px; }
+    .home :global(.post-title) { font-size: 20px; line-height: 1.45; }
+    .home :global(.has-thumbnail .post-title) { grid-column: 1; grid-row: 1; align-self: center; }
+    .home :global(.post-thumbnail) { grid-column: 2; grid-row: 1; width: 112px; height: 112px; }
+    .home :global(.has-thumbnail .post-desc) { grid-column: 1 / -1; grid-row: 2; margin-top: 16px; }
+    .home :global(.has-thumbnail .post-meta) { grid-column: 1 / -1; grid-row: 3; }
+    .home :global(.post-desc) { font-size: 14px; }
+    .home :global(.post-meta) { font-size: 12px; }
+    .home-topics { padding-top: 32px; }
+  }
+  @media (max-width: 360px) {
+    .home :global(.post-link.has-thumbnail) { grid-template-columns: minmax(0, 1fr) 96px; gap: 0 12px; }
+    .home :global(.post-thumbnail) { width: 96px; height: 96px; }
+    .home :global(.post-title) { font-size: 18px; }
+  }
+</style>

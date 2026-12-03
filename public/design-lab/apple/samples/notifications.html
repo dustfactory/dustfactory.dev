@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko" data-brand="apple"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;unsafe-inline&#39;; style-src &#39;unsafe-inline&#39;; img-src data: blob:; media-src data: blob:; font-src data:; connect-src &#39;none&#39;; form-action &#39;none&#39;; base-uri &#39;none&#39;; object-src &#39;none&#39;"><title>Notifications</title>
+<style>:root{color-scheme:light;--demo-ink:#172136;--demo-text:#435169;--demo-line:#c8d2e1;--demo-accent:#1e5cdf;--demo-soft:#eaf1ff;font:14px/1.45 system-ui,-apple-system,"Noto Sans KR",sans-serif;color:var(--demo-ink);background:#f7f8fb}
+:root[data-brand=apple]{--demo-accent:#1760dc}
+:root[data-brand=cal]{--demo-accent:#232632;--demo-soft:#e9eaf0}
+*{box-sizing:border-box}
+html{margin:0;min-width:0}
+body{margin:0;padding:16px;overflow-wrap:anywhere}
+main{max-width:550px;margin-inline:auto;min-height:108px}
+a{color:var(--demo-accent);text-underline-offset:.15em}
+button,input,select,textarea{font:inherit;max-width:100%;color:inherit}
+input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea{border:1px solid var(--demo-line);border-radius:8px;padding:7px;background:#fff}
+button{cursor:pointer;border:1px solid var(--demo-line);padding:7px 10px;background:#fff;border-radius:8px}
+button:disabled{cursor:not-allowed;opacity:.55}
+:focus-visible{outline:3px solid var(--demo-accent);outline-offset:2px}
+svg,img{max-width:100%}
+h1,h2,h3,p{margin-top:0}p:last-child{margin-bottom:0}
+:where(dialog){max-width:calc(100% - 22px);border:1px solid var(--demo-line);border-radius:12px;padding:16px}
+::backdrop{background:#2028415c}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;padding:20px;color:#182331;background:#fafbfe}h2{font-size:20px;margin:0 0 16px}button,input,select,textarea{font:inherit;max-width:100%}button{padding:9px 13px;border:1px solid #9caabe;border-radius:9px;background:white;color:#152b44;cursor:pointer;margin:3px}button:hover{background:#eef4ff}button:disabled{opacity:.5;cursor:default}button[aria-pressed=true],button[aria-selected=true]{background:#1767c4;color:white}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #e48316;outline-offset:2px}label{display:block;margin:12px 0}input:not([type=checkbox]):not([type=color]):not([type=range]),textarea,select{padding:8px;border:1px solid #9caabe;border-radius:7px}textarea{display:block;width:100%}output{display:block;margin:14px 0;color:#264a76;min-height:24px}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}section,article,fieldset{margin-top:14px}summary{cursor:pointer;padding:8px}small{color:inherit}p{overflow-wrap:anywhere}[hidden]{display:none!important}</style>
+</head><body><main>
+<h2>알림 미리보기</h2><button id="send">로컬 알림 표시</button><article id="notification" hidden role="status"><strong>독서 모임</strong><p>모임이 10분 뒤 시작합니다.</p><button id="dismiss">닫기</button></article><p>브라우저 알림 권한을 요청하지 않습니다.</p>
+</main>
+<script>document.querySelector('#send').onclick=()=>document.querySelector('#notification').hidden=false;document.querySelector('#dismiss').onclick=()=>document.querySelector('#notification').hidden=true</script>
+
+</body></html>

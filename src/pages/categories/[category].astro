@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import CategoryNav from '../../components/CategoryNav.astro';
+import PostList from '../../components/PostList.astro';
+import { getPosts } from '../../lib/posts';
+import { categories, categoryFor } from '../../lib/categories';
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return categories.map(category => ({ params: { category: category.id }, props: { category, posts, filtered: posts.filter(p => categoryFor(p).id === category.id) } }));
+}
+const { category, posts, filtered } = Astro.props;
+---
+<Base title={category.label} description={category.description}>
+  <header class="wrap page-head"><h1 class="page-title">{category.label}</h1><p class="category-description">{category.description}</p></header>
+  <section class="wrap section"><CategoryNav posts={posts} active={category.id} /><h2 class="eyebrow">{filtered.length}편</h2>{filtered.length ? <PostList posts={filtered} /> : <p>아직 등록된 글이 없습니다.</p>}</section>
+</Base>

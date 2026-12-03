@@ -1,0 +1,104 @@
+---
+import { categoryFor } from '../../lib/categories';
+import { url } from '../../lib/url';
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import CodeTools from '../../components/CodeTools.astro';
+import Comments from '../../components/Comments.astro';
+import ViewCount from '../../components/ViewCount.astro';
+import Icon from '../../components/Icon.astro';
+import { ArrowLeft02Icon, ArrowRight02Icon, Clock01Icon, Calendar03Icon, ArrowUp01Icon } from '@hugeicons/core-free-icons';
+import { getPosts, formatDate, readingMinutes, type Post } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: { slug: post.id },
+    props: { post, newer: posts[i - 1] ?? null, older: posts[i + 1] ?? null },
+  }));
+}
+interface Props { post: Post; newer: Post | null; older: Post | null; }
+const { post, newer, older } = Astro.props;
+const { Content, headings } = await render(post);
+const toc = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
+---
+<Base title={post.data.title} description={post.data.description} image={post.data.thumbnail}>
+  <article class="article wrap">
+    <header class="article-head">
+      <div class="article-tags">
+        <a class="chip chip-sm" href={url(`/categories/${categoryFor(post).id}/`)}>{categoryFor(post).label}</a>
+        {post.data.tags.map((t) => <a class="chip chip-sm" href={url(`/tags/${encodeURIComponent(t)}/`)}>{t}</a>)}
+      </div>
+      <h1 class="article-title">{post.data.title}</h1>
+      <p class="article-desc">{post.data.description}</p>
+      <p class="article-meta">
+        <span><Icon icon={Calendar03Icon as any} size={16} /><time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time></span>
+        <span><Icon icon={Clock01Icon as any} size={16} />{readingMinutes(post.body)}분 읽기</span>
+        <ViewCount post={post.id} />
+      </p>
+    </header>
+
+    {toc.length > 0 && (
+      <details class="mobile-toc">
+        <summary>
+          <span>이 글의 목차</span>
+          <Icon icon={ArrowUp01Icon as any} size={18} class="toc-chevron" />
+        </summary>
+        <nav aria-label="이 글의 목차">
+          <ol>
+            {toc.map((h) => (
+              <li class={`d${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>
+            ))}
+          </ol>
+        </nav>
+      </details>
+    )}
+
+    <div class="article-grid">
+      {toc.length > 0 && (
+        <aside class="toc" aria-label="목차">
+          <p class="eyebrow">목차</p>
+          <ol>
+            {toc.map((h) => (
+              <li class={`d${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>
+            ))}
+          </ol>
+          <a href="#main" class="to-top"><Icon icon={ArrowUp01Icon as any} size={16} />맨 위로</a>
+        </aside>
+      )}
+      <div class="prose">
+        <Content />
+      </div>
+    </div>
+
+    <nav class="pager" aria-label="이전 다음 글">
+      {older ? (
+        <a class="pager-card" href={url(`/posts/${older.id}/`)}>
+          <span class="pager-label"><Icon icon={ArrowLeft02Icon as any} size={16} />이전 글</span>
+          <span class="pager-title">{older.data.title}</span>
+        </a>
+      ) : <span />}
+      {newer ? (
+        <a class="pager-card next" href={url(`/posts/${newer.id}/`)}>
+          <span class="pager-label">다음 글<Icon icon={ArrowRight02Icon as any} size={16} /></span>
+          <span class="pager-title">{newer.data.title}</span>
+        </a>
+      ) : <span />}
+    </nav>
+    <Comments post={post.id} />
+    <CodeTools />
+  </article>
+  <script>
+    const links = [...document.querySelectorAll<HTMLAnchorElement>('.toc a[href^="#"]:not(.to-top)')];
+    const map = new Map(links.map((a) => [decodeURIComponent(a.hash.slice(1)), a]));
+    const obs = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) {
+          links.forEach((l) => l.classList.remove('active'));
+          map.get(e.target.id)?.classList.add('active');
+        }
+      }
+    }, { rootMargin: '0px 0px -70% 0px' });
+    document.querySelectorAll('.prose h2[id], .prose h3[id]').forEach((h) => obs.observe(h));
+  </script>
+</Base>
