@@ -1,5 +1,134 @@
 [
   {
+    "id": "wallpaper-bootstrap-1051",
+    "title": "새벽 공방의 남빛 화병",
+    "category": "인물",
+    "style": "실사풍 · AI photo",
+    "alt": "새벽 빛이 스며드는 공방에서 보안경을 쓴 창작 인물이 남빛 유리 화병을 들여다본다.",
+    "tags": [
+      "인물",
+      "실사풍 · AI photo",
+      "새벽",
+      "공방의",
+      "남빛",
+      "화병"
+    ],
+    "date": "2026-12-05",
+    "description": "새벽 빛이 스며드는 공방에서 보안경을 쓴 창작 인물이 남빛 유리 화병을 들여다본다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1051-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1051-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1051-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1051-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1050",
+    "title": "종이 로봇의 옥상 천문부",
+    "category": "캐릭터",
+    "style": "스톱모션풍 · AI 일러스트",
+    "alt": "별이 뜬 옥상에서 종이 로봇이 파란 수레에 실은 망원경을 밀고 간다.",
+    "tags": [
+      "캐릭터",
+      "스톱모션풍 · AI 일러스트",
+      "종이",
+      "로봇의",
+      "옥상",
+      "천문부"
+    ],
+    "date": "2026-12-05",
+    "description": "별이 뜬 옥상에서 종이 로봇이 파란 수레에 실은 망원경을 밀고 간다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1050-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1050-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1050-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1050-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1049",
+    "title": "새벽 온실의 고사리 화분",
+    "category": "자연",
+    "style": "실사풍 · AI photo",
+    "alt": "물방울이 맺힌 온실 유리 앞, 나무 선반 위 고사리 잎에 옅은 새벽빛이 비친다.",
+    "tags": [
+      "자연",
+      "실사풍 · AI photo",
+      "새벽",
+      "온실의",
+      "고사리",
+      "화분"
+    ],
+    "date": "2026-12-05",
+    "description": "물방울이 맺힌 온실 유리 앞, 나무 선반 위 고사리 잎에 옅은 새벽빛이 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1049-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1049-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1049-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1049-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1048",
     "title": "눈길 모퉁이의 파란 우편함",
     "category": "풍경",
