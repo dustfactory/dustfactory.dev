@@ -48,6 +48,16 @@ const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
       })();
     </script>
     <script type="application/ld+json" set:html={JSON.stringify({"@context": "https://schema.org", "@graph": [{"@type": "Blog", "@id": "https://dustfactory.dev/blog/#blog", "url": "https://dustfactory.dev/blog/", "name": "Doyou's Blog", "inLanguage": "ko", "author": {"@id": "https://dustfactory.dev/#person"}}, {"@type": "Person", "@id": "https://dustfactory.dev/#person", "name": "Doyou Kim", "alternateName": ["김도유", "dustfactory"], "url": "https://dustfactory.dev/", "sameAs": ["https://github.com/dustfactory", "https://dustfactory.dev/blog/"]}]})} />
+    <!-- Google tag (gtag.js) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-JHE7QRQW2W"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-JHE7QRQW2W');
+    </script>
+    <!-- Google AdSense -->
+    <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1758284695860255" crossorigin="anonymous"></script>
   </head>
   <body>
     <a class="skip" href="#main">본문으로 건너뛰기</a>
