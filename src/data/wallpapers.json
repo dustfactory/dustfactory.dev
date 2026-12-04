@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1069",
+    "title": "별빛을 건너는 거북이 도서관",
+    "category": "캐릭터",
+    "style": "게임 · 픽셀아트",
+    "alt": "별과 등불이 비치는 보랏빛 물 위에서 책 한 권을 뗏목 삼아 작은 책장을 나르는 거북이 사서를 담은 픽셀아트.",
+    "tags": [
+      "캐릭터",
+      "게임 · 픽셀아트",
+      "별빛을",
+      "건너는",
+      "거북이",
+      "도서관"
+    ],
+    "date": "2026-12-05",
+    "description": "별과 등불이 비치는 보랏빛 물 위에서 책 한 권을 뗏목 삼아 작은 책장을 나르는 거북이 사서를 담은 픽셀아트.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1069-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1069-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1069-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1069-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1068",
+    "title": "겨울 연습실에서 심벌을 닦는 시간",
+    "category": "인물",
+    "style": "실사풍 · AI photo",
+    "alt": "겨울 햇빛이 드는 연습실에서 회색 스웨터와 앞치마 차림의 가상 인물이 천으로 금빛 심벌을 닦는 장면.",
+    "tags": [
+      "인물",
+      "실사풍 · AI photo",
+      "겨울",
+      "연습실에서",
+      "심벌을",
+      "닦는",
+      "시간"
+    ],
+    "date": "2026-12-05",
+    "description": "겨울 햇빛이 드는 연습실에서 회색 스웨터와 앞치마 차림의 가상 인물이 천으로 금빛 심벌을 닦는 장면.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1068-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1068-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1068-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1068-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1067",
+    "title": "어두운 물에 번진 금붕어의 주홍빛",
+    "category": "자연",
+    "style": "실사풍 · AI photo",
+    "alt": "어두운 청록색 물 아래 주홍빛 금붕어 한 마리가 헤엄치고, 수면 가장자리에는 희미한 온실 유리 반사가 보인다.",
+    "tags": [
+      "자연",
+      "실사풍 · AI photo",
+      "어두운",
+      "물에",
+      "번진",
+      "금붕어의",
+      "주홍빛"
+    ],
+    "date": "2026-12-05",
+    "description": "어두운 청록색 물 아래 주홍빛 금붕어 한 마리가 헤엄치고, 수면 가장자리에는 희미한 온실 유리 반사가 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1067-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1067-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1067-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1067-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1066",
     "title": "햇살이 닿은 찜기의 꽃빵",
     "category": "음식",
