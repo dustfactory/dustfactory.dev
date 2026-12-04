@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1066",
+    "title": "햇살이 닿은 찜기의 꽃빵",
+    "category": "음식",
+    "style": "실사풍 · AI photo",
+    "alt": "테라코타색 식탁 위에 놓인 원형 대나무 찜기와 꽃 모양의 찐빵 두 개. 뒤로 아침 햇빛이 비친다.",
+    "tags": [
+      "음식",
+      "실사풍 · AI photo",
+      "햇살이",
+      "닿은",
+      "찜기의",
+      "꽃빵"
+    ],
+    "date": "2026-12-05",
+    "description": "테라코타색 식탁 위에 놓인 원형 대나무 찜기와 꽃 모양의 찐빵 두 개. 뒤로 아침 햇빛이 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1066-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1066-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1066-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1066-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1065",
+    "title": "얇은 얼음 아래 붉은 단풍잎",
+    "category": "자연",
+    "style": "실사풍 · AI photo",
+    "alt": "푸른 얼음 속 붉은 단풍잎과 잎맥, 얼음에 갇힌 작은 공기방울을 가까이서 담은 사진풍 이미지",
+    "tags": [
+      "자연",
+      "실사풍 · AI photo",
+      "얇은",
+      "얼음",
+      "아래",
+      "붉은",
+      "단풍잎"
+    ],
+    "date": "2026-12-05",
+    "description": "푸른 얼음 속 붉은 단풍잎과 잎맥, 얼음에 갇힌 작은 공기방울을 가까이서 담은 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1065-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1065-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1065-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1065-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1064",
+    "title": "벙어리장갑 위 스키 고글",
+    "category": "정물",
+    "style": "실사풍 · AI photo",
+    "alt": "낡은 나무 벤치에 놓인 회색 벙어리장갑과 초록 스키 고글. 렌즈에는 겨울 숲이 비친다.",
+    "tags": [
+      "정물",
+      "실사풍 · AI photo",
+      "벙어리장갑",
+      "위",
+      "스키",
+      "고글"
+    ],
+    "date": "2026-12-05",
+    "description": "낡은 나무 벤치에 놓인 회색 벙어리장갑과 초록 스키 고글. 렌즈에는 겨울 숲이 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1064-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1064-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1064-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1064-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1063",
     "title": "새벽 여객선의 구명환",
     "category": "정물",
