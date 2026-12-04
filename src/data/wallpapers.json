@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1072",
+    "title": "푸른 새벽, 제지공장 앞 다리",
+    "category": "건축",
+    "style": "실사풍 · AI photo",
+    "alt": "서리가 내린 좁은 개울의 보행교 너머로 벽돌 제지공장이 보이고, 주황빛 창문이 얼음 사이 물에 반사된다.",
+    "tags": [
+      "건축",
+      "실사풍 · AI photo",
+      "푸른",
+      "새벽,",
+      "제지공장",
+      "앞",
+      "다리"
+    ],
+    "date": "2026-12-05",
+    "description": "서리가 내린 좁은 개울의 보행교 너머로 벽돌 제지공장이 보이고, 주황빛 창문이 얼음 사이 물에 반사된다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1072-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1072-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1072-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1072-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1071",
+    "title": "파란 접시 위 겨울 귤",
+    "category": "음식",
+    "style": "실사풍 · AI photo",
+    "alt": "푸른 도자기 접시 위에 껍질을 길게 벗긴 겨울 귤과 한 조각씩 나눈 과육이 놓여 있고 뒤로 차 한 잔이 보인다.",
+    "tags": [
+      "음식",
+      "실사풍 · AI photo",
+      "파란",
+      "접시",
+      "위",
+      "겨울",
+      "귤"
+    ],
+    "date": "2026-12-05",
+    "description": "푸른 도자기 접시 위에 껍질을 길게 벗긴 겨울 귤과 한 조각씩 나눈 과육이 놓여 있고 뒤로 차 한 잔이 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1071-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1071-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1071-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1071-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1070",
+    "title": "붉은 타일 벽의 얼어붙은 창",
+    "category": "건축",
+    "style": "실사풍 · AI photo",
+    "alt": "오래된 주홍 모자이크 타일 벽에 푸른빛의 작은 서리 낀 창이 있는 사진풍 이미지.",
+    "tags": [
+      "건축",
+      "실사풍 · AI photo",
+      "붉은",
+      "타일",
+      "벽의",
+      "얼어붙은",
+      "창"
+    ],
+    "date": "2026-12-05",
+    "description": "오래된 주홍 모자이크 타일 벽에 푸른빛의 작은 서리 낀 창이 있는 사진풍 이미지.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1070-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1070-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1070-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1070-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1069",
     "title": "별빛을 건너는 거북이 도서관",
     "category": "캐릭터",
