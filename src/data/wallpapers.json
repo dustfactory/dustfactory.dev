@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1057",
+    "title": "린넨 위에 남은 붉은 실",
+    "category": "정물",
+    "style": "실사풍 · AI photo",
+    "alt": "창가 빛이 드는 린넨 위에 붉은 면사를 감은 나무 실패와 풀린 실 한 가닥이 놓여 있다.",
+    "tags": [
+      "정물",
+      "실사풍 · AI photo",
+      "린넨",
+      "위에",
+      "남은",
+      "붉은",
+      "실"
+    ],
+    "date": "2026-12-05",
+    "description": "창가 빛이 드는 린넨 위에 붉은 면사를 감은 나무 실패와 풀린 실 한 가닥이 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1057-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1057-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1057-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1057-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1056",
+    "title": "겨울 물가를 지키는 물총새",
+    "category": "자연",
+    "style": "실사풍 · AI photo",
+    "alt": "눈이 살짝 묻은 가지에 주황빛 가슴과 청록색 등을 가진 물총새가 앉아 있다.",
+    "tags": [
+      "자연",
+      "실사풍 · AI photo",
+      "겨울",
+      "물가를",
+      "지키는",
+      "물총새"
+    ],
+    "date": "2026-12-05",
+    "description": "눈이 살짝 묻은 가지에 주황빛 가슴과 청록색 등을 가진 물총새가 앉아 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1056-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1056-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1056-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1056-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1055",
+    "title": "유리 계단에 내려앉은 푸른 새벽",
+    "category": "architecture",
+    "style": "AI photo",
+    "alt": "겨울 새벽의 파란 유리 벽 사이로 따뜻한 노란 손잡이가 도서관 계단을 따라 이어진다.",
+    "tags": [
+      "architecture",
+      "AI photo",
+      "유리",
+      "계단에",
+      "내려앉은",
+      "푸른",
+      "새벽"
+    ],
+    "date": "2026-12-05",
+    "description": "겨울 새벽의 파란 유리 벽 사이로 따뜻한 노란 손잡이가 도서관 계단을 따라 이어진다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1055-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1055-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1055-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1055-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1054",
     "title": "눈 쌓인 사과밭의 붉은 사다리",
     "category": "풍경",
