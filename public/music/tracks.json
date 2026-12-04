@@ -1,6 +1,72 @@
 {
   "tracks": [
     {
+      "title": "마지막 불을 켜 둘게",
+      "file": "ill-leave-the-last-light-on.mp3",
+      "genre": "오케스트라 캐럴",
+      "description": "늦은 막차로 돌아오는 사람을 위해 현관 불과 따뜻한 컵을 남겨두는 캐럴.",
+      "message": "막차로 집에 돌아오는 사람에게, 늦어도 네 자리는 그대로라고 말하는 노래.",
+      "lyrics": "[Verse 1]\n현관 앞에 젖은 장갑 하나\n난로 위에 네 컵을 데워 둬\n막차 창에 비친 네 얼굴엔\n오늘 하루가 아직 남았겠지\n[Chorus]\n마지막 불을 켜 둘게\n눈이 길을 덮어도 넌 알겠지\n식탁 끝에 빈 의자 하나\n늦어도 그 자린 네 거야\n[Verse 2]\n귤 껍질을 길게 벗겨 놓고\n네가 좋아한 빵을 반 잘라\n문 앞 계단 두 칸이 울리면\n묻지 않고 네 외투를 받을게\n[Chorus]\n마지막 불을 켜 둘게\n눈이 길을 덮어도 넌 알겠지\n식탁 끝에 빈 의자 하나\n늦어도 그 자린 네 거야\n[Outro]\n열쇠를 찾지 마, 문은 열려 있어",
+      "instrumental": false,
+      "date": "2026-12-04",
+      "cover": "",
+      "album": "",
+      "trackNumber": null,
+      "duration": 127,
+      "prompt": {
+        "style": "Warm orchestral Christmas carol with clear, intimate Korean lead vocals in the verses, 6/8 at approximately 84 BPM. French horn, soft sleigh bells, celesta, rising strings, and a small family choir in the chorus. Reassure someone coming home on the last train that their place is still waiting, however late they arrive. Distinct original refrain, no recognizable existing melodies.",
+        "lyricsSummary": "막차로 집에 돌아오는 사람에게, 늦어도 네 자리는 그대로라고 말하는 노래."
+      }
+    },
+    {
+      "title": "장갑 속의 종소리",
+      "file": "bells-in-mittens.mp3",
+      "genre": "캐럴 연주곡",
+      "description": "핸드벨이 리듬을 주고받고 현악이 경쾌하게 받쳐 주는, 겨울 장터를 닮은 캐럴.",
+      "instrumental": true,
+      "date": "2026-12-04",
+      "cover": "",
+      "album": "",
+      "trackNumber": null,
+      "duration": 123,
+      "prompt": {
+        "style": "Original festive light-orchestral instrumental carol dance, 124 BPM in jaunty 2/4. Handbells trade phrases left and right, with pizzicato strings, answering clarinet and bassoon, brushed snare, and a full-string payoff. Warm market-square merriment, no pomp, no vocals, no quotation of known carols. End with a little handbell reply.",
+        "lyricsSummary": "가사 없는 연주곡"
+      }
+    },
+    {
+      "title": "창가 두 번째 자리",
+      "file": "second-seat-by-the-window.mp3",
+      "genre": "어쿠스틱 카페 연주곡",
+      "description": "나일론 기타와 펠트 피아노가 작은 소리로 주고받는 창가의 배경음악.",
+      "instrumental": true,
+      "date": "2026-12-04",
+      "cover": "",
+      "album": "",
+      "trackNumber": null,
+      "duration": 170,
+      "prompt": {
+        "style": "Gentle instrumental acoustic cafe piece at 76 BPM. Fingerpicked nylon-string guitar, upright bass, barely audible brushes, and tiny felt-piano answers. Dry close microphones and human dynamics. No vocals or effects swooshes. Calm, natural ending.",
+        "lyricsSummary": "가사 없는 연주곡"
+      }
+    },
+    {
+      "title": "시간을 건너는 북소리",
+      "genre": "사극 연주곡",
+      "description": "사극 연주곡. 잔잔한 현악에서 시작해 북과 오케스트라가 고조되고 관악기 독주로 잦아들어요.",
+      "duration": 182,
+      "date": "2026-12-04",
+      "file": "time-crossing-drum.mp3",
+      "cover": "",
+      "album": "",
+      "trackNumber": null,
+      "instrumental": true,
+      "prompt": {
+        "style": "Korean historical-drama OST: haegeum, gayageum, daegeum and janggu with strings, brass and orchestral percussion; quiet dawn-watch opening, orchestral swell, and a soft wind solo coda. Suno v6, Max Mode off.",
+        "lyricsSummary": "가사 없는 연주곡"
+      }
+    },
+    {
       "title": "비 그친 창가의 먼지",
       "genre": "재즈 로파이",
       "description": "재즈 로파이 · 로즈 피아노와 비브라폰이 비 그친 창가의 고요함을 채워요.",
