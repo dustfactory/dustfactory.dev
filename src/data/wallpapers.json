@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1048",
+    "title": "눈길 모퉁이의 파란 우편함",
+    "category": "풍경",
+    "style": "실사풍 · AI photo",
+    "alt": "새벽빛이 비치는 눈 덮인 마을 길 모퉁이에 파란 우편함이 서 있다.",
+    "tags": [
+      "풍경",
+      "실사풍 · AI photo",
+      "눈길",
+      "모퉁이의",
+      "파란",
+      "우편함"
+    ],
+    "date": "2026-12-05",
+    "description": "새벽빛이 비치는 눈 덮인 마을 길 모퉁이에 파란 우편함이 서 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1048-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1048-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1048-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1048-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1047",
+    "title": "밤 가마의 둥근 창",
+    "category": "건축",
+    "style": "실사풍 · AI photo",
+    "alt": "그을린 벽돌 가마의 둥근 창 너머로 주황빛에 물든 작은 도자기 세 점이 보인다.",
+    "tags": [
+      "건축",
+      "실사풍 · AI photo",
+      "밤",
+      "가마의",
+      "둥근",
+      "창"
+    ],
+    "date": "2026-12-05",
+    "description": "그을린 벽돌 가마의 둥근 창 너머로 주황빛에 물든 작은 도자기 세 점이 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1047-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1047-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1047-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1047-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1046",
+    "title": "겨울 시장 저울 위의 감 두 알",
+    "category": "음식",
+    "style": "실사풍 · AI photo",
+    "alt": "문을 열기 전 겨울 시장, 빛바랜 청록색 저울 위에 주황빛 감 두 알이 놓여 있다.",
+    "tags": [
+      "음식",
+      "실사풍 · AI photo",
+      "겨울",
+      "시장",
+      "저울",
+      "위의",
+      "감",
+      "두",
+      "알"
+    ],
+    "date": "2026-12-05",
+    "description": "문을 열기 전 겨울 시장, 빛바랜 청록색 저울 위에 주황빛 감 두 알이 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1046-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1046-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1046-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1046-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1045",
     "title": "물에 잠긴 붉은 벽돌 아치",
     "category": "건축",
