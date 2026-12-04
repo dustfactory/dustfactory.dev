@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1054",
+    "title": "눈 쌓인 사과밭의 붉은 사다리",
+    "category": "풍경",
+    "style": "실사풍 · AI photo",
+    "alt": "보랏빛 새벽 하늘 아래 눈 덮인 과수원 한가운데, 맨가지의 사과나무에 붉은 사다리가 기대 있다.",
+    "tags": [
+      "풍경",
+      "실사풍 · AI photo",
+      "눈",
+      "쌓인",
+      "사과밭의",
+      "붉은",
+      "사다리"
+    ],
+    "date": "2026-12-05",
+    "description": "보랏빛 새벽 하늘 아래 눈 덮인 과수원 한가운데, 맨가지의 사과나무에 붉은 사다리가 기대 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1054-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1054-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1054-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1054-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1053",
+    "title": "파란 접시의 귤껍질 나선",
+    "category": "음식",
+    "style": "실사풍 · AI photo",
+    "alt": "겨울 햇살이 닿는 갈색 식탁, 파란 법랑 접시 위에 귤껍질이 나선으로 말려 있고 귤 세 조각이 놓여 있다.",
+    "tags": [
+      "음식",
+      "실사풍 · AI photo",
+      "파란",
+      "접시의",
+      "귤껍질",
+      "나선"
+    ],
+    "date": "2026-12-05",
+    "description": "겨울 햇살이 닿는 갈색 식탁, 파란 법랑 접시 위에 귤껍질이 나선으로 말려 있고 귤 세 조각이 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1053-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1053-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1053-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1053-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1052",
+    "title": "눈 덮인 산장의 주황빛 창",
+    "category": "건축",
+    "style": "실사풍 · AI photo",
+    "alt": "눈 덮인 언덕 위 삼각 지붕에 태양광 패널이 놓여 있고, 산장의 작은 창에서 주황빛이 새어 나온다.",
+    "tags": [
+      "건축",
+      "실사풍 · AI photo",
+      "눈",
+      "덮인",
+      "산장의",
+      "주황빛",
+      "창"
+    ],
+    "date": "2026-12-05",
+    "description": "눈 덮인 언덕 위 삼각 지붕에 태양광 패널이 놓여 있고, 산장의 작은 창에서 주황빛이 새어 나온다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1052-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1052-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1052-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1052-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1051",
     "title": "새벽 공방의 남빛 화병",
     "category": "인물",
