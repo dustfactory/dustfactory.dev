@@ -1,5 +1,48 @@
 [
   {
+    "id": "wallpaper-bootstrap-1106",
+    "title": "심야버스 창문에 맺힌 빗방울",
+    "category": "도시 야경",
+    "style": "필름 사진",
+    "alt": "심야버스의 어두운 창문에 맺힌 빗방울 사이로 주황색과 초록색 가로등이 번지는 풍경",
+    "tags": [
+      "도시 야경",
+      "필름 사진",
+      "심야버스",
+      "창문에",
+      "맺힌",
+      "빗방울"
+    ],
+    "date": "2026-12-05",
+    "description": "심야버스의 어두운 창문에 맺힌 빗방울 사이로 주황색과 초록색 가로등이 번지는 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1106-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1106-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1106-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1106-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1105",
     "title": "바닷가 검은 바위 위 노란 장화",
     "category": "자연 정물",
