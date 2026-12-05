@@ -1,6 +1,22 @@
 {
   "tracks": [
     {
+      "title": "설탕 없이 한 잔",
+      "file": "one-cup-no-sugar.mp3",
+      "genre": "로파이 카페 연주곡",
+      "description": "로즈 피아노와 부드러운 베이스 클라리넷이 느린 박자로 어우러지는 카페 배경음악.",
+      "instrumental": true,
+      "date": "2026-12-04",
+      "cover": "",
+      "album": "",
+      "trackNumber": null,
+      "duration": 188,
+      "prompt": {
+        "style": "Instrumental café lo-fi at 68 BPM, Rhodes electric piano and soft bass clarinet; slow, understated background listening.",
+        "lyricsSummary": "가사 없는 연주곡"
+      }
+    },
+    {
       "title": "마지막 불을 켜 둘게",
       "file": "ill-leave-the-last-light-on.mp3",
       "genre": "오케스트라 캐럴",

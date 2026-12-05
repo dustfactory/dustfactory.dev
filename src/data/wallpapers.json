@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1109",
+    "title": "서리 내린 들판의 작은 조랑말",
+    "category": "동물",
+    "style": "필름 사진",
+    "alt": "푸른 새벽빛이 비치는 서리 내린 들판에 짙은 갈기의 갈색 조랑말이 옆모습으로 서 있다",
+    "tags": [
+      "동물",
+      "필름 사진",
+      "서리",
+      "내린",
+      "들판의",
+      "작은",
+      "조랑말"
+    ],
+    "date": "2026-12-05",
+    "description": "푸른 새벽빛이 비치는 서리 내린 들판에 짙은 갈기의 갈색 조랑말이 옆모습으로 서 있다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1109-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1109-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1109-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1109-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1108",
+    "title": "겨울 바다로 내려가는 파란 난간",
+    "category": "바다",
+    "style": "필름 사진",
+    "alt": "파란 난간을 따라 낡은 콘크리트 계단이 흐린 겨울 바다와 하얀 파도 쪽으로 이어지는 사진풍 배경",
+    "tags": [
+      "바다",
+      "필름 사진",
+      "겨울",
+      "바다로",
+      "내려가는",
+      "파란",
+      "난간"
+    ],
+    "date": "2026-12-05",
+    "description": "파란 난간을 따라 낡은 콘크리트 계단이 흐린 겨울 바다와 하얀 파도 쪽으로 이어지는 사진풍 배경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1108-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1108-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1108-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1108-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1107",
+    "title": "와인에 졸인 배와 겨울 창빛",
+    "category": "음식",
+    "style": "필름 사진",
+    "alt": "어두운 나무 테이블 위 도자기 접시에 담긴 붉은 배와 타임 잎에 차가운 겨울 빛이 비치는 정물",
+    "tags": [
+      "음식",
+      "필름 사진",
+      "와인에",
+      "졸인",
+      "배와",
+      "겨울",
+      "창빛"
+    ],
+    "date": "2026-12-05",
+    "description": "어두운 나무 테이블 위 도자기 접시에 담긴 붉은 배와 타임 잎에 차가운 겨울 빛이 비치는 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1107-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1107-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1107-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1107-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1106",
     "title": "심야버스 창문에 맺힌 빗방울",
     "category": "도시 야경",
