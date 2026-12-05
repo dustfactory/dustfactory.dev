@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1121",
+    "title": "겨울 호숫가의 서리 낀 부들",
+    "category": "자연",
+    "style": "필름 사진",
+    "alt": "푸른 겨울 호수를 배경으로 흰 서리 결정이 갈색 부들 이삭 두 개를 덮은 사진풍 이미지",
+    "tags": [
+      "자연",
+      "필름 사진",
+      "겨울",
+      "호숫가의",
+      "서리",
+      "낀",
+      "부들"
+    ],
+    "date": "2026-12-06",
+    "description": "푸른 겨울 호수를 배경으로 흰 서리 결정이 갈색 부들 이삭 두 개를 덮은 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1121-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1121-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1121-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1121-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1120",
+    "title": "눈 내린 마당의 구리 등잔",
+    "category": "건축",
+    "style": "필름 사진",
+    "alt": "푸른 눈빛이 도는 옛 목조 마당에서 돌계단 위 구리 등잔이 따뜻한 불빛을 내는 사진풍 이미지",
+    "tags": [
+      "건축",
+      "필름 사진",
+      "눈",
+      "내린",
+      "마당의",
+      "구리",
+      "등잔"
+    ],
+    "date": "2026-12-06",
+    "description": "푸른 눈빛이 도는 옛 목조 마당에서 돌계단 위 구리 등잔이 따뜻한 불빛을 내는 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1120-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1120-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1120-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1120-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1119",
+    "title": "아침 햇살 속 검은깨 베이글",
+    "category": "음식",
+    "style": "필름 사진",
+    "alt": "블라인드 그림자가 드리운 황금빛 식탁에서 검은깨 베이글과 크림치즈가 푸른 접시에 놓여 있는 사진풍 이미지",
+    "tags": [
+      "음식",
+      "필름 사진",
+      "아침",
+      "햇살",
+      "속",
+      "검은깨",
+      "베이글"
+    ],
+    "date": "2026-12-06",
+    "description": "블라인드 그림자가 드리운 황금빛 식탁에서 검은깨 베이글과 크림치즈가 푸른 접시에 놓여 있는 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1119-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1119-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1119-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1119-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1118",
     "title": "비 그친 지붕 위의 시계태엽 참새",
     "category": "캐릭터",
