@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1118",
+    "title": "비 그친 지붕 위의 시계태엽 참새",
+    "category": "캐릭터",
+    "style": "애니메이션",
+    "alt": "보랏빛 저녁 하늘과 불이 켜진 지붕을 등진 나무 태엽 참새가 빗물이 맺힌 파란 난간에 앉아 있는 그림",
+    "tags": [
+      "캐릭터",
+      "애니메이션",
+      "비",
+      "그친",
+      "지붕",
+      "위의",
+      "시계태엽",
+      "참새"
+    ],
+    "date": "2026-12-06",
+    "description": "보랏빛 저녁 하늘과 불이 켜진 지붕을 등진 나무 태엽 참새가 빗물이 맺힌 파란 난간에 앉아 있는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1118-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1118-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1118-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1118-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1117",
+    "title": "눈 덮인 벤치의 빨간 벙어리장갑",
+    "category": "일상",
+    "style": "필름 사진",
+    "alt": "눈 내린 공원의 어두운 나무 벤치 위에 빨간 니트 장갑 두 짝이 나란히 놓인 사진풍 이미지",
+    "tags": [
+      "일상",
+      "필름 사진",
+      "눈",
+      "덮인",
+      "벤치의",
+      "빨간",
+      "벙어리장갑"
+    ],
+    "date": "2026-12-06",
+    "description": "눈 내린 공원의 어두운 나무 벤치 위에 빨간 니트 장갑 두 짝이 나란히 놓인 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1117-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1117-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1117-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1117-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1116",
+    "title": "새벽 사막의 구리 지붕 천문대",
+    "category": "건축",
+    "style": "필름 사진",
+    "alt": "분홍빛 사막 하늘과 낮은 산맥 앞에 청록색 구리 돔을 얹은 흙벽 천문대가 서 있는 사진풍 이미지",
+    "tags": [
+      "건축",
+      "필름 사진",
+      "새벽",
+      "사막의",
+      "구리",
+      "지붕",
+      "천문대"
+    ],
+    "date": "2026-12-06",
+    "description": "분홍빛 사막 하늘과 낮은 산맥 앞에 청록색 구리 돔을 얹은 흙벽 천문대가 서 있는 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1116-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1116-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1116-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1116-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1115",
     "title": "비 오는 밤, 세탁방 창가",
     "category": "일상",
