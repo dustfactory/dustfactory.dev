@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1084",
+    "title": "김 서린 온실의 동백 한 송이",
+    "category": "자연",
+    "style": "실사풍 · AI photo",
+    "alt": "김 서린 겨울 온실 창 앞, 휘어진 가지에 물방울이 맺힌 연분홍 동백 한 송이가 피어 있다.",
+    "tags": [
+      "자연",
+      "실사풍 · AI photo",
+      "김",
+      "서린",
+      "온실의",
+      "동백",
+      "한",
+      "송이"
+    ],
+    "date": "2026-12-05",
+    "description": "김 서린 겨울 온실 창 앞, 휘어진 가지에 물방울이 맺힌 연분홍 동백 한 송이가 피어 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1084-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1084-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1084-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1084-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1083",
+    "title": "빗길에 길게 번진 가로등",
+    "category": "도시",
+    "style": "실사풍 · AI photo",
+    "alt": "비 내리는 밤, 젖은 아스팔트의 둥근 맨홀 뚜껑을 중심으로 주황색 가로등 불빛이 길게 반사된다.",
+    "tags": [
+      "도시",
+      "실사풍 · AI photo",
+      "빗길에",
+      "길게",
+      "번진",
+      "가로등"
+    ],
+    "date": "2026-12-05",
+    "description": "비 내리는 밤, 젖은 아스팔트의 둥근 맨홀 뚜껑을 중심으로 주황색 가로등 불빛이 길게 반사된다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1083-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1083-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1083-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1083-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1082",
+    "title": "구름 위 마지막 정거장",
+    "category": "일러스트",
+    "style": "구아슈 · 애니메이션 배경",
+    "alt": "보랏빛 구름바다 위에서 철길이 작은 승강장으로 이어진다. 불 켜진 가로등 옆에 갈색 여행 가방 하나가 놓여 있다.",
+    "tags": [
+      "일러스트",
+      "구아슈 · 애니메이션 배경",
+      "구름",
+      "위",
+      "마지막",
+      "정거장"
+    ],
+    "date": "2026-12-05",
+    "description": "보랏빛 구름바다 위에서 철길이 작은 승강장으로 이어진다. 불 켜진 가로등 옆에 갈색 여행 가방 하나가 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1082-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1082-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1082-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1082-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1081",
     "title": "배와 크랜베리를 얹은 갈레트",
     "category": "음식",
