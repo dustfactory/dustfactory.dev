@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1136",
+    "title": "서리 낀 창가의 루비 자몽",
+    "category": "음식",
+    "style": "실사 · 70mm 필름",
+    "alt": "서리가 낀 창으로 들어오는 햇살 아래 푸른 회색 리넨 위의 자몽 반쪽과 작은 숟가락",
+    "tags": [
+      "음식",
+      "실사 · 70mm 필름",
+      "서리",
+      "낀",
+      "창가의",
+      "루비",
+      "자몽"
+    ],
+    "date": "2026-12-06",
+    "description": "서리가 낀 창으로 들어오는 햇살 아래 푸른 회색 리넨 위의 자몽 반쪽과 작은 숟가락. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1136-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1136-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1136-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1136-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1135",
+    "title": "눈 오는 밤, 책을 지키는 고슴도치",
+    "category": "캐릭터",
+    "style": "인디 게임 · 과슈 일러스트",
+    "alt": "눈이 내리는 천문대 창가에서 보라색 외투를 입은 고슴도치가 책 위에 호박색 등불을 올려놓는 그림",
+    "tags": [
+      "캐릭터",
+      "인디 게임 · 과슈 일러스트",
+      "눈",
+      "오는",
+      "밤,",
+      "책을",
+      "지키는",
+      "고슴도치"
+    ],
+    "date": "2026-12-06",
+    "description": "눈이 내리는 천문대 창가에서 보라색 외투를 입은 고슴도치가 책 위에 호박색 등불을 올려놓는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1135-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1135-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1135-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1135-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1134",
+    "title": "안개 낀 겨울 수로의 찻집",
+    "category": "자연 풍경",
+    "style": "실사 · 40mm 필름",
+    "alt": "서리 내린 겨울 수로 옆 기와 찻집의 따뜻한 불빛이 잔잔한 물에 비치는 모습",
+    "tags": [
+      "자연 풍경",
+      "실사 · 40mm 필름",
+      "안개",
+      "낀",
+      "겨울",
+      "수로의",
+      "찻집"
+    ],
+    "date": "2026-12-06",
+    "description": "서리 내린 겨울 수로 옆 기와 찻집의 따뜻한 불빛이 잔잔한 물에 비치는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1134-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1134-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1134-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1134-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1133",
     "title": "새벽 책상 위 남색 만년필",
     "category": "제품 사진",
