@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1115",
+    "title": "비 오는 밤, 세탁방 창가",
+    "category": "일상",
+    "style": "필름 사진",
+    "alt": "빗방울이 맺힌 창 너머로 주황색 조명과 둥근 세탁기 문이 보이는 사진풍 이미지",
+    "tags": [
+      "일상",
+      "필름 사진",
+      "비",
+      "오는",
+      "밤,",
+      "세탁방",
+      "창가"
+    ],
+    "date": "2026-12-05",
+    "description": "빗방울이 맺힌 창 너머로 주황색 조명과 둥근 세탁기 문이 보이는 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1115-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1115-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1115-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1115-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1114",
+    "title": "얼어붙은 강가의 버드나무 뿌리",
+    "category": "자연",
+    "style": "필름 사진",
+    "alt": "마른 버드나무 뿌리가 새파랗게 언 강가로 굽고 투명한 얼음 아래 작은 공기 방울이 보이는 사진풍 이미지",
+    "tags": [
+      "자연",
+      "필름 사진",
+      "얼어붙은",
+      "강가의",
+      "버드나무",
+      "뿌리"
+    ],
+    "date": "2026-12-05",
+    "description": "마른 버드나무 뿌리가 새파랗게 언 강가로 굽고 투명한 얼음 아래 작은 공기 방울이 보이는 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1114-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1114-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1114-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1114-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1113",
+    "title": "겨울 창가의 금목서 차",
+    "category": "음식",
+    "style": "필름 사진",
+    "alt": "어두운 나무에 놓인 도자기 찻잔에서 김이 오르고 금목서 꽃잎과 황동 차 거름망이 곁에 놓인 사진풍 정물",
+    "tags": [
+      "음식",
+      "필름 사진",
+      "겨울",
+      "창가의",
+      "금목서",
+      "차"
+    ],
+    "date": "2026-12-05",
+    "description": "어두운 나무에 놓인 도자기 찻잔에서 김이 오르고 금목서 꽃잎과 황동 차 거름망이 곁에 놓인 사진풍 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1113-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1113-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1113-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1113-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1112",
     "title": "안개 낀 뱃머리의 빨간 목도리",
     "category": "인물",
