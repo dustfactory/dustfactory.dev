@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1112",
+    "title": "안개 낀 뱃머리의 빨간 목도리",
+    "category": "인물",
+    "style": "필름 사진",
+    "alt": "검은 코트에 빨간 목도리를 두른 가상의 여행자가 여객선 난간 너머 안개 낀 섬을 바라보는 사진풍 그림",
+    "tags": [
+      "인물",
+      "필름 사진",
+      "안개",
+      "낀",
+      "뱃머리의",
+      "빨간",
+      "목도리"
+    ],
+    "date": "2026-12-05",
+    "description": "검은 코트에 빨간 목도리를 두른 가상의 여행자가 여객선 난간 너머 안개 낀 섬을 바라보는 사진풍 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1112-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1112-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1112-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1112-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1111",
+    "title": "겨울빛 속 토기 잉크병",
+    "category": "정물",
+    "style": "필름 사진",
+    "alt": "짙은 푸른 천 위에 토기 잉크병과 대나무 펜촉이 놓이고 옆에서 은은한 겨울빛이 들어오는 사진풍 정물",
+    "tags": [
+      "정물",
+      "필름 사진",
+      "겨울빛",
+      "속",
+      "토기",
+      "잉크병"
+    ],
+    "date": "2026-12-05",
+    "description": "짙은 푸른 천 위에 토기 잉크병과 대나무 펜촉이 놓이고 옆에서 은은한 겨울빛이 들어오는 사진풍 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1111-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1111-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1111-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1111-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1110",
+    "title": "편지를 띄운 언덕의 노란 우체통",
+    "category": "일러스트",
+    "style": "과슈 애니메이션",
+    "alt": "보랏빛 저녁 하늘 아래 노란 우체통에서 붉은 실에 매달린 편지 모양 연이 떠오르는 그림",
+    "tags": [
+      "일러스트",
+      "과슈 애니메이션",
+      "편지를",
+      "띄운",
+      "언덕의",
+      "노란",
+      "우체통"
+    ],
+    "date": "2026-12-05",
+    "description": "보랏빛 저녁 하늘 아래 노란 우체통에서 붉은 실에 매달린 편지 모양 연이 떠오르는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1110-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1110-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1110-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1110-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1109",
     "title": "서리 내린 들판의 작은 조랑말",
     "category": "동물",
