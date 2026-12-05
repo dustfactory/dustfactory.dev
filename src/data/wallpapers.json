@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1142",
+    "title": "도서관 계단에 번진 푸른 네모",
+    "category": "건축",
+    "style": "실사풍 · 28mm 필름",
+    "alt": "유리 블록 창의 청록색 빛이 도서관 계단과 테라조 바닥에 네모난 격자로 번지고 화분 하나가 옆에 놓인 모습",
+    "tags": [
+      "건축",
+      "실사풍 · 28mm 필름",
+      "도서관",
+      "계단에",
+      "번진",
+      "푸른",
+      "네모"
+    ],
+    "date": "2026-12-06",
+    "description": "유리 블록 창의 청록색 빛이 도서관 계단과 테라조 바닥에 네모난 격자로 번지고 화분 하나가 옆에 놓인 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1142-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1142-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1142-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1142-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1141",
+    "title": "겨울 창가의 바이올린 제작자",
+    "category": "인물",
+    "style": "실사풍 · 50mm 필름",
+    "alt": "창으로 들어오는 겨울빛 아래 남색 앞치마를 입은 가상의 제작자가 마감 전 바이올린 몸체를 들여다보는 장면",
+    "tags": [
+      "인물",
+      "실사풍 · 50mm 필름",
+      "겨울",
+      "창가의",
+      "바이올린",
+      "제작자"
+    ],
+    "date": "2026-12-06",
+    "description": "창으로 들어오는 겨울빛 아래 남색 앞치마를 입은 가상의 제작자가 마감 전 바이올린 몸체를 들여다보는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1141-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1141-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1141-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1141-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1140",
+    "title": "나무뿌리 아래 토끼 지도 인쇄소",
+    "category": "캐릭터",
+    "style": "구아슈 · 그림책",
+    "alt": "커다란 나무뿌리 아래 파란 앞치마를 두른 토끼가 인쇄기로 산과 강이 그려진 지도를 뽑아내는 장면",
+    "tags": [
+      "캐릭터",
+      "구아슈 · 그림책",
+      "나무뿌리",
+      "아래",
+      "토끼",
+      "지도",
+      "인쇄소"
+    ],
+    "date": "2026-12-06",
+    "description": "커다란 나무뿌리 아래 파란 앞치마를 두른 토끼가 인쇄기로 산과 강이 그려진 지도를 뽑아내는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1140-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1140-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1140-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1140-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1139",
     "title": "새벽 공항에서 눈을 미는 제설차",
     "category": "야경",
