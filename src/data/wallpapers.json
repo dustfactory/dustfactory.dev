@@ -1,5 +1,134 @@
 [
   {
+    "id": "wallpaper-bootstrap-1087",
+    "title": "서리 위 코발트빛 향수병",
+    "category": "정물",
+    "style": "실사풍 · AI photo",
+    "alt": "서리 내린 회색 돌 위의 짙푸른 유리 향수병을 차가운 창빛이 비춘다. 병 아래로 코발트빛 굴절 무늬가 번진다.",
+    "tags": [
+      "정물",
+      "실사풍 · AI photo",
+      "서리",
+      "위",
+      "코발트빛",
+      "향수병"
+    ],
+    "date": "2026-12-05",
+    "description": "서리 내린 회색 돌 위의 짙푸른 유리 향수병을 차가운 창빛이 비춘다. 병 아래로 코발트빛 굴절 무늬가 번진다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1087-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1087-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1087-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1087-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1086",
+    "title": "눈밭 철길 끝의 작은 오두막",
+    "category": "풍경",
+    "style": "실사풍 · AI photo",
+    "alt": "눈밭 위 철길이 휘어지며 침엽수림 앞 노란 오두막으로 이어진다. 굴뚝의 연기가 흐린 겨울 하늘로 흩어진다.",
+    "tags": [
+      "풍경",
+      "실사풍 · AI photo",
+      "눈밭",
+      "철길",
+      "끝의",
+      "작은",
+      "오두막"
+    ],
+    "date": "2026-12-05",
+    "description": "눈밭 위 철길이 휘어지며 침엽수림 앞 노란 오두막으로 이어진다. 굴뚝의 연기가 흐린 겨울 하늘로 흩어진다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1086-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1086-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1086-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1086-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1085",
+    "title": "작업등 아래 손목시계",
+    "category": "일상",
+    "style": "실사풍 · AI photo",
+    "alt": "어두운 나무 작업대에 주황빛 작업등이 비친다. 수리공의 두 손과 핀셋 끝이 둥근 손목시계 가까이에 놓여 있다.",
+    "tags": [
+      "일상",
+      "실사풍 · AI photo",
+      "작업등",
+      "아래",
+      "손목시계"
+    ],
+    "date": "2026-12-05",
+    "description": "어두운 나무 작업대에 주황빛 작업등이 비친다. 수리공의 두 손과 핀셋 끝이 둥근 손목시계 가까이에 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1085-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1085-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1085-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1085-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1084",
     "title": "김 서린 온실의 동백 한 송이",
     "category": "자연",
