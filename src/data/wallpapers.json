@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1139",
+    "title": "새벽 공항에서 눈을 미는 제설차",
+    "category": "야경",
+    "style": "실사 · 85mm 필름",
+    "alt": "짙푸른 새벽 공항에서 주황색 제설차가 눈을 밀고, 푸른 유도로 조명이 굽은 바퀴 자국 너머로 이어지는 모습",
+    "tags": [
+      "야경",
+      "실사 · 85mm 필름",
+      "새벽",
+      "공항에서",
+      "눈을",
+      "미는",
+      "제설차"
+    ],
+    "date": "2026-12-06",
+    "description": "짙푸른 새벽 공항에서 주황색 제설차가 눈을 밀고, 푸른 유도로 조명이 굽은 바퀴 자국 너머로 이어지는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1139-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1139-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1139-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1139-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1138",
+    "title": "유리 공방 창가의 호박빛 병",
+    "category": "정물",
+    "style": "실사 · 55mm 필름",
+    "alt": "줄무늬 유리창 앞에 놓인 둥근 호박빛 병이 회청색 창턱에 황금빛 무늬를 드리운 모습",
+    "tags": [
+      "정물",
+      "실사 · 55mm 필름",
+      "유리",
+      "공방",
+      "창가의",
+      "호박빛",
+      "병"
+    ],
+    "date": "2026-12-06",
+    "description": "줄무늬 유리창 앞에 놓인 둥근 호박빛 병이 회청색 창턱에 황금빛 무늬를 드리운 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1138-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1138-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1138-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1138-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1137",
+    "title": "검은 현무암 사이의 얼음 폭포",
+    "category": "자연",
+    "style": "실사 · 35mm 필름",
+    "alt": "검은 현무암 협곡 한가운데 푸른 고드름 사이로 가느다란 물줄기가 고요한 웅덩이에 떨어지는 장면",
+    "tags": [
+      "자연",
+      "실사 · 35mm 필름",
+      "검은",
+      "현무암",
+      "사이의",
+      "얼음",
+      "폭포"
+    ],
+    "date": "2026-12-06",
+    "description": "검은 현무암 협곡 한가운데 푸른 고드름 사이로 가느다란 물줄기가 고요한 웅덩이에 떨어지는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1137-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1137-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1137-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1137-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1136",
     "title": "서리 낀 창가의 루비 자몽",
     "category": "음식",
