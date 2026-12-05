@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1078",
+    "title": "푸른 새벽, 눈 능선 위 아이벡스",
+    "category": "자연",
+    "style": "실사풍 · AI photo",
+    "alt": "푸른 새벽, 눈이 덮인 바위 능선에 아이벡스 한 마리가 서 있고 뒤로 안개가 걸린 산맥이 겹쳐 보인다.",
+    "tags": [
+      "자연",
+      "실사풍 · AI photo",
+      "푸른",
+      "새벽,",
+      "눈",
+      "능선",
+      "위",
+      "아이벡스"
+    ],
+    "date": "2026-12-05",
+    "description": "푸른 새벽, 눈이 덮인 바위 능선에 아이벡스 한 마리가 서 있고 뒤로 안개가 걸린 산맥이 겹쳐 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1078-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1078-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1078-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1078-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1077",
+    "title": "비 갠 뒤 붉은 벽돌 아치",
+    "category": "건축",
+    "style": "실사풍 · AI photo",
+    "alt": "낮은 철도 고가의 붉은 벽돌 아치 아래, 동그란 전등과 젖은 골목의 빛 반사가 이어진다.",
+    "tags": [
+      "건축",
+      "실사풍 · AI photo",
+      "비",
+      "갠",
+      "뒤",
+      "붉은",
+      "벽돌",
+      "아치"
+    ],
+    "date": "2026-12-05",
+    "description": "낮은 철도 고가의 붉은 벽돌 아치 아래, 동그란 전등과 젖은 골목의 빛 반사가 이어진다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1077-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1077-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1077-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1077-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1076",
+    "title": "세이지 잎을 얹은 감자 뇨키",
+    "category": "음식",
+    "style": "실사풍 · AI photo",
+    "alt": "비스듬한 오후 햇살 아래 어두운 그릇에 담긴 노릇한 감자 뇨키와 바삭한 세이지 잎 한 장.",
+    "tags": [
+      "음식",
+      "실사풍 · AI photo",
+      "세이지",
+      "잎을",
+      "얹은",
+      "감자",
+      "뇨키"
+    ],
+    "date": "2026-12-05",
+    "description": "비스듬한 오후 햇살 아래 어두운 그릇에 담긴 노릇한 감자 뇨키와 바삭한 세이지 잎 한 장.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1076-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1076-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1076-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1076-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1075",
     "title": "별물때를 맞추는 개구리",
     "category": "캐릭터",
