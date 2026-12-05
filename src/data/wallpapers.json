@@ -1,5 +1,133 @@
 [
   {
+    "id": "wallpaper-bootstrap-1075",
+    "title": "별물때를 맞추는 개구리",
+    "category": "캐릭터",
+    "style": "픽셀아트 · 인디게임",
+    "alt": "보랏빛 밤바다 물가의 절벽 아래, 작은 개구리가 별자리와 파도가 새겨진 커다란 시계의 손잡이를 돌린다.",
+    "tags": [
+      "캐릭터",
+      "픽셀아트 · 인디게임",
+      "별물때를",
+      "맞추는",
+      "개구리"
+    ],
+    "date": "2026-12-05",
+    "description": "보랏빛 밤바다 물가의 절벽 아래, 작은 개구리가 별자리와 파도가 새겨진 커다란 시계의 손잡이를 돌린다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1075-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1075-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1075-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1075-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1074",
+    "title": "첫 배를 기다리는 부두",
+    "category": "인물",
+    "style": "실사풍 · AI photo",
+    "alt": "옅은 안개가 낀 새벽, 주황 점퍼를 입은 사람이 가로등 아래 젖은 선착장에 서 있다.",
+    "tags": [
+      "인물",
+      "실사풍 · AI photo",
+      "첫",
+      "배를",
+      "기다리는",
+      "부두"
+    ],
+    "date": "2026-12-05",
+    "description": "옅은 안개가 낀 새벽, 주황 점퍼를 입은 사람이 가로등 아래 젖은 선착장에 서 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1074-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1074-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1074-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1074-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1073",
+    "title": "서리 내린 꽈리 등불",
+    "category": "자연",
+    "style": "실사풍 · AI photo",
+    "alt": "어두운 정원 앞에서 서리 맞은 주황빛 꽈리의 그물 같은 껍질과 안쪽 열매를 가까이 들여다본 장면.",
+    "tags": [
+      "자연",
+      "실사풍 · AI photo",
+      "서리",
+      "내린",
+      "꽈리",
+      "등불"
+    ],
+    "date": "2026-12-05",
+    "description": "어두운 정원 앞에서 서리 맞은 주황빛 꽈리의 그물 같은 껍질과 안쪽 열매를 가까이 들여다본 장면.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1073-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1073-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1073-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1073-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1072",
     "title": "푸른 새벽, 제지공장 앞 다리",
     "category": "건축",
