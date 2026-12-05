@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1124",
+    "title": "보랏빛 담요 속의 치즈 고양이",
+    "category": "동물",
+    "style": "필름 사진",
+    "alt": "빗방울 맺힌 창과 따뜻한 전등 사이, 나무 의자 위 보랏빛 담요에 주황색 고양이가 웅크린 사진풍 이미지",
+    "tags": [
+      "동물",
+      "필름 사진",
+      "보랏빛",
+      "담요",
+      "속의",
+      "치즈",
+      "고양이"
+    ],
+    "date": "2026-12-06",
+    "description": "빗방울 맺힌 창과 따뜻한 전등 사이, 나무 의자 위 보랏빛 담요에 주황색 고양이가 웅크린 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1124-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1124-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1124-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1124-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1123",
+    "title": "푸른 저녁, 겨울 바위 위 얇은 얼음",
+    "category": "자연",
+    "style": "필름 사진",
+    "alt": "안개 낀 겨울 바다와 검은 슬레이트 바위 사이에 얇고 투명한 얼음 조각이 걸린 사진풍 이미지",
+    "tags": [
+      "자연",
+      "필름 사진",
+      "푸른",
+      "저녁,",
+      "겨울",
+      "바위",
+      "위",
+      "얇은",
+      "얼음"
+    ],
+    "date": "2026-12-06",
+    "description": "안개 낀 겨울 바다와 검은 슬레이트 바위 사이에 얇고 투명한 얼음 조각이 걸린 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1123-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1123-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1123-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1123-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1122",
+    "title": "비 그친 레코드 가게 앞 자전거",
+    "category": "도시",
+    "style": "필름 사진",
+    "alt": "비가 그친 어두운 골목에서 파란 줄무늬 차양과 주황색 창불빛 앞에 크림색 자전거가 놓인 사진풍 이미지",
+    "tags": [
+      "도시",
+      "필름 사진",
+      "비",
+      "그친",
+      "레코드",
+      "가게",
+      "앞",
+      "자전거"
+    ],
+    "date": "2026-12-06",
+    "description": "비가 그친 어두운 골목에서 파란 줄무늬 차양과 주황색 창불빛 앞에 크림색 자전거가 놓인 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1122-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1122-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1122-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1122-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1121",
     "title": "겨울 호숫가의 서리 낀 부들",
     "category": "자연",
