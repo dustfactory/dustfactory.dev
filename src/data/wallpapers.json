@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1102",
+    "title": "파란 타일 위 살구잼",
+    "category": "푸드 사진",
+    "style": "실사풍 · AI photo",
+    "alt": "파란 타일 위 구리 냄비에 햇빛을 받은 살구와 나무 숟가락이 담긴 AI 생성 실사풍 이미지",
+    "tags": [
+      "푸드 사진",
+      "실사풍 · AI photo",
+      "파란",
+      "타일",
+      "위",
+      "살구잼"
+    ],
+    "date": "2026-12-05",
+    "description": "파란 타일 위 구리 냄비에 햇빛을 받은 살구와 나무 숟가락이 담긴 AI 생성 실사풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1102-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1102-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1102-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1102-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1101",
+    "title": "눈 녹은 골목의 작은 서점 불빛",
+    "category": "도시 야경",
+    "style": "실사풍 · AI photo",
+    "alt": "어두운 벽돌 골목에 작은 서점 창 하나가 주황빛으로 밝고, 녹은 눈과 젖은 도로에 그 불빛이 번지는 AI 생성 실사풍 이미지",
+    "tags": [
+      "도시 야경",
+      "실사풍 · AI photo",
+      "눈",
+      "녹은",
+      "골목의",
+      "작은",
+      "서점",
+      "불빛"
+    ],
+    "date": "2026-12-05",
+    "description": "어두운 벽돌 골목에 작은 서점 창 하나가 주황빛으로 밝고, 녹은 눈과 젖은 도로에 그 불빛이 번지는 AI 생성 실사풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1101-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1101-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1101-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1101-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1100",
+    "title": "햇빛 든 창턱의 파란 레몬 짜개",
+    "category": "제품·일상",
+    "style": "실사풍 · AI photo",
+    "alt": "성에 낀 창 아래 햇빛이 닿은 창턱에 파란 손잡이식 레몬 짜개와 레몬 한 조각이 놓인 AI 생성 실사풍 이미지",
+    "tags": [
+      "제품·일상",
+      "실사풍 · AI photo",
+      "햇빛",
+      "든",
+      "창턱의",
+      "파란",
+      "레몬",
+      "짜개"
+    ],
+    "date": "2026-12-05",
+    "description": "성에 낀 창 아래 햇빛이 닿은 창턱에 파란 손잡이식 레몬 짜개와 레몬 한 조각이 놓인 AI 생성 실사풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1100-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1100-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1100-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1100-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1099",
     "title": "보랏빛 꽃양배추에 내려앉은 서리",
     "category": "자연·정원",
