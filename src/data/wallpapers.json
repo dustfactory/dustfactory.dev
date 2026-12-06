@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1175",
+    "title": "서리 낀 온실의 붉은 동백",
+    "category": "자연",
+    "style": "90mm 매크로 사진풍",
+    "alt": "서리 결정이 맺힌 온실 유리의 둥근 틈 너머로 보이는 붉은 동백 한 송이",
+    "tags": [
+      "자연",
+      "90mm 매크로 사진풍",
+      "서리",
+      "낀",
+      "온실의",
+      "붉은",
+      "동백"
+    ],
+    "date": "2026-12-06",
+    "description": "서리 결정이 맺힌 온실 유리의 둥근 틈 너머로 보이는 붉은 동백 한 송이. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1175-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1175-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1175-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1175-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1174",
+    "title": "노을 아래 붉은 연을 고치는 사람",
+    "category": "인물",
+    "style": "50mm 실사 사진풍",
+    "alt": "해 질 무렵 옥상에서 붉은 종이 연을 손질하는 가상의 인물",
+    "tags": [
+      "인물",
+      "50mm 실사 사진풍",
+      "노을",
+      "아래",
+      "붉은",
+      "연을",
+      "고치는",
+      "사람"
+    ],
+    "date": "2026-12-06",
+    "description": "해 질 무렵 옥상에서 붉은 종이 연을 손질하는 가상의 인물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1174-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1174-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1174-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1174-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1173",
+    "title": "푸른 저녁을 건너는 마지막 여객선",
+    "category": "풍경",
+    "style": "실사 사진 · 블루아워",
+    "alt": "푸른 저녁 바다를 건너는 작은 여객선과 물결에 일렁이는 주황색 창문 불빛",
+    "tags": [
+      "풍경",
+      "실사 사진 · 블루아워",
+      "푸른",
+      "저녁을",
+      "건너는",
+      "마지막",
+      "여객선"
+    ],
+    "date": "2026-12-06",
+    "description": "푸른 저녁 바다를 건너는 작은 여객선과 물결에 일렁이는 주황색 창문 불빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1173-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1173-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1173-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1173-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1172",
     "title": "주철 팬에 구운 겨울 배",
     "category": "음식",
