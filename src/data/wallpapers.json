@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1181",
+    "title": "돌 받침 위 코발트 유리 분무기",
+    "category": "제품",
+    "style": "85mm 제품 사진풍",
+    "alt": "옅은 돌 받침 위 황동 손잡이가 달린 코발트색 유리 분무기와 푸른색 굴절광",
+    "tags": [
+      "제품",
+      "85mm 제품 사진풍",
+      "돌",
+      "받침",
+      "위",
+      "코발트",
+      "유리",
+      "분무기"
+    ],
+    "date": "2026-12-06",
+    "description": "옅은 돌 받침 위 황동 손잡이가 달린 코발트색 유리 분무기와 푸른색 굴절광. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1181-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1181-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1181-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1181-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1180",
+    "title": "눈밭 끝의 붉은 지붕 오두막",
+    "category": "풍경",
+    "style": "70mm 겨울 풍경 사진풍",
+    "alt": "옅은 새벽빛이 비치는 눈밭의 붉은 지붕 오두막과 그곳으로 이어지는 발자국",
+    "tags": [
+      "풍경",
+      "70mm 겨울 풍경 사진풍",
+      "눈밭",
+      "끝의",
+      "붉은",
+      "지붕",
+      "오두막"
+    ],
+    "date": "2026-12-06",
+    "description": "옅은 새벽빛이 비치는 눈밭의 붉은 지붕 오두막과 그곳으로 이어지는 발자국. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1180-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1180-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1180-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1180-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1179",
+    "title": "눈 녹은 골목의 세탁소 불빛",
+    "category": "도시 야경",
+    "style": "35mm 거리 사진풍",
+    "alt": "어두운 겨울 골목의 작은 세탁소와 젖은 바닥에 비친 따뜻한 불빛",
+    "tags": [
+      "도시 야경",
+      "35mm 거리 사진풍",
+      "눈",
+      "녹은",
+      "골목의",
+      "세탁소",
+      "불빛"
+    ],
+    "date": "2026-12-06",
+    "description": "어두운 겨울 골목의 작은 세탁소와 젖은 바닥에 비친 따뜻한 불빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1179-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1179-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1179-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1179-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1178",
     "title": "겨울 창가에서 김이 오르는 유자차",
     "category": "음식",
