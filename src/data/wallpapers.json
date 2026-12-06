@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1157",
+    "title": "가마 앞의 청자 세 점",
+    "category": "제품·일상",
+    "style": "자연광 공방 사진풍",
+    "alt": "벽돌 가마 앞 받침대에 청자 그릇 세 점이 놓여 있고 왼쪽 창으로 은은한 빛이 들어온다.",
+    "tags": [
+      "제품·일상",
+      "자연광 공방 사진풍",
+      "가마",
+      "앞의",
+      "청자",
+      "세",
+      "점"
+    ],
+    "date": "2026-12-06",
+    "description": "벽돌 가마 앞 받침대에 청자 그릇 세 점이 놓여 있고 왼쪽 창으로 은은한 빛이 들어온다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1157-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1157-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1157-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1157-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1156",
+    "title": "안개 속 첫차 정류장",
+    "category": "풍경",
+    "style": "새벽 필름 사진풍",
+    "alt": "푸른 안개가 낀 새벽, 초록색 정류장의 따뜻한 조명이 젖은 도로에 비친다.",
+    "tags": [
+      "풍경",
+      "새벽 필름 사진풍",
+      "안개",
+      "속",
+      "첫차",
+      "정류장"
+    ],
+    "date": "2026-12-06",
+    "description": "푸른 안개가 낀 새벽, 초록색 정류장의 따뜻한 조명이 젖은 도로에 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1156-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1156-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1156-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1156-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1155",
+    "title": "아침 햇살의 복숭아 토스트",
+    "category": "음식",
+    "style": "자연광 푸드 사진풍",
+    "alt": "남색 리넨 위 아이보리색 접시에 복숭아와 리코타를 올린 토스트가 놓여 있다.",
+    "tags": [
+      "음식",
+      "자연광 푸드 사진풍",
+      "아침",
+      "햇살의",
+      "복숭아",
+      "토스트"
+    ],
+    "date": "2026-12-06",
+    "description": "남색 리넨 위 아이보리색 접시에 복숭아와 리코타를 올린 토스트가 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1155-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1155-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1155-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1155-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1154",
     "title": "서리 내린 습지의 두루미",
     "category": "자연",
