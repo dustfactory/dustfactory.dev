@@ -1,5 +1,134 @@
 [
   {
+    "id": "wallpaper-bootstrap-1148",
+    "title": "오후의 자전거 수리점",
+    "category": "인물",
+    "style": "다큐멘터리 필름 사진풍",
+    "alt": "뿌연 창으로 오후 빛이 드는 수리점에서 앞치마를 맨 가상의 정비공이 자전거 바퀴를 솔로 닦습니다.",
+    "tags": [
+      "인물",
+      "다큐멘터리 필름 사진풍",
+      "오후의",
+      "자전거",
+      "수리점"
+    ],
+    "date": "2026-12-06",
+    "description": "뿌연 창으로 오후 빛이 드는 수리점에서 앞치마를 맨 가상의 정비공이 자전거 바퀴를 솔로 닦습니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1148-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1148-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1148-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1148-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1147",
+    "title": "버섯 처마 아래 달팽이 우체국",
+    "category": "캐릭터",
+    "style": "인디 게임 구아슈 일러스트",
+    "alt": "빨간 버섯 처마와 호박빛 등불 아래에서 작은 달팽이 우체부가 봉투를 정리합니다.",
+    "tags": [
+      "캐릭터",
+      "인디 게임 구아슈 일러스트",
+      "버섯",
+      "처마",
+      "아래",
+      "달팽이",
+      "우체국"
+    ],
+    "date": "2026-12-06",
+    "description": "빨간 버섯 처마와 호박빛 등불 아래에서 작은 달팽이 우체부가 봉투를 정리합니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1147-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1147-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1147-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1147-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1146",
+    "title": "수영장 사물함에 든 햇살",
+    "category": "일상",
+    "style": "레트로 건축 필름 사진풍",
+    "alt": "빛바랜 주황색 사물함 사이로 민트색 문 하나가 보이고, 햇살이 가로지르는 나무 벤치에는 접은 수건이 놓여 있습니다.",
+    "tags": [
+      "일상",
+      "레트로 건축 필름 사진풍",
+      "수영장",
+      "사물함에",
+      "든",
+      "햇살"
+    ],
+    "date": "2026-12-06",
+    "description": "빛바랜 주황색 사물함 사이로 민트색 문 하나가 보이고, 햇살이 가로지르는 나무 벤치에는 접은 수건이 놓여 있습니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1146-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1146-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1146-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1146-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1145",
     "title": "첫눈 내린 삼나무 다리",
     "category": "자연",
