@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1193",
+    "title": "눈길에 놓인 작은 구름 자판기",
+    "category": "일러스트",
+    "style": "애니매틱 · 구아슈 · 겨울 판타지",
+    "alt": "눈 덮인 숲길에서 노란 목도리를 한 검은 고양이가 보랏빛 자판기에서 피어오르는 작은 구름을 바라본다.",
+    "tags": [
+      "일러스트",
+      "애니매틱 · 구아슈 · 겨울 판타지",
+      "눈길에",
+      "놓인",
+      "작은",
+      "구름",
+      "자판기"
+    ],
+    "date": "2026-12-07",
+    "description": "눈 덮인 숲길에서 노란 목도리를 한 검은 고양이가 보랏빛 자판기에서 피어오르는 작은 구름을 바라본다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1193-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1193-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1193-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1193-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1192",
+    "title": "비 내리는 밤, 꽃가게의 불빛",
+    "category": "도시",
+    "style": "실사 · 겨울 야경 · 40mm 필름",
+    "alt": "비에 젖은 유리 아케이드 한가운데, 주황색 등이 노란 미모사와 흰 튤립을 비추고 바닥에 빛이 번진다.",
+    "tags": [
+      "도시",
+      "실사 · 겨울 야경 · 40mm 필름",
+      "비",
+      "내리는",
+      "밤,",
+      "꽃가게의",
+      "불빛"
+    ],
+    "date": "2026-12-07",
+    "description": "비에 젖은 유리 아케이드 한가운데, 주황색 등이 노란 미모사와 흰 튤립을 비추고 바닥에 빛이 번진다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1192-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1192-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1192-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1192-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1191",
+    "title": "현무암을 감싸는 흰 파도",
+    "category": "풍경",
+    "style": "실사 해안 사진",
+    "alt": "푸른 저녁 바다에서 낮은 현무암 덩어리 주위로 흰 포말이 둥글게 말려 들어가는 모습.",
+    "tags": [
+      "풍경",
+      "실사 해안 사진",
+      "현무암을",
+      "감싸는",
+      "흰",
+      "파도"
+    ],
+    "date": "2026-12-07",
+    "description": "푸른 저녁 바다에서 낮은 현무암 덩어리 주위로 흰 포말이 둥글게 말려 들어가는 모습.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1191-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1191-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1191-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1191-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1190",
     "title": "서리 낀 창가의 대추차",
     "category": "음식",
