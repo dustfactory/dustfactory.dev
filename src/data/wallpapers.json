@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1196",
+    "title": "밤 전차에서 바라본 불빛",
+    "category": "인물",
+    "style": "실사 · 창가 인물 · 85mm 필름",
+    "alt": "갈색 겨울 코트를 입은 가상의 인물이 오래된 전차에 앉아 파란 불빛이 번지는 창밖을 바라본다.",
+    "tags": [
+      "인물",
+      "실사 · 창가 인물 · 85mm 필름",
+      "밤",
+      "전차에서",
+      "바라본",
+      "불빛"
+    ],
+    "date": "2026-12-07",
+    "description": "갈색 겨울 코트를 입은 가상의 인물이 오래된 전차에 앉아 파란 불빛이 번지는 창밖을 바라본다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1196-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1196-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1196-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1196-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1195",
+    "title": "푸른 새벽, 운하 위의 작은 다리",
+    "category": "건축",
+    "style": "실사 · 블루아워 · 65mm 필름",
+    "alt": "푸른 안개가 깔린 운하 위로 낮은 철제 다리가 이어지고, 다리 중앙의 작은 가로등이 물에 비친다.",
+    "tags": [
+      "건축",
+      "실사 · 블루아워 · 65mm 필름",
+      "푸른",
+      "새벽,",
+      "운하",
+      "위의",
+      "작은",
+      "다리"
+    ],
+    "date": "2026-12-07",
+    "description": "푸른 안개가 깔린 운하 위로 낮은 철제 다리가 이어지고, 다리 중앙의 작은 가로등이 물에 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1195-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1195-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1195-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1195-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1194",
+    "title": "서리 낀 온실의 블러드 오렌지",
+    "category": "음식",
+    "style": "실사 · 겨울 정물 · 50mm 필름",
+    "alt": "서리 낀 온실 창으로 옅은 아침빛이 들고, 아연 탁자 위의 오렌지 하나가 붉은 단면을 드러내고 있다.",
+    "tags": [
+      "음식",
+      "실사 · 겨울 정물 · 50mm 필름",
+      "서리",
+      "낀",
+      "온실의",
+      "블러드",
+      "오렌지"
+    ],
+    "date": "2026-12-07",
+    "description": "서리 낀 온실 창으로 옅은 아침빛이 들고, 아연 탁자 위의 오렌지 하나가 붉은 단면을 드러내고 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1194-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1194-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1194-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1194-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1193",
     "title": "눈길에 놓인 작은 구름 자판기",
     "category": "일러스트",
