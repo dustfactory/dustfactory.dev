@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1160",
+    "title": "검은 바위에 얼어붙은 폭포",
+    "category": "자연",
+    "style": "겨울 풍경 필름 사진풍",
+    "alt": "검은 현무암을 덮은 푸른 고드름 사이로 가느다란 물줄기가 흐른다.",
+    "tags": [
+      "자연",
+      "겨울 풍경 필름 사진풍",
+      "검은",
+      "바위에",
+      "얼어붙은",
+      "폭포"
+    ],
+    "date": "2026-12-06",
+    "description": "검은 현무암을 덮은 푸른 고드름 사이로 가느다란 물줄기가 흐른다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1160-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1160-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1160-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1160-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1159",
+    "title": "꽃집의 첫 튤립 세 송이",
+    "category": "일상",
+    "style": "자연광 인물 사진풍",
+    "alt": "아침 햇살이 드는 꽃집에서 초록색 앞치마를 입은 가상의 인물이 살구빛 튤립 세 송이를 종이로 감싼다.",
+    "tags": [
+      "일상",
+      "자연광 인물 사진풍",
+      "꽃집의",
+      "첫",
+      "튤립",
+      "세",
+      "송이"
+    ],
+    "date": "2026-12-06",
+    "description": "아침 햇살이 드는 꽃집에서 초록색 앞치마를 입은 가상의 인물이 살구빛 튤립 세 송이를 종이로 감싼다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1159-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1159-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1159-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1159-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1158",
+    "title": "옥상에 띄운 고래 등불",
+    "category": "일상 판타지",
+    "style": "과슈 애니메이션풍",
+    "alt": "분홍빛 저녁 하늘 아래, 노란 코트의 토끼가 옥상에 앉아 파란 고래 등불을 띄운다.",
+    "tags": [
+      "일상 판타지",
+      "과슈 애니메이션풍",
+      "옥상에",
+      "띄운",
+      "고래",
+      "등불"
+    ],
+    "date": "2026-12-06",
+    "description": "분홍빛 저녁 하늘 아래, 노란 코트의 토끼가 옥상에 앉아 파란 고래 등불을 띄운다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1158-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1158-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1158-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1158-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1157",
     "title": "가마 앞의 청자 세 점",
     "category": "제품·일상",
