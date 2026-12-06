@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1172",
+    "title": "주철 팬에 구운 겨울 배",
+    "category": "음식",
+    "style": "55mm 음식 사진풍",
+    "alt": "검은 주철 팬에 줄무늬가 선명한 구운 배 두 쪽과 호두가 놓여 있고 오른쪽에 마 천이 살짝 보입니다.",
+    "tags": [
+      "음식",
+      "55mm 음식 사진풍",
+      "주철",
+      "팬에",
+      "구운",
+      "겨울",
+      "배"
+    ],
+    "date": "2026-12-06",
+    "description": "검은 주철 팬에 줄무늬가 선명한 구운 배 두 쪽과 호두가 놓여 있고 오른쪽에 마 천이 살짝 보입니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1172-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1172-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1172-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1172-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1171",
+    "title": "물속 등대를 지키는 수달",
+    "category": "캐릭터",
+    "style": "수채 애니메이션 풍",
+    "alt": "노란 목도리를 두른 수달이 돌계단의 작은 등불 곁에 앉아, 둥근 창 너머 푸른 물속을 바라봅니다.",
+    "tags": [
+      "캐릭터",
+      "수채 애니메이션 풍",
+      "물속",
+      "등대를",
+      "지키는",
+      "수달"
+    ],
+    "date": "2026-12-06",
+    "description": "노란 목도리를 두른 수달이 돌계단의 작은 등불 곁에 앉아, 둥근 창 너머 푸른 물속을 바라봅니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1171-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1171-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1171-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1171-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1170",
+    "title": "오후 햇살과 귤빛 스테이플러",
+    "category": "제품 정물",
+    "style": "70mm 제품 사진풍",
+    "alt": "푸른 직물 위에 모서리가 닳은 귤빛 스테이플러와 철심 두 개가 놓여 있고 오후 햇살이 비스듬히 들어옵니다.",
+    "tags": [
+      "제품 정물",
+      "70mm 제품 사진풍",
+      "오후",
+      "햇살과",
+      "귤빛",
+      "스테이플러"
+    ],
+    "date": "2026-12-06",
+    "description": "푸른 직물 위에 모서리가 닳은 귤빛 스테이플러와 철심 두 개가 놓여 있고 오후 햇살이 비스듬히 들어옵니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1170-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1170-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1170-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1170-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1169",
     "title": "검은 모래 위에 남은 푸른 얼음",
     "category": "자연 풍경",
