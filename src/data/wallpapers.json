@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1202",
+    "title": "보트 창고에 쉬는 붉은 카누",
+    "category": "사물",
+    "style": "실사 사진풍",
+    "alt": "낡은 나무 벽의 둥근 창으로 겨울 호수가 보이고, 창 아래 붉은 카누가 받침대에 놓인 장면",
+    "tags": [
+      "사물",
+      "실사 사진풍",
+      "보트",
+      "창고에",
+      "쉬는",
+      "붉은",
+      "카누"
+    ],
+    "date": "2026-12-07",
+    "description": "낡은 나무 벽의 둥근 창으로 겨울 호수가 보이고, 창 아래 붉은 카누가 받침대에 놓인 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1202-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1202-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1202-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1202-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1201",
+    "title": "낙엽송 아래 굽이치는 겨울 강",
+    "category": "자연",
+    "style": "실사 사진풍",
+    "alt": "안개 낀 설산 아래로 청록빛 강이 굽이치고, 눈 덮인 강가의 낙엽송에 금빛 저녁 햇살이 닿는 풍경",
+    "tags": [
+      "자연",
+      "실사 사진풍",
+      "낙엽송",
+      "아래",
+      "굽이치는",
+      "겨울",
+      "강"
+    ],
+    "date": "2026-12-07",
+    "description": "안개 낀 설산 아래로 청록빛 강이 굽이치고, 눈 덮인 강가의 낙엽송에 금빛 저녁 햇살이 닿는 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1201-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1201-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1201-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1201-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1200",
+    "title": "서리 낀 창에 남은 불빛",
+    "category": "건축",
+    "style": "실사 사진풍",
+    "alt": "푸른 겨울 저녁, 짙은 벽돌 벽의 서리 낀 아치 창으로 작은 빵집의 주황빛이 새어 나오는 장면",
+    "tags": [
+      "건축",
+      "실사 사진풍",
+      "서리",
+      "낀",
+      "창에",
+      "남은",
+      "불빛"
+    ],
+    "date": "2026-12-07",
+    "description": "푸른 겨울 저녁, 짙은 벽돌 벽의 서리 낀 아치 창으로 작은 빵집의 주황빛이 새어 나오는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1200-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1200-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1200-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1200-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1199",
     "title": "눈길을 여는 작은 도서관",
     "category": "일러스트",
