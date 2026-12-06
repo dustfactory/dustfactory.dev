@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1163",
+    "title": "서리 낀 갈대의 새벽 한 방울",
+    "category": "자연",
+    "style": "겨울 매크로 사진풍",
+    "alt": "서리가 내린 갈대 끝의 맑은 물방울 안에 떠오르는 햇빛이 비친다.",
+    "tags": [
+      "자연",
+      "겨울 매크로 사진풍",
+      "서리",
+      "낀",
+      "갈대의",
+      "새벽",
+      "한",
+      "방울"
+    ],
+    "date": "2026-12-06",
+    "description": "서리가 내린 갈대 끝의 맑은 물방울 안에 떠오르는 햇빛이 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1163-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1163-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1163-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1163-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1162",
+    "title": "마지막 합주 뒤의 드럼 연습실",
+    "category": "일상",
+    "style": "텅스텐 조명 필름 사진풍",
+    "alt": "따뜻한 스탠드 조명이 오래된 러그 위에 놓인 자주색 드럼과 심벌을 비춘다.",
+    "tags": [
+      "일상",
+      "텅스텐 조명 필름 사진풍",
+      "마지막",
+      "합주",
+      "뒤의",
+      "드럼",
+      "연습실"
+    ],
+    "date": "2026-12-06",
+    "description": "따뜻한 스탠드 조명이 오래된 러그 위에 놓인 자주색 드럼과 심벌을 비춘다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1162-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1162-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1162-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1162-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1161",
+    "title": "작은 도서관의 나선 계단",
+    "category": "건축",
+    "style": "자연광 건축 사진풍",
+    "alt": "나무 책장 사이 검은 철제 계단이 나선으로 올라가고 둥근 천창에서 은은한 빛이 내려온다.",
+    "tags": [
+      "건축",
+      "자연광 건축 사진풍",
+      "작은",
+      "도서관의",
+      "나선",
+      "계단"
+    ],
+    "date": "2026-12-06",
+    "description": "나무 책장 사이 검은 철제 계단이 나선으로 올라가고 둥근 천창에서 은은한 빛이 내려온다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1161-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1161-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1161-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1161-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1160",
     "title": "검은 바위에 얼어붙은 폭포",
     "category": "자연",
