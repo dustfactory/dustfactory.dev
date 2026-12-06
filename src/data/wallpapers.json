@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1205",
+    "title": "아무도 오지 않은 새벽 빙판",
+    "category": "인물",
+    "style": "실사 사진풍",
+    "alt": "푸른 새벽의 야외 빙판, 나무 벤치에 앉아 쉬는 버건디 코트 차림 스케이터의 뒷모습",
+    "tags": [
+      "인물",
+      "실사 사진풍",
+      "아무도",
+      "오지",
+      "않은",
+      "새벽",
+      "빙판"
+    ],
+    "date": "2026-12-07",
+    "description": "푸른 새벽의 야외 빙판, 나무 벤치에 앉아 쉬는 버건디 코트 차림 스케이터의 뒷모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1205-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1205-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1205-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1205-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1204",
+    "title": "초승달 아래 졸고 있는 여우 뱃사공",
+    "category": "캐릭터",
+    "style": "수묵 일러스트",
+    "alt": "한지 질감의 안개 낀 강, 초승달 아래 등불을 달고 잠든 붉은 여우의 조각배",
+    "tags": [
+      "캐릭터",
+      "수묵 일러스트",
+      "초승달",
+      "아래",
+      "졸고",
+      "있는",
+      "여우",
+      "뱃사공"
+    ],
+    "date": "2026-12-07",
+    "description": "한지 질감의 안개 낀 강, 초승달 아래 등불을 달고 잠든 붉은 여우의 조각배. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1204-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1204-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1204-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1204-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1203",
+    "title": "첫눈 앞에서 마시는 밀크티",
+    "category": "음식",
+    "style": "실사 사진풍",
+    "alt": "눈발이 보이는 창 앞 호두나무 탁자 위, 김이 오르는 밀크티와 구릿빛 티스푼",
+    "tags": [
+      "음식",
+      "실사 사진풍",
+      "첫눈",
+      "앞에서",
+      "마시는",
+      "밀크티"
+    ],
+    "date": "2026-12-07",
+    "description": "눈발이 보이는 창 앞 호두나무 탁자 위, 김이 오르는 밀크티와 구릿빛 티스푼. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1203-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1203-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1203-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1203-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1202",
     "title": "보트 창고에 쉬는 붉은 카누",
     "category": "사물",
