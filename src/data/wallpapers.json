@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1169",
+    "title": "검은 모래 위에 남은 푸른 얼음",
+    "category": "자연 풍경",
+    "style": "35mm 해안 사진풍",
+    "alt": "옅은 분홍빛 새벽 바다 앞, 물거품이 검은 모래 위의 반투명한 얼음 조각 세 개를 감쌉니다.",
+    "tags": [
+      "자연 풍경",
+      "35mm 해안 사진풍",
+      "검은",
+      "모래",
+      "위에",
+      "남은",
+      "푸른",
+      "얼음"
+    ],
+    "date": "2026-12-06",
+    "description": "옅은 분홍빛 새벽 바다 앞, 물거품이 검은 모래 위의 반투명한 얼음 조각 세 개를 감쌉니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1169-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1169-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1169-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1169-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1168",
+    "title": "푸른 작업대의 시계 수리공",
+    "category": "인물",
+    "style": "50mm 다큐멘터리 사진풍",
+    "alt": "황동 스탠드 아래 회색 머리의 가상 인물이 루페를 들고 푸른 작업대 위의 작은 시계 부품을 살핍니다.",
+    "tags": [
+      "인물",
+      "50mm 다큐멘터리 사진풍",
+      "푸른",
+      "작업대의",
+      "시계",
+      "수리공"
+    ],
+    "date": "2026-12-06",
+    "description": "황동 스탠드 아래 회색 머리의 가상 인물이 루페를 들고 푸른 작업대 위의 작은 시계 부품을 살핍니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1168-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1168-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1168-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1168-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1167",
+    "title": "콘크리트 벽 틈으로 든 겨울빛",
+    "category": "건축",
+    "style": "28mm 건축 사진풍",
+    "alt": "회색 콘크리트 벽 사이의 가느다란 햇빛이 검은 벤치를 지나 돌바닥에 길게 번집니다.",
+    "tags": [
+      "건축",
+      "28mm 건축 사진풍",
+      "콘크리트",
+      "벽",
+      "틈으로",
+      "든",
+      "겨울빛"
+    ],
+    "date": "2026-12-06",
+    "description": "회색 콘크리트 벽 사이의 가느다란 햇빛이 검은 벤치를 지나 돌바닥에 길게 번집니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1167-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1167-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1167-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1167-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1166",
     "title": "종이배를 띄우는 밤의 세탁소",
     "category": "캐릭터",
