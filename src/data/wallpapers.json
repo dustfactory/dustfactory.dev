@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1187",
+    "title": "서리 앉은 갈대의 여명",
+    "category": "풍경",
+    "style": "실사 풍경 사진",
+    "alt": "먼 물안개 앞에 서리 앉은 갈대 몇 줄기가 굽어 있고, 옅은 살구빛 아침이 얼기 시작한 호수에 비칩니다.",
+    "tags": [
+      "풍경",
+      "실사 풍경 사진",
+      "서리",
+      "앉은",
+      "갈대의",
+      "여명"
+    ],
+    "date": "2026-12-06",
+    "description": "먼 물안개 앞에 서리 앉은 갈대 몇 줄기가 굽어 있고, 옅은 살구빛 아침이 얼기 시작한 호수에 비칩니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1187-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1187-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1187-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1187-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1186",
+    "title": "실을 고르는 겨울 아침",
+    "category": "인물",
+    "style": "실사 인물 사진",
+    "alt": "서리 낀 창가의 작업실, 보랏빛 카디건을 입은 가상의 재봉사가 나무 실패에서 실을 당기는 모습.",
+    "tags": [
+      "인물",
+      "실사 인물 사진",
+      "실을",
+      "고르는",
+      "겨울",
+      "아침"
+    ],
+    "date": "2026-12-06",
+    "description": "서리 낀 창가의 작업실, 보랏빛 카디건을 입은 가상의 재봉사가 나무 실패에서 실을 당기는 모습.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1186-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1186-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1186-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1186-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1185",
+    "title": "막차 뒤, 역의 시계를 고치는 딱정벌레",
+    "category": "캐릭터",
+    "style": "종이 디오라마 애니메이션",
+    "alt": "빈 지하역의 따뜻한 작업등 아래, 남색 딱정벌레가 노란 사다리에 올라 낡은 시계의 바늘을 고치는 모습.",
+    "tags": [
+      "캐릭터",
+      "종이 디오라마 애니메이션",
+      "막차",
+      "뒤,",
+      "역의",
+      "시계를",
+      "고치는",
+      "딱정벌레"
+    ],
+    "date": "2026-12-06",
+    "description": "빈 지하역의 따뜻한 작업등 아래, 남색 딱정벌레가 노란 사다리에 올라 낡은 시계의 바늘을 고치는 모습.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1185-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1185-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1185-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1185-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1184",
     "title": "저녁빛이 남은 타일 수영장",
     "category": "건축",
