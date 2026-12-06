@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1208",
+    "title": "온실의 작은 고사리 나선",
+    "category": "자연",
+    "style": "실사 사진풍",
+    "alt": "빗방울이 맺힌 온실 창을 배경으로 물방울을 달고 말려 있는 어린 고사리 잎",
+    "tags": [
+      "자연",
+      "실사 사진풍",
+      "온실의",
+      "작은",
+      "고사리",
+      "나선"
+    ],
+    "date": "2026-12-07",
+    "description": "빗방울이 맺힌 온실 창을 배경으로 물방울을 달고 말려 있는 어린 고사리 잎. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1208-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1208-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1208-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1208-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1207",
+    "title": "서리 내린 갈대밭의 두루미",
+    "category": "자연",
+    "style": "실사 사진풍",
+    "alt": "희뿌연 겨울 안개와 서리 낀 갈대 사이, 얼음 위에 선 붉은 정수리의 두루미",
+    "tags": [
+      "자연",
+      "실사 사진풍",
+      "서리",
+      "내린",
+      "갈대밭의",
+      "두루미"
+    ],
+    "date": "2026-12-07",
+    "description": "희뿌연 겨울 안개와 서리 낀 갈대 사이, 얼음 위에 선 붉은 정수리의 두루미. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1207-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1207-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1207-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1207-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1206",
+    "title": "비 내린 골목의 크림색 자전거",
+    "category": "도시",
+    "style": "실사 사진풍",
+    "alt": "분홍빛 조명이 번지는 어두운 벽 곁 크림색 자전거와 비에 젖어 반짝이는 골목 바닥",
+    "tags": [
+      "도시",
+      "실사 사진풍",
+      "비",
+      "내린",
+      "골목의",
+      "크림색",
+      "자전거"
+    ],
+    "date": "2026-12-07",
+    "description": "분홍빛 조명이 번지는 어두운 벽 곁 크림색 자전거와 비에 젖어 반짝이는 골목 바닥. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1206-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1206-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1206-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1206-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1205",
     "title": "아무도 오지 않은 새벽 빙판",
     "category": "인물",
