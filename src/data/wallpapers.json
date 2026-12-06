@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1199",
+    "title": "눈길을 여는 작은 도서관",
+    "category": "일러스트",
+    "style": "픽셀 아트 · 겨울 게임 풍경",
+    "alt": "달빛 아래 작은 도서관의 창이 따뜻하게 빛나고, 빨간 제설차가 입구까지 굽은 눈길을 낸다.",
+    "tags": [
+      "일러스트",
+      "픽셀 아트 · 겨울 게임 풍경",
+      "눈길을",
+      "여는",
+      "작은",
+      "도서관"
+    ],
+    "date": "2026-12-07",
+    "description": "달빛 아래 작은 도서관의 창이 따뜻하게 빛나고, 빨간 제설차가 입구까지 굽은 눈길을 낸다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1199-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1199-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1199-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1199-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1198",
+    "title": "눈 오는 아침의 작은 라디오",
+    "category": "소품",
+    "style": "실사 · 빈티지 정물 · 55mm 필름",
+    "alt": "눈 내린 창밖이 흐릿하게 보이고, 낡은 초록 창틀 위의 갈색 라디오에 부드러운 아침빛이 든다.",
+    "tags": [
+      "소품",
+      "실사 · 빈티지 정물 · 55mm 필름",
+      "눈",
+      "오는",
+      "아침의",
+      "작은",
+      "라디오"
+    ],
+    "date": "2026-12-07",
+    "description": "눈 내린 창밖이 흐릿하게 보이고, 낡은 초록 창틀 위의 갈색 라디오에 부드러운 아침빛이 든다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1198-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1198-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1198-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1198-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1197",
+    "title": "서리 앉은 돌 위의 물총새",
+    "category": "자연",
+    "style": "실사 · 겨울 야생 · 200mm",
+    "alt": "푸른 겨울 물 한가운데 서리가 앉은 둥근 돌 위로 청록색과 주황색 깃털의 물총새가 앉아 있다.",
+    "tags": [
+      "자연",
+      "실사 · 겨울 야생 · 200mm",
+      "서리",
+      "앉은",
+      "돌",
+      "위의",
+      "물총새"
+    ],
+    "date": "2026-12-07",
+    "description": "푸른 겨울 물 한가운데 서리가 앉은 둥근 돌 위로 청록색과 주황색 깃털의 물총새가 앉아 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1197-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1197-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1197-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1197-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1196",
     "title": "밤 전차에서 바라본 불빛",
     "category": "인물",
