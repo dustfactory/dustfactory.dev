@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1178",
+    "title": "겨울 창가에서 김이 오르는 유자차",
+    "category": "음식",
+    "style": "85mm 음식 사진풍",
+    "alt": "짙은 돌 받침 위 투명한 잔에 담긴 노란 유자차와 가느다란 김",
+    "tags": [
+      "음식",
+      "85mm 음식 사진풍",
+      "겨울",
+      "창가에서",
+      "김이",
+      "오르는",
+      "유자차"
+    ],
+    "date": "2026-12-06",
+    "description": "짙은 돌 받침 위 투명한 잔에 담긴 노란 유자차와 가느다란 김. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1178-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1178-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1178-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1178-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1177",
+    "title": "벽돌 천장에 열린 작은 겨울 하늘",
+    "category": "건축",
+    "style": "24mm 건축 사진풍",
+    "alt": "동심원 벽돌 천장 한가운데 서리 낀 둥근 창으로 겨울 하늘과 새가 보이는 장면",
+    "tags": [
+      "건축",
+      "24mm 건축 사진풍",
+      "벽돌",
+      "천장에",
+      "열린",
+      "작은",
+      "겨울",
+      "하늘"
+    ],
+    "date": "2026-12-06",
+    "description": "동심원 벽돌 천장 한가운데 서리 낀 둥근 창으로 겨울 하늘과 새가 보이는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1177-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1177-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1177-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1177-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1176",
+    "title": "바닷물 웅덩이의 태엽 소라게",
+    "category": "캐릭터",
+    "style": "클레이 스톱모션풍",
+    "alt": "작은 태엽을 단 소라게가 보랏빛 돌 위에서 물에 비친 자기 모습을 바라보는 장면",
+    "tags": [
+      "캐릭터",
+      "클레이 스톱모션풍",
+      "바닷물",
+      "웅덩이의",
+      "태엽",
+      "소라게"
+    ],
+    "date": "2026-12-06",
+    "description": "작은 태엽을 단 소라게가 보랏빛 돌 위에서 물에 비친 자기 모습을 바라보는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1176-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1176-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1176-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1176-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1175",
     "title": "서리 낀 온실의 붉은 동백",
     "category": "자연",
