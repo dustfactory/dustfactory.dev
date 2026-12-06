@@ -1,5 +1,134 @@
 [
   {
+    "id": "wallpaper-bootstrap-1145",
+    "title": "첫눈 내린 삼나무 다리",
+    "category": "자연",
+    "style": "겨울 새벽 필름 사진풍",
+    "alt": "첫눈이 내려앉은 작은 나무 다리 아래로 어두운 숲속 개울이 흐르고, 먼 하늘의 새벽빛이 물에 비칩니다.",
+    "tags": [
+      "자연",
+      "겨울 새벽 필름 사진풍",
+      "첫눈",
+      "내린",
+      "삼나무",
+      "다리"
+    ],
+    "date": "2026-12-06",
+    "description": "첫눈이 내려앉은 작은 나무 다리 아래로 어두운 숲속 개울이 흐르고, 먼 하늘의 새벽빛이 물에 비칩니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1145-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1145-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1145-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1145-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1144",
+    "title": "빗길을 도는 노란 전차",
+    "category": "도시",
+    "style": "야간 필름 사진풍",
+    "alt": "푸른 저녁의 골목에서 노란 전차가 빗물에 반짝이는 굽은 선로를 돌아 나오는 장면.",
+    "tags": [
+      "도시",
+      "야간 필름 사진풍",
+      "빗길을",
+      "도는",
+      "노란",
+      "전차"
+    ],
+    "date": "2026-12-06",
+    "description": "푸른 저녁의 골목에서 노란 전차가 빗물에 반짝이는 굽은 선로를 돌아 나오는 장면.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1144-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1144-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1144-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1144-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1143",
+    "title": "식힘망 위의 배 갈레트",
+    "category": "음식",
+    "style": "실사풍 · 65mm 필름",
+    "alt": "회청색 조리대 위에서 얇게 썬 배를 나선 모양으로 올린 갈레트가 둥근 식힘망 위에 놓인 모습",
+    "tags": [
+      "음식",
+      "실사풍 · 65mm 필름",
+      "식힘망",
+      "위의",
+      "배",
+      "갈레트"
+    ],
+    "date": "2026-12-06",
+    "description": "회청색 조리대 위에서 얇게 썬 배를 나선 모양으로 올린 갈레트가 둥근 식힘망 위에 놓인 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1143-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1143-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1143-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1143-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1142",
     "title": "도서관 계단에 번진 푸른 네모",
     "category": "건축",
