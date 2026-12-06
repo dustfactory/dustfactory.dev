@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1214",
+    "title": "서리 입은 마가목 열매",
+    "category": "실사",
+    "style": "90mm 매크로 사진풍 · 겨울 식물",
+    "alt": "회녹색 숲을 배경으로 굽은 가지 끝에 붉은 마가목 열매가 맺혀 있고 표면에 하얀 서리 결정이 붙어 있다.",
+    "tags": [
+      "실사",
+      "90mm 매크로 사진풍 · 겨울 식물",
+      "서리",
+      "입은",
+      "마가목",
+      "열매"
+    ],
+    "date": "2026-12-07",
+    "description": "회녹색 숲을 배경으로 굽은 가지 끝에 붉은 마가목 열매가 맺혀 있고 표면에 하얀 서리 결정이 붙어 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1214-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1214-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1214-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1214-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1213",
+    "title": "산역 벤치의 빨간 장갑",
+    "category": "실사",
+    "style": "58mm 필름 사진풍 · 겨울 아침",
+    "alt": "눈 덮인 산과 철길 앞 나무 벤치에 앉은 사람의 뒷모습과 붉은 벙어리장갑이 보인다.",
+    "tags": [
+      "실사",
+      "58mm 필름 사진풍 · 겨울 아침",
+      "산역",
+      "벤치의",
+      "빨간",
+      "장갑"
+    ],
+    "date": "2026-12-07",
+    "description": "눈 덮인 산과 철길 앞 나무 벤치에 앉은 사람의 뒷모습과 붉은 벙어리장갑이 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1213-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1213-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1213-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1213-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1212",
+    "title": "겨울 수영장 창에 남은 불빛",
+    "category": "실사",
+    "style": "35mm 건축 사진풍 · 블루아워",
+    "alt": "푸른 저녁 하늘 아래 붉은 벽돌 건물의 유리 블록 창이 노랗게 켜지고 젖은 바닥에 빛이 비친다.",
+    "tags": [
+      "실사",
+      "35mm 건축 사진풍 · 블루아워",
+      "겨울",
+      "수영장",
+      "창에",
+      "남은",
+      "불빛"
+    ],
+    "date": "2026-12-07",
+    "description": "푸른 저녁 하늘 아래 붉은 벽돌 건물의 유리 블록 창이 노랗게 켜지고 젖은 바닥에 빛이 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1212-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1212-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1212-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1212-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1211",
     "title": "김 서린 창가의 귤과 보리차",
     "category": "실사",
