@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1151",
+    "title": "썰물에 드러난 현무암 아치",
+    "category": "자연",
+    "style": "해안 풍경 필름 사진풍",
+    "alt": "새벽빛이 남은 바닷가에서 이끼 낀 현무암 아치가 물웅덩이에 거꾸로 비칩니다.",
+    "tags": [
+      "자연",
+      "해안 풍경 필름 사진풍",
+      "썰물에",
+      "드러난",
+      "현무암",
+      "아치"
+    ],
+    "date": "2026-12-06",
+    "description": "새벽빛이 남은 바닷가에서 이끼 낀 현무암 아치가 물웅덩이에 거꾸로 비칩니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1151-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1151-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1151-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1151-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1150",
+    "title": "늦은 밤, 식힘망 위의 붕어빵",
+    "category": "음식",
+    "style": "야간 푸드 필름 사진풍",
+    "alt": "어두운 가게에서 갈색 붕어빵 세 개가 검은 식힘망 위에 놓여 있고, 종이 봉투 옆으로 김이 오릅니다.",
+    "tags": [
+      "음식",
+      "야간 푸드 필름 사진풍",
+      "늦은",
+      "밤,",
+      "식힘망",
+      "위의",
+      "붕어빵"
+    ],
+    "date": "2026-12-06",
+    "description": "어두운 가게에서 갈색 붕어빵 세 개가 검은 식힘망 위에 놓여 있고, 종이 봉투 옆으로 김이 오릅니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1150-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1150-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1150-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1150-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1149",
+    "title": "푸른 등고선 위의 황동 나침반",
+    "category": "소품",
+    "style": "매크로 필름 사진풍",
+    "alt": "푸른 회색 등고선 지도 위에 긁힌 황동 나침반과 붉은 바늘이 놓여 있고, 유리에 창빛이 비칩니다.",
+    "tags": [
+      "소품",
+      "매크로 필름 사진풍",
+      "푸른",
+      "등고선",
+      "위의",
+      "황동",
+      "나침반"
+    ],
+    "date": "2026-12-06",
+    "description": "푸른 회색 등고선 지도 위에 긁힌 황동 나침반과 붉은 바늘이 놓여 있고, 유리에 창빛이 비칩니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1149-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1149-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1149-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1149-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1148",
     "title": "오후의 자전거 수리점",
     "category": "인물",
