@@ -1,5 +1,133 @@
 [
   {
+    "id": "wallpaper-bootstrap-1190",
+    "title": "서리 낀 창가의 대추차",
+    "category": "음식",
+    "style": "실사 음식 사진",
+    "alt": "서리 낀 창 옆, 세로 결이 있는 유리잔에서 대추차 김이 피어나고 받침에 붉은 대추 두 알이 놓여 있습니다.",
+    "tags": [
+      "음식",
+      "실사 음식 사진",
+      "서리",
+      "낀",
+      "창가의",
+      "대추차"
+    ],
+    "date": "2026-12-07",
+    "description": "서리 낀 창 옆, 세로 결이 있는 유리잔에서 대추차 김이 피어나고 받침에 붉은 대추 두 알이 놓여 있습니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1190-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1190-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1190-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1190-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1189",
+    "title": "창빛에 놓인 만년필과 잉크병",
+    "category": "정물",
+    "style": "실사 제품 사진",
+    "alt": "나무 책상 위 남색 공책에 오래된 만년필이 놓여 있고, 푸른 유리 잉크병에 창문 빛이 비칩니다.",
+    "tags": [
+      "정물",
+      "실사 제품 사진",
+      "창빛에",
+      "놓인",
+      "만년필과",
+      "잉크병"
+    ],
+    "date": "2026-12-07",
+    "description": "나무 책상 위 남색 공책에 오래된 만년필이 놓여 있고, 푸른 유리 잉크병에 창문 빛이 비칩니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1189-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1189-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1189-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1189-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1188",
+    "title": "보랏빛 나선 주차장",
+    "category": "도시",
+    "style": "실사 도시 야경",
+    "alt": "보랏빛 콘크리트 경사로가 둥글게 휘어 오르고, 가운데 호박색 조명이 비에 젖은 바닥에 반사됩니다.",
+    "tags": [
+      "도시",
+      "실사 도시 야경",
+      "보랏빛",
+      "나선",
+      "주차장"
+    ],
+    "date": "2026-12-07",
+    "description": "보랏빛 콘크리트 경사로가 둥글게 휘어 오르고, 가운데 호박색 조명이 비에 젖은 바닥에 반사됩니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1188-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1188-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1188-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1188-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1187",
     "title": "서리 앉은 갈대의 여명",
     "category": "풍경",
