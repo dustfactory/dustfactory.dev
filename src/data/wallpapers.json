@@ -1,5 +1,133 @@
 [
   {
+    "id": "wallpaper-bootstrap-1220",
+    "title": "설산 위 초록 천문대",
+    "category": "실사",
+    "style": "50mm 건축 사진풍 · 겨울 블루아워",
+    "alt": "푸른 겨울 해질녘, 눈 덮인 산등성이의 구리 돔 천문대에서 따뜻한 불빛이 새어 나온다.",
+    "tags": [
+      "실사",
+      "50mm 건축 사진풍 · 겨울 블루아워",
+      "설산",
+      "위",
+      "초록",
+      "천문대"
+    ],
+    "date": "2026-12-07",
+    "description": "푸른 겨울 해질녘, 눈 덮인 산등성이의 구리 돔 천문대에서 따뜻한 불빛이 새어 나온다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1220-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1220-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1220-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1220-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1219",
+    "title": "겨울 창가의 골무",
+    "category": "실사",
+    "style": "50mm 필름 사진풍 · 가상 인물 포트레이트",
+    "alt": "김이 서린 수선집 창가에서 파란 앞치마를 두른 가상의 재봉사가 하얀 골무를 손에 들고 미소 짓는다.",
+    "tags": [
+      "실사",
+      "50mm 필름 사진풍 · 가상 인물 포트레이트",
+      "겨울",
+      "창가의",
+      "골무"
+    ],
+    "date": "2026-12-07",
+    "description": "김이 서린 수선집 창가에서 파란 앞치마를 두른 가상의 재봉사가 하얀 골무를 손에 들고 미소 짓는다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1219-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1219-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1219-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1219-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1218",
+    "title": "문 닫은 시장의 주황등",
+    "category": "실사",
+    "style": "35mm 필름 사진풍 · 골목 야경",
+    "alt": "문을 내린 골목 시장의 빈 좌판 위 주황 조명이 켜져 있고 젖은 돌바닥에 빛이 번진다.",
+    "tags": [
+      "실사",
+      "35mm 필름 사진풍 · 골목 야경",
+      "문",
+      "닫은",
+      "시장의",
+      "주황등"
+    ],
+    "date": "2026-12-07",
+    "description": "문을 내린 골목 시장의 빈 좌판 위 주황 조명이 켜져 있고 젖은 돌바닥에 빛이 번진다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1218-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1218-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1218-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1218-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1217",
     "title": "비가 그친 벤치의 민트 보온병",
     "category": "실사",
