@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1253",
+    "title": "겨울 갯벌에 핀 하얀 소금꽃",
+    "category": "자연",
+    "style": "실사",
+    "alt": "보랏빛 안개가 내려앉은 갯벌에서 작은 물웅덩이를 하얀 서리와 소금 결정이 둥글게 감싼 풍경",
+    "tags": [
+      "자연",
+      "실사",
+      "겨울",
+      "갯벌에",
+      "핀",
+      "하얀",
+      "소금꽃"
+    ],
+    "date": "2026-12-07",
+    "description": "보랏빛 안개가 내려앉은 갯벌에서 작은 물웅덩이를 하얀 서리와 소금 결정이 둥글게 감싼 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1253-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1253-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1253-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1253-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1252",
+    "title": "빗방울 너머의 밤 전차",
+    "category": "도시",
+    "style": "실사",
+    "alt": "빗물이 맺힌 유리 너머로 청록색 전차가 지나가고, 젖은 돌길에 창문의 따뜻한 불빛이 비치는 야경",
+    "tags": [
+      "도시",
+      "실사",
+      "빗방울",
+      "너머의",
+      "밤",
+      "전차"
+    ],
+    "date": "2026-12-07",
+    "description": "빗물이 맺힌 유리 너머로 청록색 전차가 지나가고, 젖은 돌길에 창문의 따뜻한 불빛이 비치는 야경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1252-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1252-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1252-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1252-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1251",
+    "title": "안개 낀 방파제의 노란 난간",
+    "category": "건축",
+    "style": "실사",
+    "alt": "회색 안개가 바다와 하늘을 가린 겨울 방파제에서 노란 난간을 따라 계단이 물가로 내려가는 장면",
+    "tags": [
+      "건축",
+      "실사",
+      "안개",
+      "낀",
+      "방파제의",
+      "노란",
+      "난간"
+    ],
+    "date": "2026-12-07",
+    "description": "회색 안개가 바다와 하늘을 가린 겨울 방파제에서 노란 난간을 따라 계단이 물가로 내려가는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1251-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1251-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1251-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1251-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1250",
     "title": "흰 접시에 담긴 겨울 배",
     "category": "음식",
