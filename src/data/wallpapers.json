@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1217",
+    "title": "비가 그친 벤치의 민트 보온병",
+    "category": "실사",
+    "style": "50mm 필름 사진풍 · 생활 정물",
+    "alt": "비에 젖은 나무 벤치 위 민트색 보온병과 손잡이 컵이 있고 컵 위로 김이 가늘게 오른다.",
+    "tags": [
+      "실사",
+      "50mm 필름 사진풍 · 생활 정물",
+      "비가",
+      "그친",
+      "벤치의",
+      "민트",
+      "보온병"
+    ],
+    "date": "2026-12-07",
+    "description": "비에 젖은 나무 벤치 위 민트색 보온병과 손잡이 컵이 있고 컵 위로 김이 가늘게 오른다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1217-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1217-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1217-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1217-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1216",
+    "title": "얼어붙은 하구의 나무 아치",
+    "category": "실사",
+    "style": "42mm 풍경 사진풍 · 겨울 새벽",
+    "alt": "안개 낀 하구의 얼음 위로 아치처럼 굽은 유목이 솟아 있고 뒤편에 옅은 새벽빛이 비친다.",
+    "tags": [
+      "실사",
+      "42mm 풍경 사진풍 · 겨울 새벽",
+      "얼어붙은",
+      "하구의",
+      "나무",
+      "아치"
+    ],
+    "date": "2026-12-07",
+    "description": "안개 낀 하구의 얼음 위로 아치처럼 굽은 유목이 솟아 있고 뒤편에 옅은 새벽빛이 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1216-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1216-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1216-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1216-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1215",
+    "title": "유리구 속 겨울 등대",
+    "category": "일러스트",
+    "style": "리노컷 판화풍 · 오리지널 게임 소품",
+    "alt": "남색 배경의 스노글로브 안에서 작은 등대가 파도와 눈 사이로 황금빛을 비춘다.",
+    "tags": [
+      "일러스트",
+      "리노컷 판화풍 · 오리지널 게임 소품",
+      "유리구",
+      "속",
+      "겨울",
+      "등대"
+    ],
+    "date": "2026-12-07",
+    "description": "남색 배경의 스노글로브 안에서 작은 등대가 파도와 눈 사이로 황금빛을 비춘다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1215-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1215-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1215-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1215-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1214",
     "title": "서리 입은 마가목 열매",
     "category": "실사",
