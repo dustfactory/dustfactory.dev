@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1232",
+    "title": "문 닫은 도서관의 펠트 여우",
+    "category": "캐릭터",
+    "style": "펠트 스톱모션풍 · 미니어처 도서관",
+    "alt": "작은 스탠드 아래 펠트 여우가 청록색 천 표지의 책을 안고 나무 반납대에 서 있는 장면",
+    "tags": [
+      "캐릭터",
+      "펠트 스톱모션풍 · 미니어처 도서관",
+      "문",
+      "닫은",
+      "도서관의",
+      "펠트",
+      "여우"
+    ],
+    "date": "2026-12-07",
+    "description": "작은 스탠드 아래 펠트 여우가 청록색 천 표지의 책을 안고 나무 반납대에 서 있는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1232-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1232-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1232-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1232-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1231",
+    "title": "물기 어린 온실의 황동 열쇠",
+    "category": "실사",
+    "style": "50mm 정물 사진풍 · 겨울 온실",
+    "alt": "물기 맺힌 온실 유리 사이로 푸른 묘목이 흐릿하게 보이고, 벗겨진 청록색 문틀에는 황동 열쇠가 걸려 있는 모습",
+    "tags": [
+      "실사",
+      "50mm 정물 사진풍 · 겨울 온실",
+      "물기",
+      "어린",
+      "온실의",
+      "황동",
+      "열쇠"
+    ],
+    "date": "2026-12-07",
+    "description": "물기 맺힌 온실 유리 사이로 푸른 묘목이 흐릿하게 보이고, 벗겨진 청록색 문틀에는 황동 열쇠가 걸려 있는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1231-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1231-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1231-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1231-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1230",
+    "title": "겨울 햇살에 깐 귤",
+    "category": "실사",
+    "style": "50mm 음식 정물 사진풍 · 겨울 아침",
+    "alt": "파란 회색 리넨 위 밝은 접시에 놓인 껍질 깐 귤과 둥글게 말린 껍질, 비스듬히 드는 볕",
+    "tags": [
+      "실사",
+      "50mm 음식 정물 사진풍 · 겨울 아침",
+      "겨울",
+      "햇살에",
+      "깐",
+      "귤"
+    ],
+    "date": "2026-12-07",
+    "description": "파란 회색 리넨 위 밝은 접시에 놓인 껍질 깐 귤과 둥글게 말린 껍질, 비스듬히 드는 볕. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1230-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1230-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1230-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1230-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1229",
     "title": "서리 내린 갈대 위 물총새",
     "category": "실사",
