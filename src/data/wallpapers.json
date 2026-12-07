@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1244",
+    "title": "해 질 녘의 마지막 체커",
+    "category": "일상",
+    "style": "실사",
+    "alt": "노란 조명이 켜진 겨울 저녁 식당, 청록색 테이블 위 나무 체커판에 붉은 말과 흰 말이 남아 있는 장면",
+    "tags": [
+      "일상",
+      "실사",
+      "해",
+      "질",
+      "녘의",
+      "마지막",
+      "체커"
+    ],
+    "date": "2026-12-07",
+    "description": "노란 조명이 켜진 겨울 저녁 식당, 청록색 테이블 위 나무 체커판에 붉은 말과 흰 말이 남아 있는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1244-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1244-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1244-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1244-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1243",
+    "title": "서리 내린 언덕의 숯가마",
+    "category": "건축",
+    "style": "실사",
+    "alt": "푸른 새벽빛과 엷은 안개 속, 서리 내린 들판에 낮은 흙 숯가마와 붉은 나무문이 보이는 풍경",
+    "tags": [
+      "건축",
+      "실사",
+      "서리",
+      "내린",
+      "언덕의",
+      "숯가마"
+    ],
+    "date": "2026-12-07",
+    "description": "푸른 새벽빛과 엷은 안개 속, 서리 내린 들판에 낮은 흙 숯가마와 붉은 나무문이 보이는 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1243-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1243-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1243-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1243-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1242",
+    "title": "검은 얼음 위 붉은 동백",
+    "category": "실사",
+    "style": "100mm 매크로 자연 사진풍 · 얼음과 동백",
+    "alt": "짙푸른 연못 얼음 위에 붉은 동백꽃 한 송이가 떨어져 있다. 꽃잎과 주변 얼음에 하얀 서리가 맺혔다.",
+    "tags": [
+      "실사",
+      "100mm 매크로 자연 사진풍 · 얼음과 동백",
+      "검은",
+      "얼음",
+      "위",
+      "붉은",
+      "동백"
+    ],
+    "date": "2026-12-07",
+    "description": "짙푸른 연못 얼음 위에 붉은 동백꽃 한 송이가 떨어져 있다. 꽃잎과 주변 얼음에 하얀 서리가 맺혔다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1242-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1242-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1242-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1242-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1241",
     "title": "새벽 달 아래 분홍 벽돌 천문대",
     "category": "실사",
