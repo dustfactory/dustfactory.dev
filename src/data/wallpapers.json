@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1256",
+    "title": "남색 린넨 위 피스타치오 바클라바",
+    "category": "음식",
+    "style": "실사",
+    "alt": "남색 린넨 위의 잿빛 접시에 얇은 겹과 피스타치오 속이 보이는 바클라바 세 조각을 쌓은 모습",
+    "tags": [
+      "음식",
+      "실사",
+      "남색",
+      "린넨",
+      "위",
+      "피스타치오",
+      "바클라바"
+    ],
+    "date": "2026-12-07",
+    "description": "남색 린넨 위의 잿빛 접시에 얇은 겹과 피스타치오 속이 보이는 바클라바 세 조각을 쌓은 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1256-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1256-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1256-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1256-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1255",
+    "title": "해 질 녘 마루에서 까는 귤",
+    "category": "인물",
+    "style": "실사",
+    "alt": "해 질 무렵 겨울 마루 끝에 앉아 귤을 까는 인물을 담은 사진풍 생성 이미지",
+    "tags": [
+      "인물",
+      "실사",
+      "해",
+      "질",
+      "녘",
+      "마루에서",
+      "까는",
+      "귤"
+    ],
+    "date": "2026-12-07",
+    "description": "해 질 무렵 겨울 마루 끝에 앉아 귤을 까는 인물을 담은 사진풍 생성 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1255-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1255-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1255-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1255-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1254",
+    "title": "종이 행성을 고치는 고양이",
+    "category": "캐릭터",
+    "style": "과슈 일러스트",
+    "alt": "보랏빛 작업실의 노란 작업등 아래 안경 쓴 고양이가 작은 종이 행성을 고치고, 떨어진 고리가 옆에 놓인 장면",
+    "tags": [
+      "캐릭터",
+      "과슈 일러스트",
+      "종이",
+      "행성을",
+      "고치는",
+      "고양이"
+    ],
+    "date": "2026-12-07",
+    "description": "보랏빛 작업실의 노란 작업등 아래 안경 쓴 고양이가 작은 종이 행성을 고치고, 떨어진 고리가 옆에 놓인 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1254-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1254-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1254-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1254-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1253",
     "title": "겨울 갯벌에 핀 하얀 소금꽃",
     "category": "자연",
