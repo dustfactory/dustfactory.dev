@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1259",
+    "title": "겨울 호수에 매어 둔 청록색 배",
+    "category": "풍경",
+    "style": "실사",
+    "alt": "희미하게 동이 트는 겨울 호수에서 청록색 나무배 한 척과 말뚝이 잔잔한 물에 비친 장면",
+    "tags": [
+      "풍경",
+      "실사",
+      "겨울",
+      "호수에",
+      "매어",
+      "둔",
+      "청록색",
+      "배"
+    ],
+    "date": "2026-12-07",
+    "description": "희미하게 동이 트는 겨울 호수에서 청록색 나무배 한 척과 말뚝이 잔잔한 물에 비친 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1259-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1259-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1259-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1259-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1258",
+    "title": "겨울빛을 받은 남색 실패",
+    "category": "제품",
+    "style": "실사",
+    "alt": "어두운 나무 탁자 위 남색 털실이 감긴 작은 실패에 옆에서 들어온 따뜻한 빛이 닿은 장면",
+    "tags": [
+      "제품",
+      "실사",
+      "겨울빛을",
+      "받은",
+      "남색",
+      "실패"
+    ],
+    "date": "2026-12-07",
+    "description": "어두운 나무 탁자 위 남색 털실이 감긴 작은 실패에 옆에서 들어온 따뜻한 빛이 닿은 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1258-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1258-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1258-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1258-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1257",
+    "title": "회색 계단에 남겨진 빨간 우산",
+    "category": "건축",
+    "style": "실사",
+    "alt": "콘크리트 계단 두 줄 사이 낮은 벽에 접힌 빨간 우산 하나가 기대어 있는 사진풍 생성 이미지",
+    "tags": [
+      "건축",
+      "실사",
+      "회색",
+      "계단에",
+      "남겨진",
+      "빨간",
+      "우산"
+    ],
+    "date": "2026-12-07",
+    "description": "콘크리트 계단 두 줄 사이 낮은 벽에 접힌 빨간 우산 하나가 기대어 있는 사진풍 생성 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1257-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1257-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1257-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1257-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1256",
     "title": "남색 린넨 위 피스타치오 바클라바",
     "category": "음식",
