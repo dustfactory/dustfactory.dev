@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1241",
+    "title": "새벽 달 아래 분홍 벽돌 천문대",
+    "category": "실사",
+    "style": "58mm 건축 사진풍 · 겨울 새벽",
+    "alt": "잔디 언덕 위 오래된 분홍 벽돌 천문대에 흐린 분홍빛이 비치고 푸른 하늘 위로 작은 초승달 모양의 달이 걸려 있다.",
+    "tags": [
+      "실사",
+      "58mm 건축 사진풍 · 겨울 새벽",
+      "새벽",
+      "달",
+      "아래",
+      "분홍",
+      "벽돌",
+      "천문대"
+    ],
+    "date": "2026-12-07",
+    "description": "잔디 언덕 위 오래된 분홍 벽돌 천문대에 흐린 분홍빛이 비치고 푸른 하늘 위로 작은 초승달 모양의 달이 걸려 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1241-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1241-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1241-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1241-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1240",
+    "title": "청자에 올린 얼린 홍시",
+    "category": "실사",
+    "style": "75mm 음식 정물 사진풍 · 겨울 아침",
+    "alt": "차가운 회색 탁자 위 연한 청자 받침에 하얀 서리가 맺힌 주황색 홍시 한 알이 놓여 있다.",
+    "tags": [
+      "실사",
+      "75mm 음식 정물 사진풍 · 겨울 아침",
+      "청자에",
+      "올린",
+      "얼린",
+      "홍시"
+    ],
+    "date": "2026-12-07",
+    "description": "차가운 회색 탁자 위 연한 청자 받침에 하얀 서리가 맺힌 주황색 홍시 한 알이 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1240-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1240-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1240-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1240-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1239",
+    "title": "민들레 우산 수리공",
+    "category": "일러스트",
+    "style": "펠트 스톱모션 · 미니어처 동화",
+    "alt": "어스름한 온실에서 노란 조끼를 입은 작은 회색 들쥐가 실타래에 앉아 민들레 씨앗으로 만든 우산을 수선한다.",
+    "tags": [
+      "일러스트",
+      "펠트 스톱모션 · 미니어처 동화",
+      "민들레",
+      "우산",
+      "수리공"
+    ],
+    "date": "2026-12-07",
+    "description": "어스름한 온실에서 노란 조끼를 입은 작은 회색 들쥐가 실타래에 앉아 민들레 씨앗으로 만든 우산을 수선한다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1239-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1239-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1239-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1239-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1238",
     "title": "안개 속 붉은 언덕열차",
     "category": "실사",

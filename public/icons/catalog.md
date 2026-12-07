@@ -144,11 +144,75 @@
 31. 주차 미터기 — `transit-parking-meter`
 32. 교통카드 — `transit-transit-pass`
 
-## 날씨 (제작 중)
+## 날씨 (32종)
 
+1. 구름층 — `cloud-bank`
+2. 집중호우 — `downpour`
+3. 뇌우 — `thundercloud`
+4. 눈 내림 — `snowfall`
+5. 우박 — `hailstone`
+6. 안개 — `foggy-hills`
+7. 돌풍 — `gust`
+8. 회오리바람 — `tornado`
+9. 태풍 — `cyclone`
+10. 무지개 — `rainbow`
+11. 해돋이 — `sunrise`
+12. 기온계 — `weather-thermometer`
+13. 기압계 — `barometer`
+14. 풍향계 — `weather-vane`
+15. 풍향 자루 — `windsock`
+16. 풍속계 — `anemometer`
+17. 우량계 — `rain-gauge`
+18. 습도 — `relative-humidity`
+19. 자외선 지수 — `uv-index`
+20. 폭염 — `heat-wave`
+21. 이슬 — `morning-dew`
+22. 서리 — `hoarfrost`
+23. 고드름 — `icicles`
+24. 꽃가루 예보 — `pollen-count`
+25. 공기질 측정기 — `air-quality-meter`
+26. 번개 — `lightning-bolt`
+27. 범람 — `flash-flood`
+28. 가뭄 — `drought-earth`
+29. 모래바람 — `dust-storm`
+30. 도로 살얼음 — `black-ice`
+31. 눈더미 — `snow-drift`
+32. 기상 관측 풍선 — `weather-balloon`
 
-## 자연 (제작 중)
+## 자연 (32종)
 
+1. 산맥 — `mountain-range`
+2. 화산 — `volcano`
+3. 폭포 — `waterfall`
+4. 굽이치는 강 — `winding-river`
+5. 갈대 연못 — `pond-reeds`
+6. 파도 — `ocean-wave`
+7. 모래 언덕 — `desert-dunes`
+8. 바위 아치 — `sea-arch`
+9. 가문비나무 — `spruce-tree`
+10. 자작나무 — `birch-tree`
+11. 단풍잎 — `maple-leaf`
+12. 고사리 잎 — `fern-frond`
+13. 선인장 — `saguaro`
+14. 숲속 버섯 — `woodland-mushroom`
+15. 연꽃 — `lotus-bloom`
+16. 풀숲 — `grass-tuft`
+17. 데이지 — `meadow-daisy`
+18. 도토리 — `acorn-cap`
+19. 솔방울 — `pine-cone`
+20. 새싹 — `new-sprout`
+21. 꿀벌 — `honey-bee`
+22. 나비 — `butterfly-wings`
+23. 무당벌레 — `ladybird`
+24. 잠자리 — `dragonfly-wings`
+25. 깃털 — `bird-feather`
+26. 작은 새 — `songbird`
+27. 여우 얼굴 — `red-fox-face`
+28. 민물고기 — `stream-fish`
+29. 가리비 껍데기 — `scallop-shell`
+30. 불가사리 — `starfish`
+31. 산호 — `coral-branch`
+32. 게 — `shore-crab`
 
 ## 기기 (32종)
 
@@ -255,6 +319,38 @@
 31. 귀 — `anatomical-ear`
 32. 눈 — `anatomical-eye`
 
-## 운동 (제작 중)
+## 운동 (32종)
 
+1. 농구공 — `basketball-ball`
+2. 축구공 — `soccer-ball`
+3. 배구공 — `volleyball-ball`
+4. 야구공 — `baseball-ball`
+5. 탁구채 — `table-tennis-paddle`
+6. 배드민턴 셔틀콕 — `badminton-shuttle`
+7. 테니스 라켓 — `tennis-racket`
+8. 하키 스틱 — `hockey-stick`
+9. 골프 가방 — `golf-bag`
+10. 골프 홀 깃발 — `golf-flag`
+11. 볼링 핀과 공 — `bowling-pin`
+12. 아령 — `dumbbell`
+13. 케틀벨 — `kettlebell`
+14. 웨이트 벤치 — `weight-bench`
+15. 요가 매트 — `yoga-mat-roll`
+16. 줄넘기 — `jump-rope`
+17. 운동용 루프 밴드 — `resistance-loop`
+18. 폼롤러 — `foam-roller`
+19. 러닝화 — `running-shoe`
+20. 육상 스타팅 블록 — `track-starting-blocks`
+21. 육상 허들 — `athletics-hurdle`
+22. 스포츠 초시계 — `sports-stopwatch`
+23. 심판 호루라기 — `referee-whistle`
+24. 복싱 글러브 — `boxing-glove`
+25. 수경 — `swim-goggles`
+26. 수영 킥판 — `swim-kickboard`
+27. 수영 오리발 — `swim-fins`
+28. 클라이밍 홀드 — `climbing-hold`
+29. 초크백 — `climbing-chalk-bag`
+30. 스케이트보드 — `skateboard-deck`
+31. 스노보드 — `snowboard-deck`
+32. 우승 트로피 — `sports-trophy`
 
