@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1247",
+    "title": "마감 직전 볼링장의 붉은 공",
+    "category": "일상",
+    "style": "실사",
+    "alt": "불이 낮게 켜진 볼링장에서 나무 볼 리턴 위에 짙은 붉은색 볼링공 한 개가 놓인 장면",
+    "tags": [
+      "일상",
+      "실사",
+      "마감",
+      "직전",
+      "볼링장의",
+      "붉은",
+      "공"
+    ],
+    "date": "2026-12-07",
+    "description": "불이 낮게 켜진 볼링장에서 나무 볼 리턴 위에 짙은 붉은색 볼링공 한 개가 놓인 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1247-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1247-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1247-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1247-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1246",
+    "title": "눈 덮인 사과밭의 후투티",
+    "category": "자연",
+    "style": "실사",
+    "alt": "엷은 안개가 내린 겨울 사과밭, 서리 낀 가지에 볏을 세운 후투티가 앉아 있는 장면",
+    "tags": [
+      "자연",
+      "실사",
+      "눈",
+      "덮인",
+      "사과밭의",
+      "후투티"
+    ],
+    "date": "2026-12-07",
+    "description": "엷은 안개가 내린 겨울 사과밭, 서리 낀 가지에 볏을 세운 후투티가 앉아 있는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1246-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1246-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1246-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1246-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1245",
+    "title": "마지막 잎사귀 배를 탄 매미 사서",
+    "category": "캐릭터",
+    "style": "과슈 일러스트",
+    "alt": "남색 연못 위 잎사귀 배에 앉은 매미 사서가 씨앗 등불 아래에서 책을 덮는 장면",
+    "tags": [
+      "캐릭터",
+      "과슈 일러스트",
+      "마지막",
+      "잎사귀",
+      "배를",
+      "탄",
+      "매미",
+      "사서"
+    ],
+    "date": "2026-12-07",
+    "description": "남색 연못 위 잎사귀 배에 앉은 매미 사서가 씨앗 등불 아래에서 책을 덮는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1245-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1245-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1245-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1245-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1244",
     "title": "해 질 녘의 마지막 체커",
     "category": "일상",
