@@ -1,6 +1,5 @@
 ---
 import Icon from './Icon.astro';
-import { Sun03Icon, Moon02Icon } from '@hugeicons/core-free-icons';
 import { url } from '../lib/url';
 import { SITE_TITLE } from '../consts';
 const { currentPath } = Astro.props as { currentPath?: string };
@@ -9,6 +8,7 @@ const nav = [
   { href: '/', label: '글' },
   { href: '/categories/', label: '카테고리' },
   { href: '/wallpapers/', label: '배경화면' },
+  { href: '/icons/', label: '아이콘' },
   { href: '/about/', label: '소개' },
 ];
 const active = (h: string) => (h === '/' ? path === '/' || path.startsWith('/posts') : path.startsWith(h.replace(/\/$/, '')));
@@ -27,8 +27,8 @@ const active = (h: string) => (h === '/' ? path === '/' || path.startsWith('/pos
         <li><a href="/music/" aria-current={active('/music') ? 'page' : undefined}>Music</a></li>
       </ul>
       <button class="theme-toggle" type="button" aria-label="테마 전환">
-        <Icon icon={Sun03Icon as any} class="i-sun" />
-        <Icon icon={Moon02Icon as any} class="i-moon" />
+        <Icon name="sun" class="i-sun" />
+        <Icon name="moon" class="i-moon" />
       </button>
     </nav>
   </div>

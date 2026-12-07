@@ -7,7 +7,6 @@ import CodeTools from '../../components/CodeTools.astro';
 import Comments from '../../components/Comments.astro';
 import ViewCount from '../../components/ViewCount.astro';
 import Icon from '../../components/Icon.astro';
-import { ArrowLeft02Icon, ArrowRight02Icon, Clock01Icon, Calendar03Icon, ArrowUp01Icon } from '@hugeicons/core-free-icons';
 import { getPosts, formatDate, readingMinutes, type Post } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -32,8 +31,8 @@ const toc = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
       <h1 class="article-title">{post.data.title}</h1>
       <p class="article-desc">{post.data.description}</p>
       <p class="article-meta">
-        <span><Icon icon={Calendar03Icon as any} size={16} /><time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time></span>
-        <span><Icon icon={Clock01Icon as any} size={16} />{readingMinutes(post.body)}분 읽기</span>
+        <span><Icon name="calendar" size={16} /><time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time></span>
+        <span><Icon name="clock" size={16} />{readingMinutes(post.body)}분 읽기</span>
         <ViewCount post={post.id} />
       </p>
     </header>
@@ -42,7 +41,7 @@ const toc = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
       <details class="mobile-toc">
         <summary>
           <span>이 글의 목차</span>
-          <Icon icon={ArrowUp01Icon as any} size={18} class="toc-chevron" />
+          <Icon name="chevron-up" size={18} class="toc-chevron" />
         </summary>
         <nav aria-label="이 글의 목차">
           <ol>
@@ -63,7 +62,7 @@ const toc = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
               <li class={`d${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>
             ))}
           </ol>
-          <a href="#main" class="to-top"><Icon icon={ArrowUp01Icon as any} size={16} />맨 위로</a>
+          <a href="#main" class="to-top"><Icon name="chevron-up" size={16} />맨 위로</a>
         </aside>
       )}
       <div class="prose">
@@ -74,13 +73,13 @@ const toc = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
     <nav class="pager" aria-label="이전 다음 글">
       {older ? (
         <a class="pager-card" href={url(`/posts/${older.id}/`)}>
-          <span class="pager-label"><Icon icon={ArrowLeft02Icon as any} size={16} />이전 글</span>
+          <span class="pager-label"><Icon name="arrow-left" size={16} />이전 글</span>
           <span class="pager-title">{older.data.title}</span>
         </a>
       ) : <span />}
       {newer ? (
         <a class="pager-card next" href={url(`/posts/${newer.id}/`)}>
-          <span class="pager-label">다음 글<Icon icon={ArrowRight02Icon as any} size={16} /></span>
+          <span class="pager-label">다음 글<Icon name="arrow-right" size={16} /></span>
           <span class="pager-title">{newer.data.title}</span>
         </a>
       ) : <span />}

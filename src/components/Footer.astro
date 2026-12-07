@@ -1,7 +1,6 @@
 ---
 import { url } from '../lib/url';
 import Icon from './Icon.astro';
-import { RssIcon, GithubIcon } from '@hugeicons/core-free-icons';
 import { AUTHOR, GITHUB } from '../consts';
 const year = new Date().getFullYear();
 ---
@@ -9,8 +8,8 @@ const year = new Date().getFullYear();
   <div class="wrap footer-inner">
     <p class="muted">© {year} {AUTHOR}</p>
     <div class="footer-links">
-      <a href={url('/rss.xml')} aria-label="RSS"><Icon icon={RssIcon as any} size={18} /><span>RSS</span></a>
-      <a href={GITHUB} aria-label="GitHub" rel="noopener"><Icon icon={GithubIcon as any} size={18} /><span>GitHub</span></a>
+      <a href={url('/rss.xml')} aria-label="RSS"><Icon name="rss" size={18} /><span>RSS</span></a>
+      <a href={GITHUB} aria-label="GitHub" rel="noopener"><Icon name="code" size={18} /><span>GitHub</span></a>
       <a href={url('/privacy/')}><span>개인정보처리방침</span></a>
     </div>
   </div>

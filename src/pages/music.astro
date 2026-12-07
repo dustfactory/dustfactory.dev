@@ -2,19 +2,14 @@
 import Icon from '../components/Icon.astro';
 import { SITE_TITLE } from '../consts';
 import { url } from '../lib/url';
-import {
-  MusicNote01Icon, PlayIcon, PauseIcon, SkipBackIcon, SkipForwardIcon,
-  VolumeHighIcon, VolumeMuteIcon, ShuffleIcon, RepeatIcon, RepeatOneIcon,
-  Home01Icon, BookOpen01Icon, Menu01Icon, ArrowDown01Icon, Playlist01Icon,
-} from '@hugeicons/core-free-icons';
 
 const title = `Music | ${SITE_TITLE}`;
 const description = 'Suno로 만든 곡을 모아 두는 도유의 음악 페이지.';
 const canonical = new URL('/music/', Astro.site);
 const nav = [
-  { href: '/music/', label: 'Music', icon: MusicNote01Icon, current: true },
-  { href: url('/'), label: '블로그', icon: BookOpen01Icon },
-  { href: '/', label: '홈', icon: Home01Icon },
+  { href: '/music/', label: 'Music', icon: 'music', current: true },
+  { href: url('/'), label: '블로그', icon: 'book' },
+  { href: '/', label: '홈', icon: 'home' },
 ];
 ---
 <!doctype html>
@@ -41,16 +36,16 @@ const nav = [
     <a class="skip" href="#main">본문으로 건너뛰기</a>
     <header class="music-header">
       <details class="mobile-menu">
-        <summary aria-label="메뉴"><Icon icon={Menu01Icon} size={22} /></summary>
+        <summary aria-label="메뉴"><Icon name="menu" size={22} /></summary>
         <nav aria-label="주요 메뉴">
-          {nav.map(item => <a href={item.href} aria-current={item.current ? 'page' : undefined}><Icon icon={item.icon} />{item.label}</a>)}
+          {nav.map(item => <a href={item.href} aria-current={item.current ? 'page' : undefined}><Icon name={item.icon} />{item.label}</a>)}
         </nav>
       </details>
-      <a class="brand" href="/music/"><Icon icon={MusicNote01Icon} size={21} />Dustfactory Music</a>
+      <a class="brand" href="/music/"><Icon name="music" size={21} />Dustfactory Music</a>
     </header>
     <aside class="rail">
       <nav aria-label="주요 메뉴">
-        {nav.map(item => <a href={item.href} aria-current={item.current ? 'page' : undefined}><Icon icon={item.icon} /><span>{item.label}</span></a>)}
+        {nav.map(item => <a href={item.href} aria-current={item.current ? 'page' : undefined}><Icon name={item.icon} /><span>{item.label}</span></a>)}
       </nav>
     </aside>
 
@@ -83,9 +78,9 @@ const nav = [
         <template data-album-template>
           <details class="album">
             <summary class="album-summary">
-              <span class="album-art"><img alt="" width="56" height="56" loading="lazy" hidden /><span><Icon icon={MusicNote01Icon} size={20} /></span></span>
+              <span class="album-art"><img alt="" width="56" height="56" loading="lazy" hidden /><span><Icon name="music" size={20} /></span></span>
               <span class="album-copy"><strong></strong><small></small></span>
-              <span class="album-meta"><small></small><Icon icon={ArrowDown01Icon} size={18} class="album-chevron" /></span>
+              <span class="album-meta"><small></small><Icon name="chevron-down" size={18} class="album-chevron" /></span>
             </summary>
             <ol class="tracks"></ol>
           </details>
@@ -94,7 +89,7 @@ const nav = [
           <li>
             <button type="button" class="track">
               <span class="track-number" aria-hidden="true"></span>
-              <span class="track-art"><img alt="" width="40" height="40" loading="lazy" hidden /><span><Icon icon={MusicNote01Icon} size={17} /></span></span>
+              <span class="track-art"><img alt="" width="40" height="40" loading="lazy" hidden /><span><Icon name="music" size={17} /></span></span>
               <span class="track-text"><strong></strong><small></small></span>
               <span class="track-duration"></span>
             </button>
@@ -126,19 +121,19 @@ const nav = [
           <div class="times"><span data-elapsed>0:00</span><span data-duration>0:00</span></div>
         </div>
         <div class="controls" aria-label="재생 제어" role="group">
-          <button class="control mode" type="button" data-shuffle aria-label="셔플" title="셔플" aria-pressed="false" disabled><Icon icon={ShuffleIcon} size={20} /></button>
-          <button class="control" type="button" data-prev aria-label="이전 곡" title="이전 곡" disabled><Icon icon={SkipBackIcon} size={22} /></button>
-          <button class="control primary" type="button" data-play aria-label="재생" title="재생" disabled><Icon icon={PlayIcon} size={26} class="play-glyph" /><Icon icon={PauseIcon} size={26} class="pause-glyph" /></button>
-          <button class="control" type="button" data-next aria-label="다음 곡" title="다음 곡" disabled><Icon icon={SkipForwardIcon} size={22} /></button>
-          <button class="control mode" type="button" data-repeat data-mode="off" aria-label="반복: 끔" title="반복: 끔" disabled><Icon icon={RepeatIcon} size={20} class="repeat-glyph" /><Icon icon={RepeatOneIcon} size={20} class="repeat-one-glyph" /></button>
+          <button class="control mode" type="button" data-shuffle aria-label="셔플" title="셔플" aria-pressed="false" disabled><Icon name="shuffle" size={20} /></button>
+          <button class="control" type="button" data-prev aria-label="이전 곡" title="이전 곡" disabled><Icon name="skip-back" size={22} /></button>
+          <button class="control primary" type="button" data-play aria-label="재생" title="재생" disabled><Icon name="play" size={26} class="play-glyph" /><Icon name="pause" size={26} class="pause-glyph" /></button>
+          <button class="control" type="button" data-next aria-label="다음 곡" title="다음 곡" disabled><Icon name="skip-forward" size={22} /></button>
+          <button class="control mode" type="button" data-repeat data-mode="off" aria-label="반복: 끔" title="반복: 끔" disabled><Icon name="repeat" size={20} class="repeat-glyph" /><Icon name="repeat-one" size={20} class="repeat-one-glyph" /></button>
         </div>
         <div class="volume">
-          <button class="control volume-button" type="button" data-mute aria-label="음소거" aria-pressed="false" title="음소거" disabled><Icon icon={VolumeHighIcon} size={19} class="volume-glyph" /><Icon icon={VolumeMuteIcon} size={19} class="muted-glyph" /></button>
+          <button class="control volume-button" type="button" data-mute aria-label="음소거" aria-pressed="false" title="음소거" disabled><Icon name="volume" size={19} class="volume-glyph" /><Icon name="mute" size={19} class="muted-glyph" /></button>
           <input data-volume aria-label="볼륨" type="range" min="0" max="1" step="0.01" value="0.8" disabled />
         </div>
 
         <section class="lyrics-panel" data-lyrics-panel id="player-lyrics" aria-labelledby="lyrics-heading" hidden>
-          <div class="lyrics-panel-head"><h2 id="lyrics-heading">가사</h2><button class="control lyrics-close" type="button" data-lyrics-close aria-label="가사 닫기"><Icon icon={ArrowDown01Icon} size={19} /></button></div>
+          <div class="lyrics-panel-head"><h2 id="lyrics-heading">가사</h2><button class="control lyrics-close" type="button" data-lyrics-close aria-label="가사 닫기"><Icon name="chevron-down" size={19} /></button></div>
           <div class="lyrics-copy" data-lyrics-copy tabindex="0" aria-label="곡 가사"></div>
         </section>
         <p class="playback-status" data-playback-status role="status"></p>
@@ -147,12 +142,12 @@ const nav = [
 
     <dialog id="now-playing" aria-labelledby="now-playing-title" data-player-dialog>
       <div class="dialog-header">
-        <button class="control" type="button" data-close-player aria-label="지금 재생 닫기" autofocus><Icon icon={ArrowDown01Icon} size={24} /></button>
+        <button class="control" type="button" data-close-player aria-label="지금 재생 닫기" autofocus><Icon name="chevron-down" size={24} /></button>
         <h2 id="now-playing-title">지금 재생</h2>
       </div>
       <div data-player-slot></div>
       <button class="queue-button" type="button" data-show-queue>
-        <Icon icon={Playlist01Icon} />곡 목록
+        <Icon name="playlist" />곡 목록
       </button>
     </dialog>
   </div>

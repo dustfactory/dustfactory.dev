@@ -3,7 +3,6 @@ import CategoryNav from '../components/CategoryNav.astro';
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import Icon from '../components/Icon.astro';
-import { ArrowRight02Icon } from '@hugeicons/core-free-icons';
 import { getPosts, tagCounts } from '../lib/posts';
 import { url } from '../lib/url';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
@@ -29,7 +28,7 @@ const tags = tagCounts(posts);
     <section class="wrap home-topics" aria-labelledby="topics">
       <div class="home-section-head">
         <h2 id="topics">태그</h2>
-        <a class="more" href={url('/tags/')}>전체 보기 <Icon icon={ArrowRight02Icon as any} size={16} /></a>
+        <a class="more" href={url('/tags/')}>전체 보기 <Icon name="arrow-right" size={16} /></a>
       </div>
       <ul class="home-tag-list">
         {tags.map(([t, n]) => (

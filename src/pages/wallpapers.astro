@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
-import { Cancel01Icon, Link01Icon, Search01Icon } from '@hugeicons/core-free-icons';
 import list from '../data/wallpapers.json';
 import appUi from '../data/app-ui-wallpapers.json';
 import { url } from '../lib/url';
@@ -23,9 +22,9 @@ const originalFile = (variant: Variant) => variant.source.type === 'demo'
   <header class="top">
     <div class="search" role="search" aria-label="배경화면 검색">
       <label for="wall-search" class="visually-hidden">작품 검색</label>
-      <Icon icon={Search01Icon} class="search-icon" size={19} />
+      <Icon name="search" class="search-icon" size={19} />
       <input id="wall-search" type="search" placeholder="제목, 태그, 스타일" autocomplete="off"/>
-      <button type="button" class="clear icon-btn" aria-label="검색어 지우기" hidden><Icon icon={Cancel01Icon} size={16} /><span class="visually-hidden">지우기</span></button>
+      <button type="button" class="clear icon-btn" aria-label="검색어 지우기" hidden><Icon name="close" size={16} /><span class="visually-hidden">지우기</span></button>
       <div class="search-suggestions" data-terms={JSON.stringify(suggestedTerms)} hidden>
         <p>추천 검색어</p>
         <div class="suggestion-list"></div>
@@ -43,14 +42,14 @@ const originalFile = (variant: Variant) => variant.source.type === 'demo'
       <div class="preview" id="wall-preview">
         <h2 class="visually-hidden" id="wall-preview-heading">선택한 작품 미리보기</h2>
         <div class="preview-toolbar">
-          <button type="button" class="preview-close btn-secondary">닫기 <Icon icon={Cancel01Icon} size={16} /></button>
+          <button type="button" class="preview-close btn-secondary">닫기 <Icon name="close" size={16} /></button>
           <div class="options pill-group" role="group" aria-label="미리보기 기기">
             <button type="button" data-key="desktop" aria-pressed="true">데스크톱</button>
             <button type="button" data-key="phone" aria-pressed="false">휴대폰</button>
           </div>
         </div>
         <div class="preview-actions">
-          <button class="copy-link btn-secondary" type="button"><Icon icon={Link01Icon} size={17} /> 링크 복사</button>
+          <button class="copy-link btn-secondary" type="button"><Icon name="link" size={17} /> 링크 복사</button>
           <span class="copy-status" role="status"></span>
         </div>
         <p class="selection-status visually-hidden" role="status"></p>

@@ -3,7 +3,6 @@ import { url } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import PostList from '../../components/PostList.astro';
 import Icon from '../../components/Icon.astro';
-import { ArrowLeft02Icon } from '@hugeicons/core-free-icons';
 import { getPosts, tagCounts, THIN_TAG_MAX, type Post } from '../../lib/posts';
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -17,7 +16,7 @@ const { tag, posts } = Astro.props;
 ---
 <Base title={`#${tag}`} description={`${tag} 태그가 달린 글`} noindex={posts.length <= THIN_TAG_MAX}>
   <section class="wrap page-head">
-    <a class="back" href={url('/tags')}><Icon icon={ArrowLeft02Icon as any} size={16} />모든 태그</a>
+    <a class="back" href={url('/tags')}><Icon name="arrow-left" size={16} />모든 태그</a>
     <h1 class="page-title"><span class="hash">#</span>{tag}</h1>
     <p class="muted">{posts.length}개의 글</p>
   </section>

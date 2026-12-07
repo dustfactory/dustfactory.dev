@@ -1,13 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
-import { GithubIcon, RssIcon, ArrowUpRight01Icon, QuillWrite02Icon } from '@hugeicons/core-free-icons';
 import { url } from '../lib/url';
 import { GITHUB, AUTHOR, SITE_TITLE } from '../consts';
 ---
 <Base title="소개" description={`${SITE_TITLE}를 쓰는 사람`}>
   <section class="wrap page-head about-head">
-    <span class="about-badge"><Icon icon={QuillWrite02Icon as any} size={36} /></span>
+    <span class="about-badge"><Icon name="pen" size={36} /></span>
     <div>
       <p class="eyebrow">About</p>
       <h1 class="page-title">{AUTHOR}</h1>
@@ -24,8 +23,8 @@ import { GITHUB, AUTHOR, SITE_TITLE } from '../consts';
     </ul>
     <h2>연락</h2>
     <div class="link-row">
-      <a class="link-card" href={GITHUB} rel="noopener"><Icon icon={GithubIcon as any} />GitHub<Icon icon={ArrowUpRight01Icon as any} size={16} class="trail" /></a>
-      <a class="link-card" href={url('/rss.xml')}><Icon icon={RssIcon as any} />RSS 구독<Icon icon={ArrowUpRight01Icon as any} size={16} class="trail" /></a>
+      <a class="link-card" href={GITHUB} rel="noopener"><Icon name="code" />GitHub<Icon name="external-link" size={16} class="trail" /></a>
+      <a class="link-card" href={url('/rss.xml')}><Icon name="rss" />RSS 구독<Icon name="external-link" size={16} class="trail" /></a>
     </div>
   </section>
 </Base>
