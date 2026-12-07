@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1235",
+    "title": "눈 오는 저녁, 빨래방 창가",
+    "category": "실사",
+    "style": "50mm 필름 인물 사진풍 · 겨울 저녁",
+    "alt": "빨래방 창가에 앉은 가상의 인물이 겨자색 목도리를 두르고 청록색 컵을 쥔 채 눈 내리는 밖을 보는 모습",
+    "tags": [
+      "실사",
+      "50mm 필름 인물 사진풍 · 겨울 저녁",
+      "눈",
+      "오는",
+      "저녁,",
+      "빨래방",
+      "창가"
+    ],
+    "date": "2026-12-07",
+    "description": "빨래방 창가에 앉은 가상의 인물이 겨자색 목도리를 두르고 청록색 컵을 쥔 채 눈 내리는 밖을 보는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1235-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1235-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1235-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1235-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1234",
+    "title": "얕은 바닷물 속 호박빛 해초",
+    "category": "실사",
+    "style": "70mm 매크로 사진풍 · 겨울 조수 웅덩이",
+    "alt": "짙푸른 조수 웅덩이 한가운데, 호박빛 해초가 작은 기포와 물결을 사이에 두고 부채처럼 펼쳐진 모습",
+    "tags": [
+      "실사",
+      "70mm 매크로 사진풍 · 겨울 조수 웅덩이",
+      "얕은",
+      "바닷물",
+      "속",
+      "호박빛",
+      "해초"
+    ],
+    "date": "2026-12-07",
+    "description": "짙푸른 조수 웅덩이 한가운데, 호박빛 해초가 작은 기포와 물결을 사이에 두고 부채처럼 펼쳐진 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1234-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1234-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1234-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1234-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1233",
+    "title": "오래된 목욕탕 계단에 드는 빛",
+    "category": "실사",
+    "style": "28mm 건축 사진풍 · 아르데코 계단",
+    "alt": "크림색 타일 사이를 굽어 내려가는 청록색 난간과 그 위의 흰 수건, 천창에서 계단으로 내려오는 겨울빛",
+    "tags": [
+      "실사",
+      "28mm 건축 사진풍 · 아르데코 계단",
+      "오래된",
+      "목욕탕",
+      "계단에",
+      "드는",
+      "빛"
+    ],
+    "date": "2026-12-07",
+    "description": "크림색 타일 사이를 굽어 내려가는 청록색 난간과 그 위의 흰 수건, 천창에서 계단으로 내려오는 겨울빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1233-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1233-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1233-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1233-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1232",
     "title": "문 닫은 도서관의 펠트 여우",
     "category": "캐릭터",
