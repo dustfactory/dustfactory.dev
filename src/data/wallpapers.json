@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1229",
+    "title": "서리 내린 갈대 위 물총새",
+    "category": "실사",
+    "style": "200mm 야생동물 사진풍 · 겨울 강",
+    "alt": "회색 물안개를 배경으로 서리 앉은 갈대에 내려앉은 푸른 등과 주황색 가슴의 물총새",
+    "tags": [
+      "실사",
+      "200mm 야생동물 사진풍 · 겨울 강",
+      "서리",
+      "내린",
+      "갈대",
+      "위",
+      "물총새"
+    ],
+    "date": "2026-12-07",
+    "description": "회색 물안개를 배경으로 서리 앉은 갈대에 내려앉은 푸른 등과 주황색 가슴의 물총새. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1229-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1229-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1229-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1229-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1228",
+    "title": "문 닫기 전 꽃집의 불빛",
+    "category": "실사",
+    "style": "35mm 필름 사진풍 · 해 질 녘 꽃집",
+    "alt": "푸른 저녁의 꽃집 문에서 새어 나오는 주황빛과 그 앞 흰 꽃 양동이, 젖은 보도에 비친 빛",
+    "tags": [
+      "실사",
+      "35mm 필름 사진풍 · 해 질 녘 꽃집",
+      "문",
+      "닫기",
+      "전",
+      "꽃집의",
+      "불빛"
+    ],
+    "date": "2026-12-07",
+    "description": "푸른 저녁의 꽃집 문에서 새어 나오는 주황빛과 그 앞 흰 꽃 양동이, 젖은 보도에 비친 빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1228-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1228-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1228-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1228-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1227",
+    "title": "도자기 연꽃이 품은 달",
+    "category": "일러스트",
+    "style": "유약 도자기 모자이크 · 밤 연못",
+    "alt": "짙푸른 도자기 조각을 이어 만든 고요한 연못에서 흰 연꽃이 작은 호박빛 달을 품고 있다.",
+    "tags": [
+      "일러스트",
+      "유약 도자기 모자이크 · 밤 연못",
+      "도자기",
+      "연꽃이",
+      "품은",
+      "달"
+    ],
+    "date": "2026-12-07",
+    "description": "짙푸른 도자기 조각을 이어 만든 고요한 연못에서 흰 연꽃이 작은 호박빛 달을 품고 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1227-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1227-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1227-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1227-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1226",
     "title": "눈 내린 골목을 도는 막차",
     "category": "실사",
