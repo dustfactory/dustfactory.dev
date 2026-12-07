@@ -1,5 +1,49 @@
 [
   {
+    "id": "wallpaper-bootstrap-1263",
+    "title": "파란 그릇의 따뜻한 생강 배",
+    "category": "음식",
+    "style": "실사",
+    "alt": "짙은 파란 그릇에 담긴 조린 배 반쪽 위로 생강 조각이 얹혀 있고 김이 오른다.",
+    "tags": [
+      "음식",
+      "실사",
+      "파란",
+      "그릇의",
+      "따뜻한",
+      "생강",
+      "배"
+    ],
+    "date": "2026-12-08",
+    "description": "짙은 파란 그릇에 담긴 조린 배 반쪽 위로 생강 조각이 얹혀 있고 김이 오른다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1263-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1263-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1263-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1263-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1262",
     "title": "창가에서 파란 단추를 다는 오후",
     "category": "인물",
