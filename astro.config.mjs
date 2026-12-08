@@ -43,6 +43,7 @@ export default defineConfig({
       filter: (page) => {
         const path = decodeURIComponent(new URL(page).pathname);
         if (path === '/blog/music' || path === '/blog/music/') return false;
+        if (path === '/blog/music/preview' || path === '/blog/music/preview/') return false;
         const m = path.match(/^\/blog\/tags\/([^/]+)\/?$/);
         if (m && thinTags.has(m[1])) return false;
         return true;
