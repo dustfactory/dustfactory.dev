@@ -1,6 +1,8 @@
 ---
 import Layout from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
+import { galleryIcon } from '../lib/icon-gallery-render';
+import { type Artwork } from '../lib/icon-variants';
 import catalog from '../../public/icons/icons.json';
 ---
 <Layout title="아이콘" description="먼지 아이콘을 검색하고 크기·선·색을 바꿔 SVG와 PNG로 저장하세요.">
@@ -13,6 +15,25 @@ import catalog from '../../public/icons/icons.json';
         <input type="search" id="icon-search" placeholder="아이콘 검색" autocomplete="off" />
       </div>
     </div>
+    <fieldset class="gallery-settings" aria-label="전체 아이콘 설정">
+      <div class="setting setting-version">
+        <label for="icon-mode">버전</label>
+        <select id="icon-mode"><option value="stroke">Stroke</option><option value="outline">Outline</option><option value="solid">Solid</option><option value="fill">Fill</option></select>
+      </div>
+      <div class="setting setting-size">
+        <label for="icon-size">크기 <output for="icon-size" id="size-value">28 px</output></label>
+        <input id="icon-size" type="range" min="16" max="192" step="1" value="28" />
+      </div>
+      <div class="setting setting-weight">
+        <label for="icon-stroke">선 두께 <output for="icon-stroke" id="stroke-value">1.65</output></label>
+        <input id="icon-stroke" type="range" min="0.75" max="3" step="0.05" value="1.65" />
+      </div>
+      <div class="setting setting-color">
+        <label for="icon-color">색</label>
+        <div><input type="color" id="icon-color" value={catalog.colors.light}/><output for="icon-color" id="color-value">{catalog.colors.light.toUpperCase()}</output></div>
+      </div>
+      <button type="button" id="icon-reset">기본값</button>
+    </fieldset>
     <div class="library-tools">
       <label for="icon-category" class="sr-only">카테고리</label>
       <select id="icon-category"><option value="">전체 카테고리</option>
@@ -20,19 +41,21 @@ import catalog from '../../public/icons/icons.json';
         {catalog.categories.map(group => <option value={group.id} disabled={!Object.hasOwn(catalog.expansion,group.id)}>{group.label}</option>)}
       </select>
       <div class="download-links">
-        <a class="save-all" href="/blog/icons/meonji-icons-svg.zip" download="meonji-icons-svg.zip">
+        <a class="save-all" href={`/blog/icons/meonji-icons-svg.zip?v=${catalog.icons.length}`} download="meonji-icons-svg.zip">
           <Icon name="download" size={18} /> 전체 SVG 다운로드 <span aria-hidden="true">ZIP</span>
         </a>
-        <a href="/blog/icons/catalog.md" download="meonji-icons-list.md">목록 다운로드</a>
+        <a href={`/blog/icons/catalog.md?v=${catalog.icons.length}`} download="meonji-icons-list.md">목록 다운로드</a>
       </div>
     </div>
     <p id="icon-count" role="status">{catalog.icons.length}개 아이콘</p>
     <div class="icon-grid">
-      {catalog.icons.map(({id,label,category,keywords,...rest}) => (
+      {catalog.icons.map((item) => {
+        const {id,label,category,keywords,...rest}=item;
+        return (
         <button type="button" class="icon-tile" data-icon={id} data-group={(rest as {group?: string}).group ?? "legacy"} data-search={[id,label,category,keywords].join(' ').toLowerCase()} aria-label={label+' · '+id} aria-haspopup="dialog">
-          <Icon name={id} size={28}/><span>{label}</span><small>{id}</small>
+          <span class="tile-art" aria-hidden="true" set:html={galleryIcon(item as Artwork,"stroke",28,catalog.strokeWidth,catalog.colors.light,catalog.viewBox,true)}></span><span>{label}</span><small>{id}</small>
         </button>
-      ))}
+      );})}
     </div>
     <p id="icon-empty" hidden>검색 결과가 없어요. 다른 이름으로 검색해 보세요.</p>
   </div>
@@ -45,23 +68,12 @@ import catalog from '../../public/icons/icons.json';
     <div class="editor">
       <div id="icon-stage" aria-hidden="true"></div>
       <div class="controls">
-        <fieldset id="icon-styles"><legend>스타일</legend>
-          <div class="themes variant-buttons">
-            <button type="button" data-icon-style="stroke" aria-pressed="true">Stroke</button>
-            <button type="button" data-icon-style="outline" aria-pressed="false">Outline</button>
-            <button type="button" data-icon-style="solid" aria-pressed="false">Solid</button>
-            <button type="button" data-icon-style="fill" aria-pressed="false">Fill</button>
-          </div>
-          <p id="style-caption" class="style-caption"></p>
-        </fieldset>
+        <p id="style-caption" class="style-caption"></p>
+        <p class="style-caption">복사와 저장에는 위 설정 바의 버전·크기·선 두께·색이 적용돼요.</p>
         <fieldset><legend>미리보기 배경</legend>
           <div class="themes"><button type="button" data-backdrop="light" aria-pressed="true"><Icon name="sun" size={17}/> 라이트</button><button type="button" data-backdrop="dark" aria-pressed="false"><Icon name="moon" size={17}/> 다크</button></div>
         </fieldset>
-        <label for="icon-size">크기 <output for="icon-size" id="size-value">64 px</output></label>
-        <input id="icon-size" type="range" min="16" max="192" step="1" value="64" />
-        <label for="icon-stroke">선 굵기 <output for="icon-stroke" id="stroke-value">1.65 px</output></label>
-        <input id="icon-stroke" type="range" min="0.75" max="3" step="0.05" value="1.65" />
-        <div class="color-row"><label for="icon-color">색</label><input type="color" id="icon-color" value={catalog.colors.light}/><output for="icon-color" id="color-value">{catalog.colors.light}</output><button type="button" id="icon-reset">기본값</button></div>
+
       </div>
     </div>
     <div class="actions">
@@ -75,7 +87,8 @@ import catalog from '../../public/icons/icons.json';
 </Layout>
 
 <script>
-  import { drawIcon, type Variant, type Geometry } from "../lib/icon-variants";
+  import { type Variant, type Artwork } from "../lib/icon-variants";
+  import { galleryIcon } from "../lib/icon-gallery-render";
   import catalog from '../../public/icons/icons.json';
   const find = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const query = find<HTMLInputElement>('icon-search');
@@ -85,34 +98,47 @@ import catalog from '../../public/icons/icons.json';
   const size = find<HTMLInputElement>('icon-size'), weight = find<HTMLInputElement>('icon-stroke'), color = find<HTMLInputElement>('icon-color');
   const fallback = find<HTMLTextAreaElement>('icon-copy-fallback');
   const tiles = Array.from(document.querySelectorAll<HTMLButtonElement>('.icon-tile'));
-  const artwork = catalog.icons as (typeof catalog.icons[number] & {geometry?: Geometry})[];
-  let selected = artwork[0];
+  const grid = document.querySelector<HTMLElement>('.icon-grid')!;
+  const variant = find<HTMLSelectElement>('icon-mode');
+  const artwork = new Map(catalog.icons.map(item=>[item.id,item as typeof item & Artwork]));
+  let selected = artwork.get(tiles[0].dataset.icon!)!;
   let mode: Variant = 'stroke';
+  let lastMode: Variant = 'stroke';
   const styleNames: Record<Variant,string> = {stroke:'둥근 선',outline:'얇은 외곽선',solid:'꽉 찬 실루엣',fill:'안쪽 디테일이 투명한 채움'};
   const weights: Record<Variant,number> = {stroke:catalog.strokeWidth,outline:.95,solid:catalog.strokeWidth,fill:catalog.strokeWidth};
-  const styleButtons = dialog.querySelectorAll<HTMLButtonElement>('[data-icon-style]');
-  let backdrop: 'light'|'dark' = 'light', useAccent = true;
+  let backdrop: 'light'|'dark' = 'light', useAccent = true, customWeight=false;
   let opener: HTMLButtonElement;
-  const svg = () => drawIcon(selected, mode, Number(size.value), Number(weight.value), color.value, catalog.viewBox);
-  function render() {
+  const siteTheme = () => document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+  const svg = () => galleryIcon(selected,mode,Number(size.value),Number(weight.value),color.value,catalog.viewBox);
+  function renderDialog() {
+    if (!dialog.open) return;
     stage.dataset.backdrop = backdrop;
-    for (const btn of styleButtons) {
-      const m = btn.dataset.iconStyle as Variant;
-      btn.disabled = !selected.geometry && m !== 'stroke';
-      btn.setAttribute('aria-pressed', String(mode === m));
-    }
-    find('style-caption').textContent = selected.geometry ? styleNames[mode] : '기존 UI 아이콘은 Stroke만 지원해요.';
+    find('style-caption').textContent = styleNames[mode]+' · '+size.value+' px · '+color.value.toUpperCase();
     stage.innerHTML = svg();
-    find('size-value').textContent = size.value + ' px';
-    find('stroke-value').textContent = weight.value + ' px';
-    find('color-value').textContent = color.value.toUpperCase();
     dialog.querySelectorAll<HTMLButtonElement>('[data-backdrop]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.backdrop === backdrop)));
     fallback.hidden = true;
     feedback.textContent = '';
   }
+  function render() {
+    grid.style.setProperty('--gallery-size',size.value+'px');
+    grid.style.setProperty('--gallery-weight',weight.value+'px');
+    grid.style.setProperty('--gallery-color',color.value);
+    if (mode!==lastMode) {
+      // Replace geometry only on variant changes. Sliders and color use CSS variables.
+      for (const t of tiles) {
+        const item=artwork.get(t.dataset.icon!)!;
+        t.querySelector<HTMLElement>('.tile-art')!.innerHTML=galleryIcon(item,mode,28,weights[mode],catalog.colors.light,catalog.viewBox,true);
+      }
+      lastMode=mode;
+    }
+    find('size-value').textContent = size.value + ' px';
+    find('stroke-value').textContent = weight.value;
+    find('color-value').textContent = color.value.toUpperCase();
+    renderDialog();
+  }
   function reset() {
-    useAccent = true; size.value = '64'; weight.value = String(weights[mode]);
-    color.value = catalog.colors[backdrop]; render();
+    mode='stroke'; variant.value=mode; customWeight=false; useAccent=true;
+    size.value='28'; weight.value=String(weights[mode]); color.value=catalog.colors[siteTheme()]; render();
   }
   function filter() {
     const words = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -124,28 +150,32 @@ import catalog from '../../public/icons/icons.json';
   query.addEventListener('input',filter);
   group.addEventListener('change',filter);
   for (const t of tiles) t.addEventListener('click', () => {
-    selected = artwork.find(x => x.id === t.dataset.icon)!;
-    if (!selected.geometry) mode = 'stroke';
+    selected = artwork.get(t.dataset.icon!)!;
     opener = t;
     find('icon-title').textContent = selected.label;
     find('icon-id').textContent = selected.id;
-    backdrop = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
-    reset(); dialog.showModal();
+    backdrop = siteTheme();
+    dialog.showModal();
+    renderDialog();
   });
   dialog.addEventListener('close', () => opener?.focus());
   dialog.querySelectorAll<HTMLButtonElement>('[data-backdrop]').forEach(b => b.addEventListener('click', () => {
     backdrop = b.dataset.backdrop === 'dark' ? 'dark' : 'light';
-    if (useAccent) color.value = catalog.colors[backdrop];
-    render();
+    renderDialog();
   }));
-  for (const btn of styleButtons) btn.addEventListener('click', () => {
-    mode = btn.dataset.iconStyle as Variant;
-    weight.value = String(weights[mode]); render();
+  variant.addEventListener('change', () => {
+    mode=variant.value as Variant;
+    if (!customWeight) weight.value=String(weights[mode]);
+    render();
   });
-  const filename = (ext: string) => selected.id + (selected.geometry ? '-' + mode : '') + '.' + ext;
-  for (const i of [size,weight]) i.addEventListener('input', render);
-  color.addEventListener('input', () => { useAccent = false; render(); });
-  find('icon-reset').addEventListener('click', reset);
+  const filename = (ext: string) => selected.id+'-'+mode+'.'+ext;
+  size.addEventListener('input',render);
+  weight.addEventListener('input',()=>{customWeight=true;render();});
+  color.addEventListener('input',()=>{useAccent=false;render();});
+  find('icon-reset').addEventListener('click',reset);
+  color.value=catalog.colors[siteTheme()];
+  new MutationObserver(()=>{if(useAccent){color.value=catalog.colors[siteTheme()];render();}}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  render();
   find('copy-svg').addEventListener('click', async () => {
     const markup = svg();
     try { await navigator.clipboard.writeText(markup); feedback.textContent = 'SVG를 복사했어요.'; }
@@ -193,20 +223,33 @@ import catalog from '../../public/icons/icons.json';
     .library-tools { flex-wrap:wrap; }
     .download-links { justify-content:flex-start; }
   }
-  .variant-buttons { display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .variant-buttons button:disabled { opacity:.45; cursor:default; }
+  .gallery-settings { display:grid; grid-template-columns:minmax(96px,1fr) 1.3fr 1.3fr minmax(120px,1fr) auto; align-items:end; gap:12px; padding:12px; margin:0 0 12px; border:1px solid var(--line); border-radius:12px; background:var(--surface); }
+  .gallery-settings .setting { display:grid; grid-template-rows:auto 40px; min-width:0; gap:4px; }
+  .setting label { display:flex; align-items:center; justify-content:space-between; gap:4px; font-size:13px; color:var(--ink); font-weight:600; }
+  .setting output { font-size:12px; color:var(--muted); font-weight:500; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .setting input[type=range] { width:100%; min-width:0; margin:0; accent-color:var(--accent); }
+  .setting select { min-width:0; border:1px solid var(--line); border-radius:8px; padding:0 8px; background:var(--bg); color:var(--ink); font:inherit; font-size:14px; }
+  .setting-color div { display:flex; gap:6px; align-items:center; }
+  .setting-color input { width:40px; height:38px; padding:3px; border:1px solid var(--line); border-radius:8px; background:var(--bg); cursor:pointer; }
+  .gallery-settings button { min-height:40px; white-space:nowrap; }
+  @media(max-width:640px) {
+    .gallery-settings { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 12px; }
+    .setting-version{grid-area:1/1}.setting-color{grid-area:1/2}.setting-size{grid-area:2/1}.setting-weight{grid-area:2/2}
+    #icon-reset { grid-area:3/2; justify-self:end; }
+  }
   .style-caption { font-size:12px; color:var(--muted); margin:4px 0 0; }
   #icon-count,#icon-empty { color: var(--muted); font-size: 14px; margin: 8px 0 16px; }
-  .icon-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,124px),1fr)); gap: 12px; }
+  .icon-grid { --gallery-size:28px; --gallery-weight:1.65px; --gallery-color:var(--accent); display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,max(124px,calc(var(--gallery-size) + 20px))),1fr)); gap:12px; }
   button { color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font: inherit; font-size: 14px; }
   button:hover { border-color: var(--accent); }
   button[hidden], [hidden] { display: none !important; }
   .icon-tile { display: grid; justify-items: center; align-content: center; gap: 4px; min-height: 111px; padding: 12px 6px; border-radius: 12px; }
-  .icon-tile :global(svg) { color: var(--accent); margin-bottom: 4px; }
+  .tile-art { display:grid; place-items:center; margin-bottom:4px; min-width:0; color:var(--gallery-color); }
+  .tile-art :global(svg) { width:var(--gallery-size); height:var(--gallery-size); max-width:100%; }
   .icon-tile span { font-weight: 600; text-align: center; }
   .icon-tile small { font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
   .icon-tile:hover { background: var(--accent-soft); }
-  #icon-dialog { position: fixed; inset: 0; margin: auto; width: min(640px,calc(100% - 24px)); max-width: none; max-height: calc(100dvh - 24px); padding: 20px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 16px; overflow: auto; }
+  #icon-dialog { position: fixed; inset: 0; margin: auto; width: min(640px,calc(100% - 24px)); box-sizing:border-box; max-width: none; max-height: calc(100dvh - 24px); padding: 20px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 16px; overflow: auto; }
   #icon-dialog::backdrop { background: rgb(0 0 0 / .57); }
   .dialog-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
   .dialog-heading h2 { font-size: 20px; margin: 0; }
@@ -221,11 +264,11 @@ import catalog from '../../public/icons/icons.json';
   .themes,.actions,.color-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
   .themes button,.actions button, #icon-reset { min-height: 44px; display: inline-flex; align-items: center; gap: 6px; justify-content: center; padding: 4px 10px; }
   .themes [aria-pressed=true] { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
-  .controls label[for=icon-size],.controls label[for=icon-stroke] { display: flex; justify-content: space-between; gap: 8px; }
+  
   .controls output { color: var(--muted); font-variant-numeric: tabular-nums; }
   .controls input[type=range] { width: 100%; margin: 0 0 4px; min-height: 27px; accent-color: var(--accent); }
   .color-row input { width: 44px; height: 36px; padding: 3px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
-  #icon-reset { margin-inline-start: auto; }
+
   .actions { margin-top: 16px; }
   .actions .primary { color: var(--bg); background: var(--accent); font-weight: 600; border-color: var(--accent); }
   #icon-feedback { margin: 8px 0 0; color: var(--ink-2); font-size: 13px; }
@@ -233,7 +276,7 @@ import catalog from '../../public/icons/icons.json';
   textarea { margin-top: 8px; width: 100%; min-height: 72px; background: var(--surface); color: var(--ink); }
   @media (max-width: 560px) {
     .library { padding-inline: 16px; }
-    .icon-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+    .icon-grid { grid-template-columns:repeat(auto-fill,minmax(min(100%,max(80px,calc(var(--gallery-size) + 16px))),1fr)); gap:8px; }
     .icon-tile { min-height: 94px; }
     .icon-tile span { font-size: 13px; }
     #icon-dialog { padding: 14px; }
