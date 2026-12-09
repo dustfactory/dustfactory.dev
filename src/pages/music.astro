@@ -17,7 +17,20 @@ const nav = [
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#101011" />
+  <meta name="theme-color" content="#101011" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)" />
+  <script is:inline>
+    (() => {
+      const scheme = matchMedia('(prefers-color-scheme: dark)');
+      function syncTheme() {
+        const saved = localStorage.getItem('theme');
+        document.documentElement.dataset.theme = (saved ? saved === 'dark' : scheme.matches) ? 'dark' : 'light';
+      }
+      syncTheme();
+      scheme.addEventListener('change', syncTheme);
+      addEventListener('storage', e => { if (e.key === 'theme' || e.key === null) syncTheme(); });
+    })();
+  </script>
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
@@ -174,6 +187,13 @@ const nav = [
     font-family: "Pretendard Variable", Pretendard, system-ui, sans-serif;
   }
 
+  :root[data-theme="light"] {
+    color-scheme: light; --base: #fafaf8; --rail: #f2f1ed; --dock: #f5f4f0;
+    --line: #e6e4de; --ink: #100f0e; --muted: #645f5a; --accent: #704b3c;
+  }
+  html[data-theme="light"] .music { background: radial-gradient(ellipse 940px 540px at 49% 0, #f1e4dd, transparent); }
+  html[data-theme="light"] .track-art { background: #eae5de; }
+  html[data-theme="light"] .rail a:hover,html[data-theme="light"] .mobile-menu nav a:hover,html[data-theme="light"] nav [aria-current="page"],html[data-theme="light"] .track:hover,html[data-theme="light"] .track[aria-current="true"] { background: #21130610; }
   *, *::before, *::after { box-sizing: border-box; }
   [hidden] { display: none !important; }
   body { margin: 0; }
@@ -332,8 +352,8 @@ const nav = [
   }
   .control:disabled { cursor: default; opacity: .36; }
   .control:not(:disabled):hover { background: #ffffff17; }
-  .control.primary { width: 50px; height: 50px; background: var(--ink); color: var(--base); }
-  .control.primary:not(:disabled):hover { background: #dedbd9; }
+  .control.primary { width: 50px; height: 50px; background: var(--rail); color: var(--ink); border: 1px solid var(--muted); }
+  .control.primary:not(:disabled):hover { background: color-mix(in srgb, var(--rail) 88%, var(--ink)); }
   .mode[aria-pressed="true"], [data-repeat]:not([data-mode="off"]) { color: var(--accent); background: #dfb6a217; }
   .pause-glyph, [data-playing="true"] .play-glyph,
   .repeat-one-glyph, [data-mode="one"] .repeat-glyph,
@@ -468,7 +488,7 @@ const nav = [
     .dock .progress input, .dock .times, .dock .volume, .dock .mode, .dock [data-prev] { display: none; }
     .dock .controls { gap: 0; }
     .dock .control.primary { width: 44px; height: 44px; color: var(--ink); background: transparent; }
-    .dock .control.primary:hover { background: #ffffff17; }
+    .dock .control.primary:hover { background: color-mix(in srgb, var(--rail) 88%, var(--ink)); }
   }
 
   @media (min-width: 720px) {

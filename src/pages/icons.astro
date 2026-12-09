@@ -4,6 +4,9 @@ import Icon from '../components/Icon.astro';
 import { galleryIcon } from '../lib/icon-gallery-render';
 import { type Artwork } from '../lib/icon-variants';
 import catalog from '../../public/icons/icons.json';
+const uiGroups = catalog.categories.filter(x => x.id.startsWith('ui-'));
+const otherGroups = catalog.categories.filter(x => !x.id.startsWith('ui-'));
+const uiCount = uiGroups.reduce((n, group) => n + Number((catalog.expansion as Record<string, number>)[group.id] ?? 0), 44);
 ---
 <Layout title="아이콘" description="먼지 아이콘을 검색하고 크기·선·색을 바꿔 SVG와 PNG로 저장하세요.">
   <div class="wrap library">
@@ -37,14 +40,21 @@ import catalog from '../../public/icons/icons.json';
     <div class="library-tools">
       <label for="icon-category" class="sr-only">카테고리</label>
       <select id="icon-category"><option value="">전체 카테고리</option>
-        <option value="legacy">기존 UI</option>
-        {catalog.categories.map(group => <option value={group.id} disabled={!Object.hasOwn(catalog.expansion,group.id)}>{group.label}</option>)}
+        <option value="ui-all">UI 전체 ({uiCount})</option>
+        <optgroup label="UI">
+          <option value="legacy">UI · 기본</option>
+          {uiGroups.map(group => <option value={group.id}>{group.label}</option>)}
+        </optgroup>
+        <optgroup label="일상·기타">
+          {otherGroups.map(group => <option value={group.id} disabled={!Object.hasOwn(catalog.expansion,group.id)}>{group.label}</option>)}
+        </optgroup>
       </select>
       <div class="download-links">
         <a class="save-all" href={`/blog/icons/meonji-icons-svg.zip?v=${catalog.icons.length}`} download="meonji-icons-svg.zip">
           <Icon name="download" size={18} /> 전체 SVG 다운로드 <span aria-hidden="true">ZIP</span>
         </a>
         <a href={`/blog/icons/catalog.md?v=${catalog.icons.length}`} download="meonji-icons-list.md">목록 다운로드</a>
+        <a href="/blog/icons/ui-master.md">UI 기능 목록</a>
       </div>
     </div>
     <p id="icon-count" role="status">{catalog.icons.length}개 아이콘</p>
@@ -106,14 +116,15 @@ import catalog from '../../public/icons/icons.json';
   let lastMode: Variant = 'stroke';
   const styleNames: Record<Variant,string> = {stroke:'둥근 선',outline:'얇은 외곽선',solid:'꽉 찬 실루엣',fill:'안쪽 디테일이 투명한 채움'};
   const weights: Record<Variant,number> = {stroke:catalog.strokeWidth,outline:.95,solid:catalog.strokeWidth,fill:catalog.strokeWidth};
-  let backdrop: 'light'|'dark' = 'light', useAccent = true, customWeight=false;
+  let backdrop: 'light'|'dark' = 'light', followTheme = true, customWeight=false, customBackdrop=false;
   let opener: HTMLButtonElement;
   const siteTheme = () => document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
-  const svg = () => galleryIcon(selected,mode,Number(size.value),Number(weight.value),color.value,catalog.viewBox);
+  const previewColor = () => followTheme ? catalog.colors[backdrop] : color.value;
+  const svg = () => galleryIcon(selected,mode,Number(size.value),Number(weight.value),previewColor(),catalog.viewBox);
   function renderDialog() {
     if (!dialog.open) return;
     stage.dataset.backdrop = backdrop;
-    find('style-caption').textContent = styleNames[mode]+' · '+size.value+' px · '+color.value.toUpperCase();
+    find('style-caption').textContent = styleNames[mode]+' · '+size.value+' px · '+previewColor().toUpperCase();
     stage.innerHTML = svg();
     dialog.querySelectorAll<HTMLButtonElement>('[data-backdrop]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.backdrop === backdrop)));
     fallback.hidden = true;
@@ -137,13 +148,17 @@ import catalog from '../../public/icons/icons.json';
     renderDialog();
   }
   function reset() {
-    mode='stroke'; variant.value=mode; customWeight=false; useAccent=true;
+    mode='stroke'; variant.value=mode; customWeight=false; followTheme=true; customBackdrop=false; backdrop=siteTheme();
     size.value='28'; weight.value=String(weights[mode]); color.value=catalog.colors[siteTheme()]; render();
   }
   function filter() {
     const words = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     let shown = 0;
-    for (const t of tiles) { t.hidden = (!!group.value && group.value !== t.dataset.group) || !words.every(w => t.dataset.search!.includes(w)); if (!t.hidden) shown++; }
+    for (const t of tiles) {
+      const id=t.dataset.group ?? '';
+      const matches=!group.value || (group.value==='ui-all' ? id==='legacy' || id.startsWith('ui-') : group.value===id);
+      t.hidden = !matches || !words.every(w => t.dataset.search!.includes(w)); if (!t.hidden) shown++;
+    }
     find('icon-count').textContent = shown + '개 아이콘';
     find('icon-empty').hidden = shown !== 0;
   }
@@ -155,11 +170,13 @@ import catalog from '../../public/icons/icons.json';
     find('icon-title').textContent = selected.label;
     find('icon-id').textContent = selected.id;
     backdrop = siteTheme();
+    customBackdrop = false;
     dialog.showModal();
     renderDialog();
   });
   dialog.addEventListener('close', () => opener?.focus());
   dialog.querySelectorAll<HTMLButtonElement>('[data-backdrop]').forEach(b => b.addEventListener('click', () => {
+    customBackdrop = true;
     backdrop = b.dataset.backdrop === 'dark' ? 'dark' : 'light';
     renderDialog();
   }));
@@ -171,10 +188,10 @@ import catalog from '../../public/icons/icons.json';
   const filename = (ext: string) => selected.id+'-'+mode+'.'+ext;
   size.addEventListener('input',render);
   weight.addEventListener('input',()=>{customWeight=true;render();});
-  color.addEventListener('input',()=>{useAccent=false;render();});
+  color.addEventListener('input',()=>{followTheme=false;render();});
   find('icon-reset').addEventListener('click',reset);
   color.value=catalog.colors[siteTheme()];
-  new MutationObserver(()=>{if(useAccent){color.value=catalog.colors[siteTheme()];render();}}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  new MutationObserver(()=>{if(!customBackdrop) backdrop=siteTheme(); if(followTheme) color.value=catalog.colors[siteTheme()]; render();}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
   render();
   find('copy-svg').addEventListener('click', async () => {
     const markup = svg();
@@ -206,6 +223,7 @@ import catalog from '../../public/icons/icons.json';
 </script>
 
 <style>
+  .library, #icon-dialog { --accent: var(--ink); --accent-soft: color-mix(in srgb, var(--ink) 7%, transparent); }
   .library { padding-bottom: 48px; }
   .search-bar { position: sticky; top: var(--icon-header-height,69px); z-index: 10; padding: 12px 0 10px; background: var(--bg); }
   .search-field { min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 0 12px; color: var(--accent); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
@@ -215,7 +233,7 @@ import catalog from '../../public/icons/icons.json';
   .library-tools select { min-height:44px; border:1px solid var(--line); border-radius:8px; padding:0 10px; color:var(--ink); background:var(--surface); font:inherit; font-size:14px; }
   .library-tools a { font-size:13px; color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
   .download-links { display:flex; flex-wrap:wrap; justify-content:flex-end; align-items:center; gap:8px 14px; }
-  .library-tools .save-all { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:44px; padding:0 12px; border-radius:8px; color:var(--bg); background:var(--accent); font-size:14px; font-weight:600; text-decoration:none; white-space:nowrap; }
+  .library-tools .save-all { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:44px; padding:0 12px; border-radius:8px; color:var(--ink); background:var(--surface); border:1px solid var(--ink); font-size:14px; font-weight:600; text-decoration:none; white-space:nowrap; }
   .library-tools .save-all:hover { background:color-mix(in srgb,var(--accent) 88%,var(--ink)); }
   .library-tools .save-all:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   .save-all span { font-size:11px; opacity:.88; }
@@ -239,7 +257,7 @@ import catalog from '../../public/icons/icons.json';
   }
   .style-caption { font-size:12px; color:var(--muted); margin:4px 0 0; }
   #icon-count,#icon-empty { color: var(--muted); font-size: 14px; margin: 8px 0 16px; }
-  .icon-grid { --gallery-size:28px; --gallery-weight:1.65px; --gallery-color:var(--accent); display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,max(124px,calc(var(--gallery-size) + 20px))),1fr)); gap:12px; }
+  .icon-grid { --gallery-size:28px; --gallery-weight:1.65px; --gallery-color:var(--meonji-ui-icon); display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,max(124px,calc(var(--gallery-size) + 20px))),1fr)); gap:12px; }
   button { color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font: inherit; font-size: 14px; }
   button:hover { border-color: var(--accent); }
   button[hidden], [hidden] { display: none !important; }
@@ -270,7 +288,7 @@ import catalog from '../../public/icons/icons.json';
   .color-row input { width: 44px; height: 36px; padding: 3px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
 
   .actions { margin-top: 16px; }
-  .actions .primary { color: var(--bg); background: var(--accent); font-weight: 600; border-color: var(--accent); }
+  .actions .primary { color: var(--ink); background: var(--surface); font-weight: 600; border-color: var(--accent); }
   #icon-feedback { margin: 8px 0 0; color: var(--ink-2); font-size: 13px; }
   #icon-feedback:empty { display: none; }
   textarea { margin-top: 8px; width: 100%; min-height: 72px; background: var(--surface); color: var(--ink); }

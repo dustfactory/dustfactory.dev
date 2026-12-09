@@ -2,8 +2,8 @@
 
 둥근 선 · 얇은 외곽선 · 꽉 찬 실루엣 · 내부가 비는 채움
 
-총 1095종 · 4380개 SVG
-[제작 마스터 목록](./reference-master.md)
+총 1149종 · 4596개 SVG
+[제작 마스터 목록](./reference-master.md) · [UI 기능별 마스터 목록](./ui-master.md)
 
 
 ## 기존 UI (44종)
@@ -1202,3 +1202,80 @@
 14. Telegram · 먼지 재해석 · `brand-telegram-meonji`
 15. Microsoft · 먼지 재해석 · `brand-microsoft-meonji`
 16. PayPal · 먼지 재해석 · `brand-paypal-meonji`
+
+## 이번에 추가한 UI 아이콘 (54종)
+
+### UI · 컨트롤
+
+- 버튼 누르기 · `ui-button-press`
+- 스위치 켜짐 · `ui-toggle-on`
+- 스위치 꺼짐 · `ui-toggle-off`
+- 빈 체크박스 · `ui-checkbox-empty`
+- 선택 체크박스 · `ui-checkbox-checked`
+- 일부 선택 체크박스 · `ui-checkbox-mixed`
+- 빈 라디오 버튼 · `ui-radio-empty`
+- 선택 라디오 버튼 · `ui-radio-selected`
+- 값 슬라이더 · `ui-slider`
+
+### UI · 검색·필터·정렬
+
+- 검색 확대 · `ui-search-zoom-in`
+- 검색 축소 · `ui-search-zoom-out`
+- 필터 · `ui-filter`
+- 필터 해제 · `ui-filter-clear`
+- 오름차순 정렬 · `ui-sort-ascending`
+- 내림차순 정렬 · `ui-sort-descending`
+- 세부 설정 슬라이더 · `ui-display-sliders`
+- 태그 · `ui-tag`
+
+### UI · 상태·알림
+
+- 체크 확인 · `ui-confirm-check`
+- 성공 확인 · `ui-success-circle`
+- 경고 · `ui-warning`
+- 정보 · `ui-info`
+- 도움말 · `ui-help`
+- 오류 상태 · `ui-error-circle`
+- 알림 끄기 · `ui-notifications-off`
+- 읽지 않은 알림 · `ui-unread-badge`
+- 불러오는 중 · `ui-loading`
+
+### UI · 사용자·보안
+
+- 사용자 추가 · `ui-user-add`
+- 사용자 그룹 · `ui-user-group`
+- 잠금 · `ui-lock`
+- 잠금 해제 · `ui-unlock`
+- 보이기 · `ui-visibility`
+- 숨기기 · `ui-visibility-off`
+- 로그인 · `ui-login`
+- 로그아웃 · `ui-logout`
+
+### UI · 파일·클립보드
+
+- 붙여넣기 · `ui-paste`
+- 잘라내기 · `ui-cut`
+- 삭제 · `ui-trash`
+- 기본 파일 · `ui-file`
+- 폴더 · `ui-folder`
+- 폴더 열기 · `ui-folder-open`
+- 업로드 · `ui-upload`
+- 다운로드 대기 · `ui-download-queue`
+
+### UI · 이동·열기
+
+- 이전 화면 · `ui-history-back`
+- 다음 화면 · `ui-history-forward`
+- 드롭다운 열기 · `ui-dropdown`
+- 펼친 내용 접기 · `ui-accordion-collapse`
+- 창 최소화 · `ui-minimize-window`
+- 세로 더보기 · `ui-menu-vertical`
+- 항목 고정 · `ui-pin`
+
+### UI · 일정·시간
+
+- 기간 선택 · `ui-calendar-range`
+- 일정 추가 · `ui-calendar-add`
+- 타이머 · `ui-timer`
+- 알람 설정 · `ui-alarm`
+- 최근 작업 기록 · `ui-history-clock`
