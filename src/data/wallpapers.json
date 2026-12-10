@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1298",
+    "title": "비트로 물들인 달걀 두 알",
+    "category": "음식",
+    "style": "실사풍 · AI photo",
+    "alt": "무광 크림색 접시 위에 비트 물에 물든 달걀과 노란 단면이 보이는 반쪽, 가는 딜 잎이 놓여 있다.",
+    "tags": [
+      "음식",
+      "실사풍 · AI photo",
+      "비트로",
+      "물들인",
+      "달걀",
+      "두",
+      "알"
+    ],
+    "date": "2026-12-11",
+    "description": "무광 크림색 접시 위에 비트 물에 물든 달걀과 노란 단면이 보이는 반쪽, 가는 딜 잎이 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1298-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1298-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1298-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1298-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1297",
+    "title": "서리 맺힌 붉은 말채나무",
+    "category": "자연",
+    "style": "실사풍 · AI photo",
+    "alt": "회청색 겨울 갈대밭을 배경으로 붉은 말채나무 잔가지에 고운 서리가 붙고, 두 갈래가 만나는 곳에 물방울 하나가 매달려 있다.",
+    "tags": [
+      "자연",
+      "실사풍 · AI photo",
+      "서리",
+      "맺힌",
+      "붉은",
+      "말채나무"
+    ],
+    "date": "2026-12-11",
+    "description": "회청색 겨울 갈대밭을 배경으로 붉은 말채나무 잔가지에 고운 서리가 붙고, 두 갈래가 만나는 곳에 물방울 하나가 매달려 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1297-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1297-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1297-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1297-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1296",
+    "title": "비 오는 밤, 장화를 꿰매는 고슴도치",
+    "category": "캐릭터",
+    "style": "구아슈 · 애니메이션 스틸",
+    "alt": "비가 내리는 창가의 작은 공방에서 붉은 앞치마를 두른 고슴도치가 노란 장화에 잎사귀 모양 천을 꿰매고 있다.",
+    "tags": [
+      "캐릭터",
+      "구아슈 · 애니메이션 스틸",
+      "비",
+      "오는",
+      "밤,",
+      "장화를",
+      "꿰매는",
+      "고슴도치"
+    ],
+    "date": "2026-12-11",
+    "description": "비가 내리는 창가의 작은 공방에서 붉은 앞치마를 두른 고슴도치가 노란 장화에 잎사귀 모양 천을 꿰매고 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1296-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1296-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1296-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1296-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1295",
     "title": "새벽빛이 드는 설원 울타리",
     "category": "풍경",
