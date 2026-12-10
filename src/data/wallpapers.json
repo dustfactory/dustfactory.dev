@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1292",
+    "title": "남빛 접시 위 카다멈 매듭빵",
+    "category": "음식",
+    "style": "실사풍 · AI photo",
+    "alt": "윤기 있는 갈색 카다멈 매듭빵 하나가 무광 남빛 접시 위에 놓여 있고, 겨울 아침 빛이 빵의 겹을 비춘다.",
+    "tags": [
+      "음식",
+      "실사풍 · AI photo",
+      "남빛",
+      "접시",
+      "위",
+      "카다멈",
+      "매듭빵"
+    ],
+    "date": "2026-12-11",
+    "description": "윤기 있는 갈색 카다멈 매듭빵 하나가 무광 남빛 접시 위에 놓여 있고, 겨울 아침 빛이 빵의 겹을 비춘다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1292-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1292-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1292-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1292-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1291",
+    "title": "얼음 여울의 하얀 가슴",
+    "category": "동물",
+    "style": "실사풍 · AI photo",
+    "alt": "가슴이 흰 갈색 새 한 마리가 얼음이 언 겨울 여울의 돌 위에 서 있고, 뒤로 푸른 물결이 흐른다.",
+    "tags": [
+      "동물",
+      "실사풍 · AI photo",
+      "얼음",
+      "여울의",
+      "하얀",
+      "가슴"
+    ],
+    "date": "2026-12-11",
+    "description": "가슴이 흰 갈색 새 한 마리가 얼음이 언 겨울 여울의 돌 위에 서 있고, 뒤로 푸른 물결이 흐른다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1291-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1291-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1291-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1291-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1290",
+    "title": "먹빛 펠트 위 청자 오카리나",
+    "category": "제품",
+    "style": "실사풍 · AI photo",
+    "alt": "잔잔한 표면 균열과 둥근 손가락 구멍이 보이는 청자 오카리나 한 개가 먹빛 펠트 위에 놓여 있다.",
+    "tags": [
+      "제품",
+      "실사풍 · AI photo",
+      "먹빛",
+      "펠트",
+      "위",
+      "청자",
+      "오카리나"
+    ],
+    "date": "2026-12-11",
+    "description": "잔잔한 표면 균열과 둥근 손가락 구멍이 보이는 청자 오카리나 한 개가 먹빛 펠트 위에 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1290-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1290-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1290-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1290-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1289",
     "title": "눈 내린 도서관 게시판",
     "category": "도시",
