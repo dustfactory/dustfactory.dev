@@ -1,5 +1,134 @@
 [
   {
+    "id": "wallpaper-bootstrap-1284",
+    "title": "눈빛이 스미는 유리 온실",
+    "category": "자연",
+    "style": "실사풍 사진",
+    "alt": "겨울 유리 온실 안 중앙 화분의 짙은 고사리와 유리 너머 눈 내린 정원",
+    "tags": [
+      "자연",
+      "실사풍 사진",
+      "눈빛이",
+      "스미는",
+      "유리",
+      "온실"
+    ],
+    "date": "2026-12-10",
+    "description": "겨울 유리 온실 안 중앙 화분의 짙은 고사리와 유리 너머 눈 내린 정원. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1284-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1284-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1284-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1284-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1283",
+    "title": "지우개 여우의 몽당연필 수리점",
+    "category": "캐릭터",
+    "style": "과슈 일러스트",
+    "alt": "작은 지우개 여우가 남색 지붕의 수리점에서 스탠드 불빛을 받으며 파란 몽당연필을 살펴보고 있다",
+    "tags": [
+      "캐릭터",
+      "과슈 일러스트",
+      "지우개",
+      "여우의",
+      "몽당연필",
+      "수리점"
+    ],
+    "date": "2026-12-10",
+    "description": "작은 지우개 여우가 남색 지붕의 수리점에서 스탠드 불빛을 받으며 파란 몽당연필을 살펴보고 있다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1283-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1283-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1283-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1283-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1282",
+    "title": "겨울 열차 창가의 종이학",
+    "category": "일상",
+    "style": "실사풍 사진",
+    "alt": "김이 서린 겨울 열차 창문 아래 청록색 선반에 흰 종이학과 붉은 종이학이 나란히 놓여 있다",
+    "tags": [
+      "일상",
+      "실사풍 사진",
+      "겨울",
+      "열차",
+      "창가의",
+      "종이학"
+    ],
+    "date": "2026-12-10",
+    "description": "김이 서린 겨울 열차 창문 아래 청록색 선반에 흰 종이학과 붉은 종이학이 나란히 놓여 있다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1282-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1282-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1282-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1282-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1281",
     "title": "자줏빛 접시 위 겨울 귤",
     "category": "음식",
