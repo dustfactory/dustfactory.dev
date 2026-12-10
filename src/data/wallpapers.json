@@ -1,5 +1,94 @@
 [
   {
+    "id": "wallpaper-bootstrap-1300",
+    "title": "사물함 앞 나무 벤치 위의 스케이트",
+    "category": "제품",
+    "style": "실사풍 · AI photo",
+    "alt": "짙은 청록색 사물함 앞 나무 벤치에 갈색 가죽 스케이트 한 짝이 놓여 있고 풀린 면 끈이 아래로 늘어져 있다.",
+    "tags": [
+      "제품",
+      "실사풍 · AI photo",
+      "사물함",
+      "앞",
+      "나무",
+      "벤치",
+      "위의",
+      "스케이트"
+    ],
+    "date": "2026-12-11",
+    "description": "짙은 청록색 사물함 앞 나무 벤치에 갈색 가죽 스케이트 한 짝이 놓여 있고 풀린 면 끈이 아래로 늘어져 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1300-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1300-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1300-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1300-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1299",
+    "title": "가판대 셔터에 그려진 자전거 그림자",
+    "category": "도시",
+    "style": "실사풍 · AI photo",
+    "alt": "새벽의 문 닫은 가판대 앞에 초록 접이식 자전거가 서 있다. 따뜻한 창 아래 조명이 셔터에 자전거 그림자를 길게 그린다.",
+    "tags": [
+      "도시",
+      "실사풍 · AI photo",
+      "가판대",
+      "셔터에",
+      "그려진",
+      "자전거",
+      "그림자"
+    ],
+    "date": "2026-12-11",
+    "description": "새벽의 문 닫은 가판대 앞에 초록 접이식 자전거가 서 있다. 따뜻한 창 아래 조명이 셔터에 자전거 그림자를 길게 그린다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1299-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1299-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1299-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1299-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1298",
     "title": "비트로 물들인 달걀 두 알",
     "category": "음식",
