@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1295",
+    "title": "새벽빛이 드는 설원 울타리",
+    "category": "풍경",
+    "style": "실사풍 · AI photo",
+    "alt": "분홍빛이 남은 새벽 하늘 아래, 눈이 소복이 얹힌 낡은 나무 울타리가 푸른 설원과 낮은 산등성이 쪽으로 이어진다.",
+    "tags": [
+      "풍경",
+      "실사풍 · AI photo",
+      "새벽빛이",
+      "드는",
+      "설원",
+      "울타리"
+    ],
+    "date": "2026-12-11",
+    "description": "분홍빛이 남은 새벽 하늘 아래, 눈이 소복이 얹힌 낡은 나무 울타리가 푸른 설원과 낮은 산등성이 쪽으로 이어진다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1295-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1295-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1295-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1295-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1294",
+    "title": "첫 상영 전 필름 영사실",
+    "category": "인물",
+    "style": "실사풍 · AI photo",
+    "alt": "어두운 영사실에서 짙은 남색 작업복을 입은 영사 기사가 은빛 필름 릴을 살펴보고 있다.",
+    "tags": [
+      "인물",
+      "실사풍 · AI photo",
+      "첫",
+      "상영",
+      "전",
+      "필름",
+      "영사실"
+    ],
+    "date": "2026-12-11",
+    "description": "어두운 영사실에서 짙은 남색 작업복을 입은 영사 기사가 은빛 필름 릴을 살펴보고 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1294-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1294-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1294-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1294-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1293",
+    "title": "달빛이 고인 남빛 모자이크 중정",
+    "category": "건축",
+    "style": "실사풍 · AI photo",
+    "alt": "남빛 모자이크를 두른 낮은 샘과 석조 아치가 있는 조용한 중정에 달빛이 비친다.",
+    "tags": [
+      "건축",
+      "실사풍 · AI photo",
+      "달빛이",
+      "고인",
+      "남빛",
+      "모자이크",
+      "중정"
+    ],
+    "date": "2026-12-11",
+    "description": "남빛 모자이크를 두른 낮은 샘과 석조 아치가 있는 조용한 중정에 달빛이 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1293-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1293-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1293-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1293-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1292",
     "title": "남빛 접시 위 카다멈 매듭빵",
     "category": "음식",
