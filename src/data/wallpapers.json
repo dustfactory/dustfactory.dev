@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1278",
+    "title": "골무 요정의 바늘방석 낮잠",
+    "category": "캐릭터",
+    "style": "과슈 일러스트",
+    "alt": "골무를 모자처럼 쓴 작은 털복숭이가 붉은 바늘방석 위에서 몸을 둥글게 말고, 옆에 실과 단추가 놓여 있다.",
+    "tags": [
+      "캐릭터",
+      "과슈 일러스트",
+      "골무",
+      "요정의",
+      "바늘방석",
+      "낮잠"
+    ],
+    "date": "2026-12-10",
+    "description": "골무를 모자처럼 쓴 작은 털복숭이가 붉은 바늘방석 위에서 몸을 둥글게 말고, 옆에 실과 단추가 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1278-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1278-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1278-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1278-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1277",
+    "title": "아침빛에 놓인 자줏빛 손제본 노트",
+    "category": "제품",
+    "style": "실사",
+    "alt": "햇빛이 드는 나무 탁자 위에 크림색 실로 엮은 자주색 천 노트와 작고 둥근 황동 클립이 놓여 있다.",
+    "tags": [
+      "제품",
+      "실사",
+      "아침빛에",
+      "놓인",
+      "자줏빛",
+      "손제본",
+      "노트"
+    ],
+    "date": "2026-12-10",
+    "description": "햇빛이 드는 나무 탁자 위에 크림색 실로 엮은 자주색 천 노트와 작고 둥근 황동 클립이 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1277-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1277-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1277-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1277-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1276",
+    "title": "비 갠 뒤 고가철도 아래 계단",
+    "category": "도시",
+    "style": "실사",
+    "alt": "푸른 저녁빛의 고가철도 아래로 젖은 계단이 이어지고, 따뜻한 벽등이 노란 난간과 물기 어린 바닥을 비춘다.",
+    "tags": [
+      "도시",
+      "실사",
+      "비",
+      "갠",
+      "뒤",
+      "고가철도",
+      "아래",
+      "계단"
+    ],
+    "date": "2026-12-10",
+    "description": "푸른 저녁빛의 고가철도 아래로 젖은 계단이 이어지고, 따뜻한 벽등이 노란 난간과 물기 어린 바닥을 비춘다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1276-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1276-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1276-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1276-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1275",
     "title": "남색 접시 위의 흑임자 찹쌀떡",
     "category": "음식",
