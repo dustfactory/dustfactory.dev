@@ -1,5 +1,48 @@
 [
   {
+    "id": "wallpaper-bootstrap-1289",
+    "title": "눈 내린 도서관 게시판",
+    "category": "도시",
+    "style": "실사풍 사진",
+    "alt": "조용한 도서관 입구의 호박빛 게시판과 막 내린 눈 위 푸른 그림자",
+    "tags": [
+      "도시",
+      "실사풍 사진",
+      "눈",
+      "내린",
+      "도서관",
+      "게시판"
+    ],
+    "date": "2026-12-11",
+    "description": "조용한 도서관 입구의 호박빛 게시판과 막 내린 눈 위 푸른 그림자. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1289-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1289-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1289-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1289-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1288",
     "title": "서리 내린 보랏빛 양배추",
     "category": "음식",
