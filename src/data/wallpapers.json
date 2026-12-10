@@ -1,5 +1,134 @@
 [
   {
+    "id": "wallpaper-bootstrap-1303",
+    "title": "김 서린 창가의 제본공",
+    "category": "인물",
+    "style": "실사풍 · AI photo",
+    "alt": "김이 서린 겨울 창가에서 자주색 카디건을 입은 가상의 제본공이 주황 실로 크림색 책등을 꿰맨다.",
+    "tags": [
+      "인물",
+      "실사풍 · AI photo",
+      "김",
+      "서린",
+      "창가의",
+      "제본공"
+    ],
+    "date": "2026-12-11",
+    "description": "김이 서린 겨울 창가에서 자주색 카디건을 입은 가상의 제본공이 주황 실로 크림색 책등을 꿰맨다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1303-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1303-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1303-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1303-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1302",
+    "title": "눈 얹힌 붉은 가지의 참새",
+    "category": "자연",
+    "style": "실사풍 · AI photo",
+    "alt": "흐린 청록빛 겨울 풍경을 등지고, 눈이 얹힌 가느다란 붉은 가지에 참새 한 마리가 앉아 있다.",
+    "tags": [
+      "자연",
+      "실사풍 · AI photo",
+      "눈",
+      "얹힌",
+      "붉은",
+      "가지의",
+      "참새"
+    ],
+    "date": "2026-12-11",
+    "description": "흐린 청록빛 겨울 풍경을 등지고, 눈이 얹힌 가느다란 붉은 가지에 참새 한 마리가 앉아 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1302-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1302-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1302-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1302-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1301",
+    "title": "콘크리트 계단의 호박빛",
+    "category": "건축",
+    "style": "실사풍 · AI photo",
+    "alt": "푸른 새벽빛이 든 콘크리트 계단에 둥근 호박빛 벽등이 켜지고, 검은 난간이 대각선으로 이어진다.",
+    "tags": [
+      "건축",
+      "실사풍 · AI photo",
+      "콘크리트",
+      "계단의",
+      "호박빛"
+    ],
+    "date": "2026-12-11",
+    "description": "푸른 새벽빛이 든 콘크리트 계단에 둥근 호박빛 벽등이 켜지고, 검은 난간이 대각선으로 이어진다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1301-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1301-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1301-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1301-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1300",
     "title": "사물함 앞 나무 벤치 위의 스케이트",
     "category": "제품",
