@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1270",
+    "title": "새벽빛이 스치는 서리 모래언덕",
+    "category": "풍경",
+    "style": "실사",
+    "alt": "엷은 서리가 드리운 해안 모래언덕의 물결무늬와 이른 햇빛에 물든 마른 풀",
+    "tags": [
+      "풍경",
+      "실사",
+      "새벽빛이",
+      "스치는",
+      "서리",
+      "모래언덕"
+    ],
+    "date": "2026-12-10",
+    "description": "엷은 서리가 드리운 해안 모래언덕의 물결무늬와 이른 햇빛에 물든 마른 풀. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1270-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1270-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1270-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1270-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1269",
+    "title": "회색 리넨 위 캐러멜빛 카눌레",
+    "category": "음식",
+    "style": "실사",
+    "alt": "회색 리넨 위에 놓인 짙은 캐러멜색 카눌레 두 개와 안쪽 단면이 드러난 한 조각",
+    "tags": [
+      "음식",
+      "실사",
+      "회색",
+      "리넨",
+      "위",
+      "캐러멜빛",
+      "카눌레"
+    ],
+    "date": "2026-12-10",
+    "description": "회색 리넨 위에 놓인 짙은 캐러멜색 카눌레 두 개와 안쪽 단면이 드러난 한 조각. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1269-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1269-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1269-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1269-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1268",
+    "title": "푸른 밤의 초록 육교",
+    "category": "도시",
+    "style": "실사",
+    "alt": "푸른 저녁 안개 속의 초록 철제 육교 계단과 젖은 도로에 길게 비친 주황빛",
+    "tags": [
+      "도시",
+      "실사",
+      "푸른",
+      "밤의",
+      "초록",
+      "육교"
+    ],
+    "date": "2026-12-10",
+    "description": "푸른 저녁 안개 속의 초록 철제 육교 계단과 젖은 도로에 길게 비친 주황빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1268-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1268-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1268-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1268-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1267",
     "title": "물 위에 남색 꽃을 그리는 사람",
     "category": "인물",
