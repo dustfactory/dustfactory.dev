@@ -1,5 +1,48 @@
 [
   {
+    "id": "wallpaper-bootstrap-1288",
+    "title": "서리 내린 보랏빛 양배추",
+    "category": "음식",
+    "style": "실사풍 사진",
+    "alt": "차콜 린넨 위 잘라 놓은 보라 양배추의 단면과 서늘한 겨울 창빛",
+    "tags": [
+      "음식",
+      "실사풍 사진",
+      "서리",
+      "내린",
+      "보랏빛",
+      "양배추"
+    ],
+    "date": "2026-12-11",
+    "description": "차콜 린넨 위 잘라 놓은 보라 양배추의 단면과 서늘한 겨울 창빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1288-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1288-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1288-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1288-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1287",
     "title": "잃어버린 양말들의 밤천문대",
     "category": "캐릭터",
