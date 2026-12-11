@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1306",
+    "title": "소금평원에 고인 장밋빛 새벽",
+    "category": "풍경",
+    "style": "실사풍 · AI photo",
+    "alt": "소금평원의 얕은 물에 옅은 장밋빛 하늘과 보라색 낮은 산이 비치고, 앞쪽에는 갈라진 흰 소금층이 드러난다.",
+    "tags": [
+      "풍경",
+      "실사풍 · AI photo",
+      "소금평원에",
+      "고인",
+      "장밋빛",
+      "새벽"
+    ],
+    "date": "2026-12-11",
+    "description": "소금평원의 얕은 물에 옅은 장밋빛 하늘과 보라색 낮은 산이 비치고, 앞쪽에는 갈라진 흰 소금층이 드러난다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1306-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1306-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1306-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1306-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1305",
+    "title": "푸른 도자기에 놓인 사프란 배",
+    "category": "음식",
+    "style": "실사풍 · AI photo",
+    "alt": "짙은 나무 식탁 위 푸른 도자기 그릇에 사프란으로 익힌 노란 배가 놓여 있고, 옆에는 접힌 천과 바닐라 꼬투리가 있다.",
+    "tags": [
+      "음식",
+      "실사풍 · AI photo",
+      "푸른",
+      "도자기에",
+      "놓인",
+      "사프란",
+      "배"
+    ],
+    "date": "2026-12-11",
+    "description": "짙은 나무 식탁 위 푸른 도자기 그릇에 사프란으로 익힌 노란 배가 놓여 있고, 옆에는 접힌 천과 바닐라 꼬투리가 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1305-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1305-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1305-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1305-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1304",
+    "title": "옥상 고사리의 작은 우산",
+    "category": "캐릭터",
+    "style": "과슈 · 인디게임풍",
+    "alt": "보랏빛 새벽의 빗물 고인 옥상에서 물뿌리개 로봇이 투명 우산으로 고사리 화분을 가린다.",
+    "tags": [
+      "캐릭터",
+      "과슈 · 인디게임풍",
+      "옥상",
+      "고사리의",
+      "작은",
+      "우산"
+    ],
+    "date": "2026-12-11",
+    "description": "보랏빛 새벽의 빗물 고인 옥상에서 물뿌리개 로봇이 투명 우산으로 고사리 화분을 가린다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1304-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1304-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1304-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1304-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1303",
     "title": "김 서린 창가의 제본공",
     "category": "인물",
