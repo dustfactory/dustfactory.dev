@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1353",
+    "title": "종이 달을 꿰매는 박쥐",
+    "category": "이야기",
+    "style": "과슈 동화",
+    "alt": "어두운 다락방의 작은 등잔 아래에서 초록 조끼를 입은 박쥐가 종이 초승달을 실로 꿰맨다.",
+    "tags": [
+      "이야기",
+      "과슈 동화",
+      "종이",
+      "달을",
+      "꿰매는",
+      "박쥐"
+    ],
+    "date": "2026-12-12",
+    "description": "어두운 다락방의 작은 등잔 아래에서 초록 조끼를 입은 박쥐가 종이 초승달을 실로 꿰맨다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1353-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1353-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1353-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1353-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1352",
+    "title": "첫차 전 문을 여는 매점",
+    "category": "일상",
+    "style": "실사풍 · 35mm",
+    "alt": "푸른 새벽의 빈 승강장에서 노란 모자를 쓴 매점 주인이 따뜻한 빛이 새어 나오는 창을 열고 있다.",
+    "tags": [
+      "일상",
+      "실사풍 · 35mm",
+      "첫차",
+      "전",
+      "문을",
+      "여는",
+      "매점"
+    ],
+    "date": "2026-12-12",
+    "description": "푸른 새벽의 빈 승강장에서 노란 모자를 쓴 매점 주인이 따뜻한 빛이 새어 나오는 창을 열고 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1352-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1352-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1352-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1352-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1351",
+    "title": "종이 위 라즈베리 별 쿠키",
+    "category": "음식",
+    "style": "실사풍 · 50mm",
+    "alt": "접힌 베이킹 종이 위에 라즈베리 잼을 채운 별 모양 쿠키 세 개가 햇빛을 받고 있다.",
+    "tags": [
+      "음식",
+      "실사풍 · 50mm",
+      "종이",
+      "위",
+      "라즈베리",
+      "별",
+      "쿠키"
+    ],
+    "date": "2026-12-12",
+    "description": "접힌 베이킹 종이 위에 라즈베리 잼을 채운 별 모양 쿠키 세 개가 햇빛을 받고 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1351-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1351-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1351-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1351-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1350",
     "title": "운하 다리 아래의 주황 보트",
     "category": "도시",
