@@ -1,5 +1,95 @@
 [
   {
+    "id": "wallpaper-bootstrap-1338",
+    "title": "배 조각을 얹은 흑임자 판나코타",
+    "category": "음식",
+    "style": "실사 · 85mm 매크로",
+    "alt": "흰 도자기 접시 위의 검은 깨 판나코타와 얇게 저민 배 두 조각",
+    "tags": [
+      "음식",
+      "실사 · 85mm 매크로",
+      "배",
+      "조각을",
+      "얹은",
+      "흑임자",
+      "판나코타"
+    ],
+    "date": "2026-12-12",
+    "description": "흰 도자기 접시 위의 검은 깨 판나코타와 얇게 저민 배 두 조각. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1338-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1338-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1338-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1338-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1337",
+    "title": "겨울 햇살 아래 발레 슈즈를 묶는 시간",
+    "category": "인물",
+    "style": "실사 · 50mm 필름",
+    "alt": "겨울 햇살이 비치는 연습실 창가에 앉아 발레 슈즈 리본을 묶는 무용수의 옆모습",
+    "tags": [
+      "인물",
+      "실사 · 50mm 필름",
+      "겨울",
+      "햇살",
+      "아래",
+      "발레",
+      "슈즈를",
+      "묶는",
+      "시간"
+    ],
+    "date": "2026-12-12",
+    "description": "겨울 햇살이 비치는 연습실 창가에 앉아 발레 슈즈 리본을 묶는 무용수의 옆모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1337-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1337-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1337-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1337-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1336",
     "title": "비에 젖은 회랑의 코발트빛 원형 창",
     "category": "건축",
