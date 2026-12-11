@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1347",
+    "title": "청자 접시에 담은 호두 곶감말이",
+    "category": "음식",
+    "style": "실사 · 75mm 매크로",
+    "alt": "회색 삼베 위 청자 접시에 호두 단면이 보이는 곶감말이 세 조각과 호두 한 알이 놓인 모습",
+    "tags": [
+      "음식",
+      "실사 · 75mm 매크로",
+      "청자",
+      "접시에",
+      "담은",
+      "호두",
+      "곶감말이"
+    ],
+    "date": "2026-12-12",
+    "description": "회색 삼베 위 청자 접시에 호두 단면이 보이는 곶감말이 세 조각과 호두 한 알이 놓인 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1347-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1347-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1347-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1347-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1346",
+    "title": "옛 인쇄소의 붉은 계단",
+    "category": "건축",
+    "style": "실사 · 24mm 틸트시프트",
+    "alt": "옛 인쇄소의 옅은 회색 테라조 벽 사이에 놓인 붉은 철제 계단과 바닥의 희미한 반사",
+    "tags": [
+      "건축",
+      "실사 · 24mm 틸트시프트",
+      "옛",
+      "인쇄소의",
+      "붉은",
+      "계단"
+    ],
+    "date": "2026-12-12",
+    "description": "옛 인쇄소의 옅은 회색 테라조 벽 사이에 놓인 붉은 철제 계단과 바닥의 희미한 반사. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1346-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1346-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1346-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1346-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1345",
+    "title": "한지 창가에서 먹을 가는 아침",
+    "category": "인물",
+    "style": "실사 · 50mm 필름",
+    "alt": "한지 창으로 들어오는 빛을 받으며 남색 작업복 차림의 인물이 돌벼루에 먹을 가는 모습",
+    "tags": [
+      "인물",
+      "실사 · 50mm 필름",
+      "한지",
+      "창가에서",
+      "먹을",
+      "가는",
+      "아침"
+    ],
+    "date": "2026-12-12",
+    "description": "한지 창으로 들어오는 빛을 받으며 남색 작업복 차림의 인물이 돌벼루에 먹을 가는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1345-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1345-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1345-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1345-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1344",
     "title": "겨울 개울에 놓은 빨간 뜨개다리",
     "category": "이야기",
