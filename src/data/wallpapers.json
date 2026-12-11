@@ -1,5 +1,134 @@
 [
   {
+    "id": "wallpaper-bootstrap-1318",
+    "title": "파란 유리병에 비친 겨울 햇살",
+    "category": "정물",
+    "style": "실사",
+    "alt": "푸른 유리병에 초록 잎이 꽂혀 있고, 겨울 햇살이 살구빛 벽에 파란 반사광을 만든다.",
+    "tags": [
+      "정물",
+      "실사",
+      "파란",
+      "유리병에",
+      "비친",
+      "겨울",
+      "햇살"
+    ],
+    "date": "2026-12-11",
+    "description": "푸른 유리병에 초록 잎이 꽂혀 있고, 겨울 햇살이 살구빛 벽에 파란 반사광을 만든다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1318-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1318-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1318-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1318-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1317",
+    "title": "눈밭에 남은 구리 우편함",
+    "category": "풍경",
+    "style": "실사",
+    "alt": "옅은 안개가 깔린 눈밭 한가운데 기둥에 달린 구리 우편함이 서 있다.",
+    "tags": [
+      "풍경",
+      "실사",
+      "눈밭에",
+      "남은",
+      "구리",
+      "우편함"
+    ],
+    "date": "2026-12-11",
+    "description": "옅은 안개가 깔린 눈밭 한가운데 기둥에 달린 구리 우편함이 서 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1317-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1317-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1317-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1317-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1316",
+    "title": "숲속 우산 대여점",
+    "category": "동물",
+    "style": "과슈",
+    "alt": "나뭇잎 지붕 아래 작은 생쥐가 고슴도치에게 초록색 우산을 빌려준다.",
+    "tags": [
+      "동물",
+      "과슈",
+      "숲속",
+      "우산",
+      "대여점"
+    ],
+    "date": "2026-12-11",
+    "description": "나뭇잎 지붕 아래 작은 생쥐가 고슴도치에게 초록색 우산을 빌려준다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1316-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1316-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1316-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1316-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1315",
     "title": "비가 그친 푸른 골목 계단",
     "category": "도시",
