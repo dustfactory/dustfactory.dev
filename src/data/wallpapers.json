@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1309",
+    "title": "눈 내리는 밤의 꽃집 창",
+    "category": "도시",
+    "style": "실사풍 · AI photo",
+    "alt": "눈발이 날리는 어두운 골목에서 나무 창틀 안으로 따뜻한 불빛과 흰 꽃, 작은 침엽수 화분 두 개가 보인다.",
+    "tags": [
+      "도시",
+      "실사풍 · AI photo",
+      "눈",
+      "내리는",
+      "밤의",
+      "꽃집",
+      "창"
+    ],
+    "date": "2026-12-11",
+    "description": "눈발이 날리는 어두운 골목에서 나무 창틀 안으로 따뜻한 불빛과 흰 꽃, 작은 침엽수 화분 두 개가 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1309-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1309-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1309-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1309-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1308",
+    "title": "아침 빛 속 코발트 주전자",
+    "category": "제품",
+    "style": "실사풍 · AI photo",
+    "alt": "옅은 나무 손잡이가 달린 코발트색 주전자와 접힌 베이지 천이 따뜻한 아침 햇살을 받는다.",
+    "tags": [
+      "제품",
+      "실사풍 · AI photo",
+      "아침",
+      "빛",
+      "속",
+      "코발트",
+      "주전자"
+    ],
+    "date": "2026-12-11",
+    "description": "옅은 나무 손잡이가 달린 코발트색 주전자와 접힌 베이지 천이 따뜻한 아침 햇살을 받는다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1308-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1308-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1308-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1308-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1307",
+    "title": "겨울 방파제에 남은 흰 파도",
+    "category": "건축",
+    "style": "실사풍 · AI photo",
+    "alt": "겨울 항구의 남색 계단 아래로 흰 파도가 밀려들고, 젖은 콘크리트 위에는 노란 계선주가 서 있다.",
+    "tags": [
+      "건축",
+      "실사풍 · AI photo",
+      "겨울",
+      "방파제에",
+      "남은",
+      "흰",
+      "파도"
+    ],
+    "date": "2026-12-11",
+    "description": "겨울 항구의 남색 계단 아래로 흰 파도가 밀려들고, 젖은 콘크리트 위에는 노란 계선주가 서 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1307-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1307-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1307-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1307-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1306",
     "title": "소금평원에 고인 장밋빛 새벽",
     "category": "풍경",
