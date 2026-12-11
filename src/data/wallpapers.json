@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1341",
+    "title": "온실의 마지막 햇살과 양철 물뿌리개",
+    "category": "일상",
+    "style": "실사 · 50mm 필름",
+    "alt": "김 서린 겨울 온실에서 저녁 햇살을 받는 양철 물뿌리개와 작은 토분 세 개",
+    "tags": [
+      "일상",
+      "실사 · 50mm 필름",
+      "온실의",
+      "마지막",
+      "햇살과",
+      "양철",
+      "물뿌리개"
+    ],
+    "date": "2026-12-12",
+    "description": "김 서린 겨울 온실에서 저녁 햇살을 받는 양철 물뿌리개와 작은 토분 세 개. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1341-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1341-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1341-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1341-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1340",
+    "title": "푸른 안개 속 서리 맺힌 붉은 열매",
+    "category": "자연",
+    "style": "실사 · 100mm 매크로",
+    "alt": "푸른 겨울 안개를 배경으로 하얀 서리가 맺힌 붉은 열매 여섯 알",
+    "tags": [
+      "자연",
+      "실사 · 100mm 매크로",
+      "푸른",
+      "안개",
+      "속",
+      "서리",
+      "맺힌",
+      "붉은",
+      "열매"
+    ],
+    "date": "2026-12-12",
+    "description": "푸른 겨울 안개를 배경으로 하얀 서리가 맺힌 붉은 열매 여섯 알. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1340-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1340-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1340-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1340-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1339",
+    "title": "구름을 찍는 옥상 인쇄공",
+    "category": "일러스트",
+    "style": "4색 목판화",
+    "alt": "밤하늘 아래 둥근 인쇄공이 나무 롤러로 두루마리에 흰 구름을 찍는 목판화풍 장면",
+    "tags": [
+      "일러스트",
+      "4색 목판화",
+      "구름을",
+      "찍는",
+      "옥상",
+      "인쇄공"
+    ],
+    "date": "2026-12-12",
+    "description": "밤하늘 아래 둥근 인쇄공이 나무 롤러로 두루마리에 흰 구름을 찍는 목판화풍 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1339-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1339-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1339-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1339-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1338",
     "title": "배 조각을 얹은 흑임자 판나코타",
     "category": "음식",
