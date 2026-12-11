@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1333",
+    "title": "작은 여우와 종이비행기 작업실",
+    "category": "캐릭터",
+    "style": "미니어처",
+    "alt": "펠트 여우가 노란 작업등 아래에서 민트색 종이비행기를 날리며 작은 나무 책상에 앉아 있습니다.",
+    "tags": [
+      "캐릭터",
+      "미니어처",
+      "작은",
+      "여우와",
+      "종이비행기",
+      "작업실"
+    ],
+    "date": "2026-12-11",
+    "description": "펠트 여우가 노란 작업등 아래에서 민트색 종이비행기를 날리며 작은 나무 책상에 앉아 있습니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1333-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1333-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1333-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1333-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1332",
+    "title": "안개 낀 항구에 떠 있는 노란 연락선",
+    "category": "도시",
+    "style": "실사",
+    "alt": "푸른 안개가 내려앉은 항구에서 작은 노란 연락선의 불빛이 짙은 남색 물결에 비칩니다.",
+    "tags": [
+      "도시",
+      "실사",
+      "안개",
+      "낀",
+      "항구에",
+      "떠",
+      "있는",
+      "노란",
+      "연락선"
+    ],
+    "date": "2026-12-11",
+    "description": "푸른 안개가 내려앉은 항구에서 작은 노란 연락선의 불빛이 짙은 남색 물결에 비칩니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1332-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1332-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1332-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1332-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1331",
+    "title": "눈 덮인 평원을 걷는 사이가",
+    "category": "동물",
+    "style": "실사",
+    "alt": "옅은 자줏빛 황혼 아래 사이가 영양 한 마리가 눈 덮인 중앙아시아 평원을 걷습니다.",
+    "tags": [
+      "동물",
+      "실사",
+      "눈",
+      "덮인",
+      "평원을",
+      "걷는",
+      "사이가"
+    ],
+    "date": "2026-12-11",
+    "description": "옅은 자줏빛 황혼 아래 사이가 영양 한 마리가 눈 덮인 중앙아시아 평원을 걷습니다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1331-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1331-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1331-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1331-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1330",
     "title": "서리 낀 온실의 나선 계단",
     "category": "건축",
