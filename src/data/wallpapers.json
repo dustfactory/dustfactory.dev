@@ -1,5 +1,134 @@
 [
   {
+    "id": "wallpaper-bootstrap-1361",
+    "title": "황토빛 돌 속의 나선",
+    "category": "자연",
+    "style": "실사 접사 · 100mm",
+    "alt": "황토빛 석회암 한가운데에 암모나이트의 나선형 화석 자국이 남아 있다",
+    "tags": [
+      "자연",
+      "실사 접사 · 100mm",
+      "황토빛",
+      "돌",
+      "속의",
+      "나선"
+    ],
+    "date": "2026-12-12",
+    "description": "황토빛 석회암 한가운데에 암모나이트의 나선형 화석 자국이 남아 있다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1361-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1361-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1361-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1361-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1360",
+    "title": "겨울 햇살이 든 농구장",
+    "category": "일상",
+    "style": "실사풍 · 50mm 필름",
+    "alt": "나무 그림자가 길게 드리운 초록색 농구장에 낡은 골대가 서 있고 뒤편으로 앙상한 나무와 맑은 하늘이 보인다",
+    "tags": [
+      "일상",
+      "실사풍 · 50mm 필름",
+      "겨울",
+      "햇살이",
+      "든",
+      "농구장"
+    ],
+    "date": "2026-12-12",
+    "description": "나무 그림자가 길게 드리운 초록색 농구장에 낡은 골대가 서 있고 뒤편으로 앙상한 나무와 맑은 하늘이 보인다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1360-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1360-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1360-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1360-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1359",
+    "title": "쪽빛 종이의 노란 틈",
+    "category": "추상",
+    "style": "종이 조형 실사풍 · 70mm",
+    "alt": "어두운 쪽빛 바탕 앞에 주름 잡힌 파란 종이가 서 있고 접힌 틈 사이로 노란 띠가 보인다",
+    "tags": [
+      "추상",
+      "종이 조형 실사풍 · 70mm",
+      "쪽빛",
+      "종이의",
+      "노란",
+      "틈"
+    ],
+    "date": "2026-12-12",
+    "description": "어두운 쪽빛 바탕 앞에 주름 잡힌 파란 종이가 서 있고 접힌 틈 사이로 노란 띠가 보인다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1359-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1359-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1359-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1359-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1358",
     "title": "일요일의 레코드 가게",
     "category": "인물",
