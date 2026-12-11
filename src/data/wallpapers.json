@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1350",
+    "title": "운하 다리 아래의 주황 보트",
+    "category": "도시",
+    "style": "실사풍 · 35mm",
+    "alt": "겨울 새벽, 안개가 낀 푸른 철교 아래 오렌지색 보트 한 척이 줄에 매여 물에 비친다.",
+    "tags": [
+      "도시",
+      "실사풍 · 35mm",
+      "운하",
+      "다리",
+      "아래의",
+      "주황",
+      "보트"
+    ],
+    "date": "2026-12-12",
+    "description": "겨울 새벽, 안개가 낀 푸른 철교 아래 오렌지색 보트 한 척이 줄에 매여 물에 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1350-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1350-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1350-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1350-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1349",
+    "title": "구름을 표로 받는 버스",
+    "category": "이야기",
+    "style": "2D 애니메이션 콘셉트",
+    "alt": "보랏빛 저녁 언덕에 선 노란 버스 앞에서 별 모양 여행자가 기사에게 작은 구름을 표로 건넨다.",
+    "tags": [
+      "이야기",
+      "2D 애니메이션 콘셉트",
+      "구름을",
+      "표로",
+      "받는",
+      "버스"
+    ],
+    "date": "2026-12-12",
+    "description": "보랏빛 저녁 언덕에 선 노란 버스 앞에서 별 모양 여행자가 기사에게 작은 구름을 표로 건넨다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1349-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1349-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1349-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1349-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1348",
+    "title": "낙엽송 뿌리 아래 흰 족제비",
+    "category": "자연",
+    "style": "실사 · 135mm 필름",
+    "alt": "서리 낀 낙엽송 뿌리 아래에서 눈 밖을 바라보는 겨울털 흰 족제비",
+    "tags": [
+      "자연",
+      "실사 · 135mm 필름",
+      "낙엽송",
+      "뿌리",
+      "아래",
+      "흰",
+      "족제비"
+    ],
+    "date": "2026-12-12",
+    "description": "서리 낀 낙엽송 뿌리 아래에서 눈 밖을 바라보는 겨울털 흰 족제비. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1348-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1348-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1348-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1348-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1347",
     "title": "청자 접시에 담은 호두 곶감말이",
     "category": "음식",
