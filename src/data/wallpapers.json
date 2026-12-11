@@ -1,5 +1,93 @@
 [
   {
+    "id": "wallpaper-bootstrap-1328",
+    "title": "빗방울 너머, 막차를 마친 기사",
+    "category": "인물",
+    "style": "실사",
+    "alt": "빗방울 맺힌 버스 창과 주황색 차고지 불빛 아래 앉아 있는 가상의 기사 사진풍 이미지",
+    "tags": [
+      "인물",
+      "실사",
+      "빗방울",
+      "너머,",
+      "막차를",
+      "마친",
+      "기사"
+    ],
+    "date": "2026-12-11",
+    "description": "빗방울 맺힌 버스 창과 주황색 차고지 불빛 아래 앉아 있는 가상의 기사 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1328-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1328-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1328-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1328-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1327",
+    "title": "찻잔 의자를 꿰매는 주머니 수달",
+    "category": "캐릭터",
+    "style": "펠트 스톱모션",
+    "alt": "작은 수달이 천으로 만든 찻잔 모양 의자를 꿰매는 가상의 펠트 공방",
+    "tags": [
+      "캐릭터",
+      "펠트 스톱모션",
+      "찻잔",
+      "의자를",
+      "꿰매는",
+      "주머니",
+      "수달"
+    ],
+    "date": "2026-12-11",
+    "description": "작은 수달이 천으로 만든 찻잔 모양 의자를 꿰매는 가상의 펠트 공방. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1327-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1327-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1327-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1327-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1326",
     "title": "푸른 빙하 동굴 너머 사프란빛 새벽",
     "category": "풍경",
