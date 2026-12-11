@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1344",
+    "title": "겨울 개울에 놓은 빨간 뜨개다리",
+    "category": "이야기",
+    "style": "구아슈 그림책",
+    "alt": "눈이 살짝 내린 개울의 양쪽에서 겨울잠쥐 두 마리가 다홍 털실로 다리를 잇는 그림",
+    "tags": [
+      "이야기",
+      "구아슈 그림책",
+      "겨울",
+      "개울에",
+      "놓은",
+      "빨간",
+      "뜨개다리"
+    ],
+    "date": "2026-12-12",
+    "description": "눈이 살짝 내린 개울의 양쪽에서 겨울잠쥐 두 마리가 다홍 털실로 다리를 잇는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1344-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1344-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1344-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1344-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1343",
+    "title": "아무도 오기 전 빙판을 고르는 차",
+    "category": "일상",
+    "style": "실사 · 35mm 새벽",
+    "alt": "보랏빛 새벽 안개가 깔린 야외 링크에서 노란 정빙차의 주황 불빛이 얼음에 비치는 모습",
+    "tags": [
+      "일상",
+      "실사 · 35mm 새벽",
+      "아무도",
+      "오기",
+      "전",
+      "빙판을",
+      "고르는",
+      "차"
+    ],
+    "date": "2026-12-12",
+    "description": "보랏빛 새벽 안개가 깔린 야외 링크에서 노란 정빙차의 주황 불빛이 얼음에 비치는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1343-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1343-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1343-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1343-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1342",
+    "title": "소금기를 머금은 황동 잠수 헬멧",
+    "category": "정물",
+    "style": "실사 · 85mm 필름",
+    "alt": "짙은 남색 천 위에 놓인 녹청과 소금 자국이 남은 황동 잠수 헬멧과 짧은 밧줄",
+    "tags": [
+      "정물",
+      "실사 · 85mm 필름",
+      "소금기를",
+      "머금은",
+      "황동",
+      "잠수",
+      "헬멧"
+    ],
+    "date": "2026-12-12",
+    "description": "짙은 남색 천 위에 놓인 녹청과 소금 자국이 남은 황동 잠수 헬멧과 짧은 밧줄. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1342-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1342-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1342-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1342-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1341",
     "title": "온실의 마지막 햇살과 양철 물뿌리개",
     "category": "일상",
