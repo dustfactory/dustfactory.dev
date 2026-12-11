@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1312",
+    "title": "김 오르는 버섯 만두",
+    "category": "음식",
+    "style": "실사",
+    "alt": "붉은 그릇 위 검은 숟가락에 김이 오르는 버섯 만두가 한 알 놓여 있다.",
+    "tags": [
+      "음식",
+      "실사",
+      "김",
+      "오르는",
+      "버섯",
+      "만두"
+    ],
+    "date": "2026-12-11",
+    "description": "붉은 그릇 위 검은 숟가락에 김이 오르는 버섯 만두가 한 알 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1312-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1312-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1312-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1312-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1311",
+    "title": "비에 젖은 관측소 입구",
+    "category": "건축",
+    "style": "실사",
+    "alt": "짙은 안개 속 둥근 콘크리트 건물의 주황색 문이 젖은 바닥에 반사되어 있다.",
+    "tags": [
+      "건축",
+      "실사",
+      "비에",
+      "젖은",
+      "관측소",
+      "입구"
+    ],
+    "date": "2026-12-11",
+    "description": "짙은 안개 속 둥근 콘크리트 건물의 주황색 문이 젖은 바닥에 반사되어 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1311-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1311-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1311-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1311-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1310",
+    "title": "김 서린 온실의 작은 창",
+    "category": "일상",
+    "style": "실사",
+    "alt": "겨자색 셔츠를 입은 사람이 겨울 온실 창의 김을 닦고 있다. 창 아래 선반에는 붉은 제라늄 화분이 놓여 있다.",
+    "tags": [
+      "일상",
+      "실사",
+      "김",
+      "서린",
+      "온실의",
+      "작은",
+      "창"
+    ],
+    "date": "2026-12-11",
+    "description": "겨자색 셔츠를 입은 사람이 겨울 온실 창의 김을 닦고 있다. 창 아래 선반에는 붉은 제라늄 화분이 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1310-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1310-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1310-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1310-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1309",
     "title": "눈 내리는 밤의 꽃집 창",
     "category": "도시",
