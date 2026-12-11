@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1356",
+    "title": "안개 속 흰 급수탑",
+    "category": "건축",
+    "style": "실사풍 · 50mm",
+    "alt": "푸르스름한 겨울 안개와 눈으로 덮인 평지에 오래된 흰 콘크리트 급수탑 한 채가 서 있다.",
+    "tags": [
+      "건축",
+      "실사풍 · 50mm",
+      "안개",
+      "속",
+      "흰",
+      "급수탑"
+    ],
+    "date": "2026-12-12",
+    "description": "푸르스름한 겨울 안개와 눈으로 덮인 평지에 오래된 흰 콘크리트 급수탑 한 채가 서 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1356-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1356-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1356-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1356-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1355",
+    "title": "스모크 유리 위 황금빛 테이프",
+    "category": "제품",
+    "style": "스튜디오 사진풍 · 85mm",
+    "alt": "어두운 녹빛 유리 위에서 금빛 테이프 한 롤이 투명한 끝을 구부린 채 빛을 반사한다.",
+    "tags": [
+      "제품",
+      "스튜디오 사진풍 · 85mm",
+      "스모크",
+      "유리",
+      "위",
+      "황금빛",
+      "테이프"
+    ],
+    "date": "2026-12-12",
+    "description": "어두운 녹빛 유리 위에서 금빛 테이프 한 롤이 투명한 끝을 구부린 채 빛을 반사한다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1355-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1355-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1355-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1355-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1354",
+    "title": "오리나무 가지의 서리 구슬",
+    "category": "자연",
+    "style": "접사 사진풍 · 90mm",
+    "alt": "어두운 푸른 새벽을 배경으로 오리나무 두 가지 사이의 거미줄에 작은 서리 알갱이가 모여 있다.",
+    "tags": [
+      "자연",
+      "접사 사진풍 · 90mm",
+      "오리나무",
+      "가지의",
+      "서리",
+      "구슬"
+    ],
+    "date": "2026-12-12",
+    "description": "어두운 푸른 새벽을 배경으로 오리나무 두 가지 사이의 거미줄에 작은 서리 알갱이가 모여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1354-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1354-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1354-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1354-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1353",
     "title": "종이 달을 꿰매는 박쥐",
     "category": "이야기",
