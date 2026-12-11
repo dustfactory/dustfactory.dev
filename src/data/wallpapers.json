@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1321",
+    "title": "보랏빛 새벽이 고인 겨울 갯벌",
+    "category": "풍경",
+    "style": "실사",
+    "alt": "서리 낀 갈대 사이로 휘어진 물길이 보랏빛 새벽 하늘을 비추는 겨울 갯벌 풍경",
+    "tags": [
+      "풍경",
+      "실사",
+      "보랏빛",
+      "새벽이",
+      "고인",
+      "겨울",
+      "갯벌"
+    ],
+    "date": "2026-12-11",
+    "description": "서리 낀 갈대 사이로 휘어진 물길이 보랏빛 새벽 하늘을 비추는 겨울 갯벌 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1321-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1321-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1321-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1321-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1320",
+    "title": "오래 신은 가죽 부츠를 꿰매는 손",
+    "category": "일상",
+    "style": "실사",
+    "alt": "낡은 가죽 부츠에 실을 꿰는 손과 나무 작업대 위의 실타래를 따뜻한 불빛 아래 담은 사진풍 이미지",
+    "tags": [
+      "일상",
+      "실사",
+      "오래",
+      "신은",
+      "가죽",
+      "부츠를",
+      "꿰매는",
+      "손"
+    ],
+    "date": "2026-12-11",
+    "description": "낡은 가죽 부츠에 실을 꿰는 손과 나무 작업대 위의 실타래를 따뜻한 불빛 아래 담은 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1320-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1320-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1320-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1320-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1319",
+    "title": "벽돌 아치 너머 눈 덮인 마당",
+    "category": "건축",
+    "style": "실사",
+    "alt": "붉은 벽돌 회랑의 아치 너머로 아침 햇살과 눈 덮인 마당이 보이는 사진풍 이미지",
+    "tags": [
+      "건축",
+      "실사",
+      "벽돌",
+      "아치",
+      "너머",
+      "눈",
+      "덮인",
+      "마당"
+    ],
+    "date": "2026-12-11",
+    "description": "붉은 벽돌 회랑의 아치 너머로 아침 햇살과 눈 덮인 마당이 보이는 사진풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1319-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1319-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1319-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1319-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1318",
     "title": "파란 유리병에 비친 겨울 햇살",
     "category": "정물",
