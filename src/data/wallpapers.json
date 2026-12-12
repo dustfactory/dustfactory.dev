@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1410",
+    "title": "서리 내린 부들밭의 흰 백로",
+    "category": "자연",
+    "style": "실사 사진풍",
+    "alt": "안개가 내려앉은 겨울 물가에서 흰 백로 한 마리가 갈색 부들 사이에 서 있다.",
+    "tags": [
+      "자연",
+      "실사 사진풍",
+      "서리",
+      "내린",
+      "부들밭의",
+      "흰",
+      "백로"
+    ],
+    "date": "2026-12-13",
+    "description": "안개가 내려앉은 겨울 물가에서 흰 백로 한 마리가 갈색 부들 사이에 서 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1410-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1410-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1410-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1410-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1409",
+    "title": "푸른 새벽 오래된 보행 육교",
+    "category": "건축",
+    "style": "실사 사진풍",
+    "alt": "푸른 새벽빛 아래 오래된 철제 육교의 난간과 계단이 겹쳐 보이고, 멀리 가로등 하나가 따뜻하게 빛난다.",
+    "tags": [
+      "건축",
+      "실사 사진풍",
+      "푸른",
+      "새벽",
+      "오래된",
+      "보행",
+      "육교"
+    ],
+    "date": "2026-12-13",
+    "description": "푸른 새벽빛 아래 오래된 철제 육교의 난간과 계단이 겹쳐 보이고, 멀리 가로등 하나가 따뜻하게 빛난다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1409-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1409-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1409-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1409-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1408",
+    "title": "주물 팬에 구운 버터 사과 반쪽",
+    "category": "음식",
+    "style": "실사 사진풍",
+    "alt": "검은 주물 팬 가운데 노릇하게 구운 사과 반쪽 두 개가 놓여 있고, 가장자리에 갈색 버터와 타임 잎이 보인다.",
+    "tags": [
+      "음식",
+      "실사 사진풍",
+      "주물",
+      "팬에",
+      "구운",
+      "버터",
+      "사과",
+      "반쪽"
+    ],
+    "date": "2026-12-13",
+    "description": "검은 주물 팬 가운데 노릇하게 구운 사과 반쪽 두 개가 놓여 있고, 가장자리에 갈색 버터와 타임 잎이 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1408-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1408-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1408-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1408-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1407",
     "title": "고래 그림자가 지나가는 해저 자전거 정류장",
     "category": "상상",
