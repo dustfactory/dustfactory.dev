@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1367",
+    "title": "호수 얼음 위 붉은 나무 썰매",
+    "category": "풍경·일상",
+    "style": "실사·필름 사진",
+    "alt": "나무 썰매를 끄는 사람이 옅은 햇빛에 빛나는 얼어붙은 호수 위로 걸어가는 겨울 풍경",
+    "tags": [
+      "풍경·일상",
+      "실사·필름 사진",
+      "호수",
+      "얼음",
+      "위",
+      "붉은",
+      "나무",
+      "썰매"
+    ],
+    "date": "2026-12-12",
+    "description": "나무 썰매를 끄는 사람이 옅은 햇빛에 빛나는 얼어붙은 호수 위로 걸어가는 겨울 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1367-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1367-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1367-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1367-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1366",
+    "title": "살구빛 새벽과 서리 낀 트램 정류장",
+    "category": "도시·건축",
+    "style": "실사·필름 사진",
+    "alt": "서리가 낀 초록 지붕 트램 정류장 뒤로 살구색 새벽빛이 번지고 젖은 선로가 반짝이는 풍경",
+    "tags": [
+      "도시·건축",
+      "실사·필름 사진",
+      "살구빛",
+      "새벽과",
+      "서리",
+      "낀",
+      "트램",
+      "정류장"
+    ],
+    "date": "2026-12-12",
+    "description": "서리가 낀 초록 지붕 트램 정류장 뒤로 살구색 새벽빛이 번지고 젖은 선로가 반짝이는 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1366-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1366-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1366-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1366-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1365",
+    "title": "붉은 탁자 위 녹색 다이얼 전화기",
+    "category": "제품",
+    "style": "실사풍 · 70mm 필름",
+    "alt": "창빛이 드는 붉은 탁자 위에 올리브색 다이얼 전화기와 말린 수화기 줄이 놓여 있다",
+    "tags": [
+      "제품",
+      "실사풍 · 70mm 필름",
+      "붉은",
+      "탁자",
+      "위",
+      "녹색",
+      "다이얼",
+      "전화기"
+    ],
+    "date": "2026-12-12",
+    "description": "창빛이 드는 붉은 탁자 위에 올리브색 다이얼 전화기와 말린 수화기 줄이 놓여 있다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1365-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1365-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1365-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1365-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1364",
     "title": "도서관 수레에 올라탄 구름 유령",
     "category": "이야기",
