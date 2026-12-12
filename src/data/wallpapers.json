@@ -1,5 +1,48 @@
 [
   {
+    "id": "wallpaper-bootstrap-1403",
+    "title": "눈구름을 접는 종이 용",
+    "category": "캐릭터",
+    "style": "페이퍼 아트",
+    "alt": "청회색 스케치북 위에서 접힌 종이 용이 작은 흰 눈구름을 올려다본다. 배경에는 새벽빛이 퍼져 있다.",
+    "tags": [
+      "캐릭터",
+      "페이퍼 아트",
+      "눈구름을",
+      "접는",
+      "종이",
+      "용"
+    ],
+    "date": "2026-12-13",
+    "description": "청회색 스케치북 위에서 접힌 종이 용이 작은 흰 눈구름을 올려다본다. 배경에는 새벽빛이 퍼져 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1403-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1403-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1403-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1403-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1402",
     "title": "겨울 안개 속 노란 수문",
     "category": "건축",
