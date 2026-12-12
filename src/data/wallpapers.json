@@ -1,5 +1,92 @@
 [
   {
+    "id": "wallpaper-bootstrap-1372",
+    "title": "작은 구름을 복사하는 빗개구리",
+    "category": "캐릭터·판타지",
+    "style": "셀 애니메이션",
+    "alt": "짙은 남색 복사실에서 보라색 스카프를 두른 개구리가 작은 빗구름과 복사기를 바라보는 장면",
+    "tags": [
+      "캐릭터·판타지",
+      "셀 애니메이션",
+      "작은",
+      "구름을",
+      "복사하는",
+      "빗개구리"
+    ],
+    "date": "2026-12-12",
+    "description": "짙은 남색 복사실에서 보라색 스카프를 두른 개구리가 작은 빗구름과 복사기를 바라보는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1372-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1372-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1372-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1372-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1371",
+    "title": "해질녘 청록 원단을 재는 재단사",
+    "category": "일상·인물",
+    "style": "실사·필름 사진풍",
+    "alt": "푸른 저녁의 작업실 창 안에서 주황색 등 아래 재단사가 청록 원단의 길이를 재는 장면",
+    "tags": [
+      "일상·인물",
+      "실사·필름 사진풍",
+      "해질녘",
+      "청록",
+      "원단을",
+      "재는",
+      "재단사"
+    ],
+    "date": "2026-12-12",
+    "description": "푸른 저녁의 작업실 창 안에서 주황색 등 아래 재단사가 청록 원단의 길이를 재는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1371-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1371-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1371-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1371-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1370",
     "title": "창가의 호두나무 월병 틀",
     "category": "음식·정물",
