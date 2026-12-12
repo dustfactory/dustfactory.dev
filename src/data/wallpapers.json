@@ -1,5 +1,96 @@
 [
   {
+    "id": "wallpaper-bootstrap-1407",
+    "title": "고래 그림자가 지나가는 해저 자전거 정류장",
+    "category": "상상",
+    "style": "애니메틱",
+    "alt": "푸른 수중 정류장에 작은 민트색 자전거 한 대가 세워져 있고, 위로 큰 고래 그림자와 햇빛이 지나간다.",
+    "tags": [
+      "상상",
+      "애니메틱",
+      "고래",
+      "그림자가",
+      "지나가는",
+      "해저",
+      "자전거",
+      "정류장"
+    ],
+    "date": "2026-12-13",
+    "description": "푸른 수중 정류장에 작은 민트색 자전거 한 대가 세워져 있고, 위로 큰 고래 그림자와 햇빛이 지나간다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1407-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1407-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1407-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1407-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1406",
+    "title": "빈티지 주황 랜턴과 눈 위의 푸른 그림자",
+    "category": "사물",
+    "style": "실사",
+    "alt": "푸른 새벽의 눈 위에 주황색 금속 랜턴이 놓여 있고, 랜턴의 짙은 그림자가 왼쪽으로 길게 드리운다.",
+    "tags": [
+      "사물",
+      "실사",
+      "빈티지",
+      "주황",
+      "랜턴과",
+      "눈",
+      "위의",
+      "푸른",
+      "그림자"
+    ],
+    "date": "2026-12-13",
+    "description": "푸른 새벽의 눈 위에 주황색 금속 랜턴이 놓여 있고, 랜턴의 짙은 그림자가 왼쪽으로 길게 드리운다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1406-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1406-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1406-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1406-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1405",
     "title": "복숭아빛 안개가 깔린 석회암 계단",
     "category": "풍경",
