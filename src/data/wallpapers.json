@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1416",
+    "title": "노을 속 잃어버린 분을 고치는 가게",
+    "category": "캐릭터",
+    "style": "애니메이션 콘셉트",
+    "alt": "모래시계 수리 가게의 작은 주인이 석양이 남은 작업창에서 모래시계 하나를 들여다보는 장면",
+    "tags": [
+      "캐릭터",
+      "애니메이션 콘셉트",
+      "노을",
+      "속",
+      "잃어버린",
+      "분을",
+      "고치는",
+      "가게"
+    ],
+    "date": "2026-12-13",
+    "description": "모래시계 수리 가게의 작은 주인이 석양이 남은 작업창에서 모래시계 하나를 들여다보는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1416-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1416-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1416-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1416-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1415",
+    "title": "흰 도서관 안뜰에 번지는 빗물 고리",
+    "category": "건축",
+    "style": "실사 사진풍",
+    "alt": "둥근 천창이 있는 흰 벽의 도서관 안뜰에 빗물이 고이고, 잔잔한 동심원이 퍼지는 풍경",
+    "tags": [
+      "건축",
+      "실사 사진풍",
+      "흰",
+      "도서관",
+      "안뜰에",
+      "번지는",
+      "빗물",
+      "고리"
+    ],
+    "date": "2026-12-13",
+    "description": "둥근 천창이 있는 흰 벽의 도서관 안뜰에 빗물이 고이고, 잔잔한 동심원이 퍼지는 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1415-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1415-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1415-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1415-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1414",
+    "title": "푸른 식탁보 위 귤껍질 별",
+    "category": "음식",
+    "style": "실사 사진풍",
+    "alt": "짙푸른 리넨 식탁보 위에 갓 깐 귤과 별처럼 펼쳐진 주황빛 껍질이 놓인 겨울 정물",
+    "tags": [
+      "음식",
+      "실사 사진풍",
+      "푸른",
+      "식탁보",
+      "위",
+      "귤껍질",
+      "별"
+    ],
+    "date": "2026-12-13",
+    "description": "짙푸른 리넨 식탁보 위에 갓 깐 귤과 별처럼 펼쳐진 주황빛 껍질이 놓인 겨울 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1414-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1414-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1414-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1414-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1413",
     "title": "얼어붙은 하구의 나무 산책로",
     "category": "풍경",
