@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1401",
+    "title": "솔방울 가장자리에 맺힌 첫서리",
+    "category": "자연",
+    "style": "매크로 필름 사진",
+    "alt": "햇빛이 닿기 전, 솔송나무 솔방울의 갈색 비늘을 따라 작은 흰 서리 결정이 줄지어 있다.",
+    "tags": [
+      "자연",
+      "매크로 필름 사진",
+      "솔방울",
+      "가장자리에",
+      "맺힌",
+      "첫서리"
+    ],
+    "date": "2026-12-12",
+    "description": "햇빛이 닿기 전, 솔송나무 솔방울의 갈색 비늘을 따라 작은 흰 서리 결정이 줄지어 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1401-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1401-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1401-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1401-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1400",
+    "title": "자정에 만두를 찌는 펠트 로봇",
+    "category": "캐릭터",
+    "style": "펠트 스톱모션",
+    "alt": "오래된 남색 노점에서 둥근 펠트 로봇이 대나무 찜기 뚜껑을 들고 있다. 만두와 솜으로 만든 김이 따뜻한 조명을 받는다.",
+    "tags": [
+      "캐릭터",
+      "펠트 스톱모션",
+      "자정에",
+      "만두를",
+      "찌는",
+      "펠트",
+      "로봇"
+    ],
+    "date": "2026-12-12",
+    "description": "오래된 남색 노점에서 둥근 펠트 로봇이 대나무 찜기 뚜껑을 들고 있다. 만두와 솜으로 만든 김이 따뜻한 조명을 받는다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1400-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1400-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1400-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1400-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1399",
+    "title": "은빛 갯벌 위의 굴 바구니",
+    "category": "풍경",
+    "style": "항공 필름 사진",
+    "alt": "은빛으로 빛나는 갯벌 물길 옆에 삼각형으로 놓인 짙은 초록색 굴 바구니 세 개.",
+    "tags": [
+      "풍경",
+      "항공 필름 사진",
+      "은빛",
+      "갯벌",
+      "위의",
+      "굴",
+      "바구니"
+    ],
+    "date": "2026-12-12",
+    "description": "은빛으로 빛나는 갯벌 물길 옆에 삼각형으로 놓인 짙은 초록색 굴 바구니 세 개.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1399-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1399-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1399-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1399-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1398",
     "title": "올리브빛 창가의 오래된 입체경",
     "category": "제품",
