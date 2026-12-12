@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1386",
+    "title": "초록 수조의 작은 레몬빛 잠수함",
+    "category": "미니어처",
+    "style": "클레이 애니메이션",
+    "alt": "초록빛 수조에서 노란 점토 잠수함이 부채 모양 산호 위에 떠 있고, 잠망경 앞에 작은 기포가 올라간다.",
+    "tags": [
+      "미니어처",
+      "클레이 애니메이션",
+      "초록",
+      "수조의",
+      "작은",
+      "레몬빛",
+      "잠수함"
+    ],
+    "date": "2026-12-12",
+    "description": "초록빛 수조에서 노란 점토 잠수함이 부채 모양 산호 위에 떠 있고, 잠망경 앞에 작은 기포가 올라간다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1386-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1386-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1386-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1386-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1385",
+    "title": "유리 그릇에 담은 겨울 동치미",
+    "category": "음식",
+    "style": "실사 사진",
+    "alt": "짙은 초록색 천 위에 놓인 유리 그릇에 옅은 동치미 국물과 흰 무, 초록 파, 붉은 고추가 담겨 있다.",
+    "tags": [
+      "음식",
+      "실사 사진",
+      "유리",
+      "그릇에",
+      "담은",
+      "겨울",
+      "동치미"
+    ],
+    "date": "2026-12-12",
+    "description": "짙은 초록색 천 위에 놓인 유리 그릇에 옅은 동치미 국물과 흰 무, 초록 파, 붉은 고추가 담겨 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1385-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1385-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1385-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1385-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1384",
+    "title": "안개 낀 물가의 가마우지",
+    "category": "동물",
+    "style": "실사 사진",
+    "alt": "옅은 분홍빛 새벽 안개 속에서 검은 가마우지가 이끼 낀 나무 기둥에 앉아 오른쪽을 바라본다.",
+    "tags": [
+      "동물",
+      "실사 사진",
+      "안개",
+      "낀",
+      "물가의",
+      "가마우지"
+    ],
+    "date": "2026-12-12",
+    "description": "옅은 분홍빛 새벽 안개 속에서 검은 가마우지가 이끼 낀 나무 기둥에 앉아 오른쪽을 바라본다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1384-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1384-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1384-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1384-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1383",
     "title": "겨울 창가의 도예가",
     "category": "인물",
