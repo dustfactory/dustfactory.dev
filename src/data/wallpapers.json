@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1392",
+    "title": "달 궤도의 도자기 차 정거장",
+    "category": "상상",
+    "style": "클레이 애니메이션",
+    "alt": "푸른 달 위를 떠가는 찻주전자 모양의 도자기 정거장과 따뜻한 빛을 내는 둥근 창",
+    "tags": [
+      "상상",
+      "클레이 애니메이션",
+      "달",
+      "궤도의",
+      "도자기",
+      "차",
+      "정거장"
+    ],
+    "date": "2026-12-12",
+    "description": "푸른 달 위를 떠가는 찻주전자 모양의 도자기 정거장과 따뜻한 빛을 내는 둥근 창. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1392-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1392-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1392-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1392-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1391",
+    "title": "분홍 염전의 작은 양수장",
+    "category": "풍경",
+    "style": "실사 사진풍",
+    "alt": "분홍빛이 감도는 염전 한가운데의 작은 황토색 양수장과 잔잔한 물에 비친 모습",
+    "tags": [
+      "풍경",
+      "실사 사진풍",
+      "분홍",
+      "염전의",
+      "작은",
+      "양수장"
+    ],
+    "date": "2026-12-12",
+    "description": "분홍빛이 감도는 염전 한가운데의 작은 황토색 양수장과 잔잔한 물에 비친 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1391-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1391-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1391-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1391-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1390",
+    "title": "오후 햇살 속 코발트 선풍기",
+    "category": "제품",
+    "style": "실사 사진",
+    "alt": "나무 탁자 위에 둥근 황동 보호틀과 크림색 날개가 달린 파란 선풍기가 놓여 있고, 벽에 창틀 그림자가 비친다.",
+    "tags": [
+      "제품",
+      "실사 사진",
+      "오후",
+      "햇살",
+      "속",
+      "코발트",
+      "선풍기"
+    ],
+    "date": "2026-12-12",
+    "description": "나무 탁자 위에 둥근 황동 보호틀과 크림색 날개가 달린 파란 선풍기가 놓여 있고, 벽에 창틀 그림자가 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1390-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1390-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1390-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1390-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1389",
     "title": "서리 내린 과수원의 짚옷",
     "category": "자연",
