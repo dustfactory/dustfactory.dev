@@ -1,5 +1,90 @@
 [
   {
+    "id": "wallpaper-bootstrap-1383",
+    "title": "겨울 창가의 도예가",
+    "category": "인물",
+    "style": "실사 사진",
+    "alt": "은빛 머리의 도예가가 남색 앞치마를 입고 겨울빛이 드는 작업실에서 크림색 항아리 곁에 앉아 있다.",
+    "tags": [
+      "인물",
+      "실사 사진",
+      "겨울",
+      "창가의",
+      "도예가"
+    ],
+    "date": "2026-12-12",
+    "description": "은빛 머리의 도예가가 남색 앞치마를 입고 겨울빛이 드는 작업실에서 크림색 항아리 곁에 앉아 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1383-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1383-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1383-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1383-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1382",
+    "title": "오로라를 그리는 구름 화가",
+    "category": "캐릭터",
+    "style": "과슈 일러스트",
+    "alt": "겨자색 목도리를 두른 파란 캐릭터가 구름 위 썰매에 앉아 붓으로 보랏빛 오로라를 그린다.",
+    "tags": [
+      "캐릭터",
+      "과슈 일러스트",
+      "오로라를",
+      "그리는",
+      "구름",
+      "화가"
+    ],
+    "date": "2026-12-12",
+    "description": "겨자색 목도리를 두른 파란 캐릭터가 구름 위 썰매에 앉아 붓으로 보랏빛 오로라를 그린다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1382-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1382-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1382-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1382-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1381",
     "title": "새벽 식당의 붉은 둥근 창",
     "category": "도시",
