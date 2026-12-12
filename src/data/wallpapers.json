@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1395",
+    "title": "새벽 세탁소의 민트빛 창",
+    "category": "도시",
+    "style": "실사 사진풍",
+    "alt": "비에 젖은 보도에 민트빛이 비치고, 문 안쪽에 세탁기와 작은 노란 램프가 보이는 새벽 세탁소",
+    "tags": [
+      "도시",
+      "실사 사진풍",
+      "새벽",
+      "세탁소의",
+      "민트빛",
+      "창"
+    ],
+    "date": "2026-12-12",
+    "description": "비에 젖은 보도에 민트빛이 비치고, 문 안쪽에 세탁기와 작은 노란 램프가 보이는 새벽 세탁소. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1395-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1395-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1395-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1395-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1394",
+    "title": "붉은 고산 관목 사이의 뇌조",
+    "category": "자연",
+    "style": "실사 사진풍",
+    "alt": "첫눈과 붉은 관목이 섞인 바위 위에 서 있는 흰색과 회갈색 뇌조",
+    "tags": [
+      "자연",
+      "실사 사진풍",
+      "붉은",
+      "고산",
+      "관목",
+      "사이의",
+      "뇌조"
+    ],
+    "date": "2026-12-12",
+    "description": "첫눈과 붉은 관목이 섞인 바위 위에 서 있는 흰색과 회갈색 뇌조. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1394-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1394-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1394-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1394-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1393",
+    "title": "검은 철판의 펄슈거 와플",
+    "category": "음식",
+    "style": "실사 사진풍",
+    "alt": "검은 철판 중앙에 놓인 리에주 와플의 노릇한 표면과 밝은 설탕 알갱이",
+    "tags": [
+      "음식",
+      "실사 사진풍",
+      "검은",
+      "철판의",
+      "펄슈거",
+      "와플"
+    ],
+    "date": "2026-12-12",
+    "description": "검은 철판 중앙에 놓인 리에주 와플의 노릇한 표면과 밝은 설탕 알갱이. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1393-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1393-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1393-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1393-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1392",
     "title": "달 궤도의 도자기 차 정거장",
     "category": "상상",
