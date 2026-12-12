@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1413",
+    "title": "얼어붙은 하구의 나무 산책로",
+    "category": "풍경",
+    "style": "실사 사진풍",
+    "alt": "회청색 겨울 하구의 얼음 위로 나무 산책로가 분홍빛 새벽 안개 속까지 뻗어 있는 풍경",
+    "tags": [
+      "풍경",
+      "실사 사진풍",
+      "얼어붙은",
+      "하구의",
+      "나무",
+      "산책로"
+    ],
+    "date": "2026-12-13",
+    "description": "회청색 겨울 하구의 얼음 위로 나무 산책로가 분홍빛 새벽 안개 속까지 뻗어 있는 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1413-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1413-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1413-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1413-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1412",
+    "title": "서리 낀 창가, 제빵사의 첫 아침",
+    "category": "인물",
+    "style": "실사 사진풍",
+    "alt": "서리가 어린 빵집 창가에서 앞치마를 두른 제빵사가 둥근 빵을 앞에 두고 아침빛이 드는 쪽을 바라본다.",
+    "tags": [
+      "인물",
+      "실사 사진풍",
+      "서리",
+      "낀",
+      "창가,",
+      "제빵사의",
+      "첫",
+      "아침"
+    ],
+    "date": "2026-12-13",
+    "description": "서리가 어린 빵집 창가에서 앞치마를 두른 제빵사가 둥근 빵을 앞에 두고 아침빛이 드는 쪽을 바라본다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1412-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1412-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1412-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1412-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1411",
+    "title": "옥상 빨랫줄 아래 햇볕 기다리는 고양이",
+    "category": "작은 이야기",
+    "style": "과슈 애니메이션",
+    "alt": "파스텔빛 도심 옥상에서 빨랫줄 아래 고양이가 앉아 있고, 주황빛 아침 햇살이 바닥에 내려앉는다.",
+    "tags": [
+      "작은 이야기",
+      "과슈 애니메이션",
+      "옥상",
+      "빨랫줄",
+      "아래",
+      "햇볕",
+      "기다리는",
+      "고양이"
+    ],
+    "date": "2026-12-13",
+    "description": "파스텔빛 도심 옥상에서 빨랫줄 아래 고양이가 앉아 있고, 주황빛 아침 햇살이 바닥에 내려앉는다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1411-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1411-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1411-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1411-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1410",
     "title": "서리 내린 부들밭의 흰 백로",
     "category": "자연",
