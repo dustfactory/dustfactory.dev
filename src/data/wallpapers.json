@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1375",
+    "title": "눈 내린 골목의 호박빛 목욕탕",
+    "category": "건축",
+    "style": "실사 야경 · 35mm 필름",
+    "alt": "옛 동네 목욕탕의 호박빛 유리문이 눈 내린 푸른 골목의 젖은 바닥에 비친다.",
+    "tags": [
+      "건축",
+      "실사 야경 · 35mm 필름",
+      "눈",
+      "내린",
+      "골목의",
+      "호박빛",
+      "목욕탕"
+    ],
+    "date": "2026-12-12",
+    "description": "옛 동네 목욕탕의 호박빛 유리문이 눈 내린 푸른 골목의 젖은 바닥에 비친다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1375-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1375-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1375-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1375-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1374",
+    "title": "정오, 제도대 위 유리 프리즘",
+    "category": "정물",
+    "style": "실사 사진 · 50mm 필름",
+    "alt": "제도대에 놓인 삼각 유리 프리즘이 겨울 햇살을 갈라 종이 위에 작은 무지개를 만든다.",
+    "tags": [
+      "정물",
+      "실사 사진 · 50mm 필름",
+      "정오,",
+      "제도대",
+      "위",
+      "유리",
+      "프리즘"
+    ],
+    "date": "2026-12-12",
+    "description": "제도대에 놓인 삼각 유리 프리즘이 겨울 햇살을 갈라 종이 위에 작은 무지개를 만든다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1374-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1374-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1374-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1374-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1373",
+    "title": "석회동굴 너머 잿빛 바다",
+    "category": "자연",
+    "style": "실사 풍경 · 35mm 필름",
+    "alt": "어두운 석회동굴 입구 너머로 옅은 분홍빛 바다와 물 위의 작은 가마우지가 보이는 풍경",
+    "tags": [
+      "자연",
+      "실사 풍경 · 35mm 필름",
+      "석회동굴",
+      "너머",
+      "잿빛",
+      "바다"
+    ],
+    "date": "2026-12-12",
+    "description": "어두운 석회동굴 입구 너머로 옅은 분홍빛 바다와 물 위의 작은 가마우지가 보이는 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1373-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1373-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1373-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1373-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1372",
     "title": "작은 구름을 복사하는 빗개구리",
     "category": "캐릭터·판타지",
