@@ -1,5 +1,134 @@
 [
   {
+    "id": "wallpaper-bootstrap-1378",
+    "title": "겨울 낙엽송의 호박빛 수지",
+    "category": "자연",
+    "style": "실사 매크로 · 100mm 필름",
+    "alt": "서리가 내려앉은 거친 낙엽송 껍질의 틈에 호박빛 수지 한 방울이 매달려 있다.",
+    "tags": [
+      "자연",
+      "실사 매크로 · 100mm 필름",
+      "겨울",
+      "낙엽송의",
+      "호박빛",
+      "수지"
+    ],
+    "date": "2026-12-12",
+    "description": "서리가 내려앉은 거친 낙엽송 껍질의 틈에 호박빛 수지 한 방울이 매달려 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1378-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1378-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1378-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1378-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1377",
+    "title": "종이 지하철을 기다리는 펠트 두더지",
+    "category": "캐릭터",
+    "style": "펠트 스톱모션 · 미니어처",
+    "alt": "겨자색 모자를 쓴 펠트 두더지가 둥근 등불 옆에서 종이 지도를 펼치고 골판지 터널 속 열차를 기다린다.",
+    "tags": [
+      "캐릭터",
+      "펠트 스톱모션 · 미니어처",
+      "종이",
+      "지하철을",
+      "기다리는",
+      "펠트",
+      "두더지"
+    ],
+    "date": "2026-12-12",
+    "description": "겨자색 모자를 쓴 펠트 두더지가 둥근 등불 옆에서 종이 지도를 펼치고 골판지 터널 속 열차를 기다린다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1377-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1377-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1377-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1377-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1376",
+    "title": "대패와 단풍나무 대팻밥",
+    "category": "정물",
+    "style": "실사 사진 · 50mm 필름",
+    "alt": "나무 작업대 위에 놓인 짙은 녹색 대패 앞으로 얇은 단풍나무 대팻밥이 동그랗게 말려 있다.",
+    "tags": [
+      "정물",
+      "실사 사진 · 50mm 필름",
+      "대패와",
+      "단풍나무",
+      "대팻밥"
+    ],
+    "date": "2026-12-12",
+    "description": "나무 작업대 위에 놓인 짙은 녹색 대패 앞으로 얇은 단풍나무 대팻밥이 동그랗게 말려 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1376-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1376-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1376-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1376-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1375",
     "title": "눈 내린 골목의 호박빛 목욕탕",
     "category": "건축",
