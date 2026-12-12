@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1381",
+    "title": "새벽 식당의 붉은 둥근 창",
+    "category": "도시",
+    "style": "실사 사진",
+    "alt": "청록색 벽 사이 붉은 식당 문에 둥근 창이 있다. 젖은 유리 너머로 불이 켜진 실내와 빈 의자 두 개가 보인다.",
+    "tags": [
+      "도시",
+      "실사 사진",
+      "새벽",
+      "식당의",
+      "붉은",
+      "둥근",
+      "창"
+    ],
+    "date": "2026-12-12",
+    "description": "청록색 벽 사이 붉은 식당 문에 둥근 창이 있다. 젖은 유리 너머로 불이 켜진 실내와 빈 의자 두 개가 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1381-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1381-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1381-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1381-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1380",
+    "title": "알프스 안개의 붉은 곤돌라",
+    "category": "풍경",
+    "style": "실사 산악 · 85mm 필름",
+    "alt": "눈 덮인 전나무와 은빛 산안개 사이로 붉은 곤돌라 한 대가 케이블에 매달려 지나간다.",
+    "tags": [
+      "풍경",
+      "실사 산악 · 85mm 필름",
+      "알프스",
+      "안개의",
+      "붉은",
+      "곤돌라"
+    ],
+    "date": "2026-12-12",
+    "description": "눈 덮인 전나무와 은빛 산안개 사이로 붉은 곤돌라 한 대가 케이블에 매달려 지나간다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1380-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1380-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1380-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1380-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1379",
+    "title": "첫눈이 내린 푸른 테니스 코트",
+    "category": "풍경",
+    "style": "실사 겨울 아침 · 35mm 필름",
+    "alt": "얇게 내린 첫눈 사이로 푸른 테니스 코트의 흰 선과 그물, 나뭇가지의 긴 그림자가 보인다.",
+    "tags": [
+      "풍경",
+      "실사 겨울 아침 · 35mm 필름",
+      "첫눈이",
+      "내린",
+      "푸른",
+      "테니스",
+      "코트"
+    ],
+    "date": "2026-12-12",
+    "description": "얇게 내린 첫눈 사이로 푸른 테니스 코트의 흰 선과 그물, 나뭇가지의 긴 그림자가 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1379-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1379-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1379-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1379-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1378",
     "title": "겨울 낙엽송의 호박빛 수지",
     "category": "자연",
