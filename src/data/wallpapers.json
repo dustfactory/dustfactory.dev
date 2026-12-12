@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1364",
+    "title": "도서관 수레에 올라탄 구름 유령",
+    "category": "이야기",
+    "style": "과슈 애니메이션 스틸",
+    "alt": "문 닫은 도서관의 따뜻한 불빛 아래 작은 구름 유령이 책이 놓인 초록 수레에 올라타 있다",
+    "tags": [
+      "이야기",
+      "과슈 애니메이션 스틸",
+      "도서관",
+      "수레에",
+      "올라탄",
+      "구름",
+      "유령"
+    ],
+    "date": "2026-12-12",
+    "description": "문 닫은 도서관의 따뜻한 불빛 아래 작은 구름 유령이 책이 놓인 초록 수레에 올라타 있다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1364-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1364-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1364-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1364-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1363",
+    "title": "세이지 접시 위 레몬 케이크",
+    "category": "음식",
+    "style": "실사풍 · 65mm",
+    "alt": "아침 햇살이 비치는 리넨 위에 연한 초록 접시와 레몬 케이크가 놓여 있다",
+    "tags": [
+      "음식",
+      "실사풍 · 65mm",
+      "세이지",
+      "접시",
+      "위",
+      "레몬",
+      "케이크"
+    ],
+    "date": "2026-12-12",
+    "description": "아침 햇살이 비치는 리넨 위에 연한 초록 접시와 레몬 케이크가 놓여 있다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1363-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1363-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1363-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1363-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1362",
+    "title": "눈 녹은 저녁의 구릿빛 벤치",
+    "category": "도시",
+    "style": "실사풍 · 45mm",
+    "alt": "푸른 저녁의 빈 정류장에 구릿빛 벤치 하나가 놓였고 젖은 바닥에 노란 조명이 비친다",
+    "tags": [
+      "도시",
+      "실사풍 · 45mm",
+      "눈",
+      "녹은",
+      "저녁의",
+      "구릿빛",
+      "벤치"
+    ],
+    "date": "2026-12-12",
+    "description": "푸른 저녁의 빈 정류장에 구릿빛 벤치 하나가 놓였고 젖은 바닥에 노란 조명이 비친다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1362-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1362-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1362-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1362-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1361",
     "title": "황토빛 돌 속의 나선",
     "category": "자연",
