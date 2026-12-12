@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1419",
+    "title": "다락방 슬라이드 영사기의 빛줄기",
+    "category": "오브제",
+    "style": "실사 사진풍",
+    "alt": "어두운 다락방의 나무 선반에 놓인 오래된 슬라이드 영사기에서 먼지가 보이는 따뜻한 빛이 뻗어 나가는 모습",
+    "tags": [
+      "오브제",
+      "실사 사진풍",
+      "다락방",
+      "슬라이드",
+      "영사기의",
+      "빛줄기"
+    ],
+    "date": "2026-12-13",
+    "description": "어두운 다락방의 나무 선반에 놓인 오래된 슬라이드 영사기에서 먼지가 보이는 따뜻한 빛이 뻗어 나가는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1419-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1419-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1419-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1419-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1418",
+    "title": "서리와 바람 사이 자작나무 꽃이삭",
+    "category": "자연",
+    "style": "실사 사진풍",
+    "alt": "청회색 겨울 숲 앞에 서리가 얹힌 가는 자작나무 가지와 작은 갈색 꽃이삭이 매달려 있는 모습",
+    "tags": [
+      "자연",
+      "실사 사진풍",
+      "서리와",
+      "바람",
+      "사이",
+      "자작나무",
+      "꽃이삭"
+    ],
+    "date": "2026-12-13",
+    "description": "청회색 겨울 숲 앞에 서리가 얹힌 가는 자작나무 가지와 작은 갈색 꽃이삭이 매달려 있는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1418-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1418-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1418-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1418-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1417",
+    "title": "노란 차고 문 앞 첫눈 제설차",
+    "category": "도시",
+    "style": "실사 사진풍",
+    "alt": "푸른 첫눈 속에서 노란 차고 불빛을 등지고 멈춰 있는 주황색 제설차",
+    "tags": [
+      "도시",
+      "실사 사진풍",
+      "노란",
+      "차고",
+      "문",
+      "앞",
+      "첫눈",
+      "제설차"
+    ],
+    "date": "2026-12-13",
+    "description": "푸른 첫눈 속에서 노란 차고 불빛을 등지고 멈춰 있는 주황색 제설차. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1417-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1417-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1417-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1417-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1416",
     "title": "노을 속 잃어버린 분을 고치는 가게",
     "category": "캐릭터",
