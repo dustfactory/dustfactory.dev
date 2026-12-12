@@ -1,5 +1,135 @@
 [
   {
+    "id": "wallpaper-bootstrap-1398",
+    "title": "올리브빛 창가의 오래된 입체경",
+    "category": "제품",
+    "style": "필름 제품 사진",
+    "alt": "올리브색 창가에 놓인 황동과 호두나무 입체경. 흐릿한 풍경 사진 두 컷과 긴 오후 빛이 보인다.",
+    "tags": [
+      "제품",
+      "필름 제품 사진",
+      "올리브빛",
+      "창가의",
+      "오래된",
+      "입체경"
+    ],
+    "date": "2026-12-12",
+    "description": "올리브색 창가에 놓인 황동과 호두나무 입체경. 흐릿한 풍경 사진 두 컷과 긴 오후 빛이 보인다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1398-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1398-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1398-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1398-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1397",
+    "title": "눈길을 달리는 산악 우편열차",
+    "category": "상상",
+    "style": "애니메이션 일러스트",
+    "alt": "눈 덮인 보랏빛 산 사이에서 노란 불을 밝히며 커브를 도는 작은 산악 우편열차",
+    "tags": [
+      "상상",
+      "애니메이션 일러스트",
+      "눈길을",
+      "달리는",
+      "산악",
+      "우편열차"
+    ],
+    "date": "2026-12-12",
+    "description": "눈 덮인 보랏빛 산 사이에서 노란 불을 밝히며 커브를 도는 작은 산악 우편열차. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1397-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1397-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1397-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1397-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1396",
+    "title": "해 질 녘 색유리 복원가",
+    "category": "인물",
+    "style": "실사 사진풍",
+    "alt": "어두워진 작업실에서 빛이 나는 탁자 위 붉은색과 청록색 색유리를 들여다보는 가상의 복원가",
+    "tags": [
+      "인물",
+      "실사 사진풍",
+      "해",
+      "질",
+      "녘",
+      "색유리",
+      "복원가"
+    ],
+    "date": "2026-12-12",
+    "description": "어두워진 작업실에서 빛이 나는 탁자 위 붉은색과 청록색 색유리를 들여다보는 가상의 복원가. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1396-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1396-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1396-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1396-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1395",
     "title": "새벽 세탁소의 민트빛 창",
     "category": "도시",
