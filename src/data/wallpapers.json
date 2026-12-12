@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1370",
+    "title": "창가의 호두나무 월병 틀",
+    "category": "음식·정물",
+    "style": "실사·푸드 사진풍",
+    "alt": "푸른 돌 상판의 리넨 위에 꽃무늬 호두나무 월병 틀과 갓 구운 월병이 나란히 놓여 있다",
+    "tags": [
+      "음식·정물",
+      "실사·푸드 사진풍",
+      "창가의",
+      "호두나무",
+      "월병",
+      "틀"
+    ],
+    "date": "2026-12-12",
+    "description": "푸른 돌 상판의 리넨 위에 꽃무늬 호두나무 월병 틀과 갓 구운 월병이 나란히 놓여 있다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1370-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1370-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1370-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1370-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1369",
+    "title": "햇볕 든 흙벽 틈의 작은 올빼미",
+    "category": "자연·동물",
+    "style": "실사·야생동물 사진풍",
+    "alt": "황토색 흙벽에 난 둥근 틈에서 작은 올빼미가 고개를 내밀고 있고 오후 햇볕이 입구 아래에 닿는다",
+    "tags": [
+      "자연·동물",
+      "실사·야생동물 사진풍",
+      "햇볕",
+      "든",
+      "흙벽",
+      "틈의",
+      "작은",
+      "올빼미"
+    ],
+    "date": "2026-12-12",
+    "description": "황토색 흙벽에 난 둥근 틈에서 작은 올빼미가 고개를 내밀고 있고 오후 햇볕이 입구 아래에 닿는다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1369-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1369-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1369-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1369-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1368",
+    "title": "보랏빛 밤하늘 아래 망원경을 고치는 나방",
+    "category": "캐릭터·판타지",
+    "style": "종이 공예·구아슈",
+    "alt": "별이 뜬 보랏빛 밤하늘 아래 작은 나방이 주황색 등불을 켜고 황동 망원경을 고치는 장면",
+    "tags": [
+      "캐릭터·판타지",
+      "종이 공예·구아슈",
+      "보랏빛",
+      "밤하늘",
+      "아래",
+      "망원경을",
+      "고치는",
+      "나방"
+    ],
+    "date": "2026-12-12",
+    "description": "별이 뜬 보랏빛 밤하늘 아래 작은 나방이 주황색 등불을 켜고 황동 망원경을 고치는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1368-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1368-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1368-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1368-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1367",
     "title": "호수 얼음 위 붉은 나무 썰매",
     "category": "풍경·일상",
