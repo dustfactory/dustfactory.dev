@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1460",
+    "title": "한밤의 베틀에 걸린 작은 구름",
+    "category": "판타지",
+    "style": "구아슈·손그림",
+    "alt": "짙은 남색 작업실에서 작은 목제 베틀이 은빛 실을 걷어 구름 한 장을 엮고, 아래엔 풀린 실타래가 놓인 구아슈풍 그림.",
+    "tags": [
+      "판타지",
+      "구아슈·손그림",
+      "한밤의",
+      "베틀에",
+      "걸린",
+      "작은",
+      "구름"
+    ],
+    "date": "2026-12-14",
+    "description": "짙은 남색 작업실에서 작은 목제 베틀이 은빛 실을 걷어 구름 한 장을 엮고, 아래엔 풀린 실타래가 놓인 구아슈풍 그림.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1460-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1460-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1460-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1460-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1459",
+    "title": "접힌 종이 위에 놓인 겨울 유자",
+    "category": "음식",
+    "style": "실사·필름 사진",
+    "alt": "접힌 갈색 종이 위에 울퉁불퉁한 노란 유자 두 알과 반쪽, 청록색 유자 잎이 놓인 사진풍 정물.",
+    "tags": [
+      "음식",
+      "실사·필름 사진",
+      "접힌",
+      "종이",
+      "위에",
+      "놓인",
+      "겨울",
+      "유자"
+    ],
+    "date": "2026-12-14",
+    "description": "접힌 갈색 종이 위에 울퉁불퉁한 노란 유자 두 알과 반쪽, 청록색 유자 잎이 놓인 사진풍 정물.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1459-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1459-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1459-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1459-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1458",
+    "title": "저녁 눈밭에 불이 켜진 테니스 돔",
+    "category": "건축",
+    "style": "실사·필름 사진",
+    "alt": "눈 쌓인 언덕 아래 반투명 흰 테니스 돔이 주황빛으로 빛나고, 작은 발자국이 돔 입구로 이어지는 사진풍 장면.",
+    "tags": [
+      "건축",
+      "실사·필름 사진",
+      "저녁",
+      "눈밭에",
+      "불이",
+      "켜진",
+      "테니스",
+      "돔"
+    ],
+    "date": "2026-12-14",
+    "description": "눈 쌓인 언덕 아래 반투명 흰 테니스 돔이 주황빛으로 빛나고, 작은 발자국이 돔 입구로 이어지는 사진풍 장면.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1458-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1458-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1458-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1458-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1457",
     "title": "겨울 연못에 번지는 세 겹의 물수제비",
     "category": "자연",
