@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1457",
+    "title": "겨울 연못에 번지는 세 겹의 물수제비",
+    "category": "자연",
+    "style": "실사·필름 사진",
+    "alt": "서리가 내려앉은 갈대 너머로 겨울 연못에 작은 물방울이 튀고 세 겹의 물결이 번지는 사진풍 장면.",
+    "tags": [
+      "자연",
+      "실사·필름 사진",
+      "겨울",
+      "연못에",
+      "번지는",
+      "세",
+      "겹의",
+      "물수제비"
+    ],
+    "date": "2026-12-14",
+    "description": "서리가 내려앉은 갈대 너머로 겨울 연못에 작은 물방울이 튀고 세 겹의 물결이 번지는 사진풍 장면.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1457-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1457-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1457-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1457-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1456",
+    "title": "호박빛 가로등 하나가 비추는 버스 회차로",
+    "category": "도시",
+    "style": "실사 · 35mm 야간 필름",
+    "alt": "비에 젖은 밤의 버스 회차로 한가운데 낮은 원형 화단과 주황빛 가로등이 있고 도로 위로 불빛이 길게 번진다",
+    "tags": [
+      "도시",
+      "실사 · 35mm 야간 필름",
+      "호박빛",
+      "가로등",
+      "하나가",
+      "비추는",
+      "버스",
+      "회차로"
+    ],
+    "date": "2026-12-14",
+    "description": "비에 젖은 밤의 버스 회차로 한가운데 낮은 원형 화단과 주황빛 가로등이 있고 도로 위로 불빛이 길게 번진다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1456-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1456-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1456-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1456-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1455",
+    "title": "눈 내리는 도서관 창가의 반딧불 독서가",
+    "category": "캐릭터",
+    "style": "과슈 · 동화",
+    "alt": "눈 내리는 도서관 창턱에서 작은 반딧불이 열어 둔 책에 따뜻한 빛을 비추고 있다",
+    "tags": [
+      "캐릭터",
+      "과슈 · 동화",
+      "눈",
+      "내리는",
+      "도서관",
+      "창가의",
+      "반딧불",
+      "독서가"
+    ],
+    "date": "2026-12-14",
+    "description": "눈 내리는 도서관 창턱에서 작은 반딧불이 열어 둔 책에 따뜻한 빛을 비추고 있다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1455-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1455-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1455-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1455-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1454",
     "title": "오래된 체육관 바닥의 주홍색 팽이",
     "category": "소품",
