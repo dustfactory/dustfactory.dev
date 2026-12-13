@@ -1,5 +1,94 @@
 [
   {
+    "id": "wallpaper-bootstrap-1431",
+    "title": "한밤중 책수레를 미는 나방 사서",
+    "category": "캐릭터",
+    "style": "스톱모션 미니어처",
+    "alt": "짙은 밤색 도서관 복도에서 작은 크림빛 나방 사서가 호박색 램프를 단 남색 책수레를 밀고 있다.",
+    "tags": [
+      "캐릭터",
+      "스톱모션 미니어처",
+      "한밤중",
+      "책수레를",
+      "미는",
+      "나방",
+      "사서"
+    ],
+    "date": "2026-12-13",
+    "description": "짙은 밤색 도서관 복도에서 작은 크림빛 나방 사서가 호박색 램프를 단 남색 책수레를 밀고 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1431-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1431-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1431-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1431-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1430",
+    "title": "차가운 식료품 선반에 놓인 호박빛 마멀레이드",
+    "category": "음식",
+    "style": "실사 사진풍",
+    "alt": "겨울 창빛이 비추는 짙은 나무 선반 위에 감귤 껍질이 비치는 작은 마멀레이드 병과 낡은 티스푼이 놓여 있다.",
+    "tags": [
+      "음식",
+      "실사 사진풍",
+      "차가운",
+      "식료품",
+      "선반에",
+      "놓인",
+      "호박빛",
+      "마멀레이드"
+    ],
+    "date": "2026-12-13",
+    "description": "겨울 창빛이 비추는 짙은 나무 선반 위에 감귤 껍질이 비치는 작은 마멀레이드 병과 낡은 티스푼이 놓여 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1430-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1430-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1430-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1430-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1429",
     "title": "파란 새 물그릇에 얼어붙은 은행잎",
     "category": "자연",
