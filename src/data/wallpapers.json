@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1438",
+    "title": "코발트빛 타일 아치 아래의 저녁 통근길",
+    "category": "도시",
+    "style": "실사 · 35mm 필름",
+    "alt": "코발트색 타일이 둘러싼 지하 보행로 입구를 짙은 코트를 입은 행인이 걸어가고 따뜻한 조명이 바닥 웅덩이에 비친다",
+    "tags": [
+      "도시",
+      "실사 · 35mm 필름",
+      "코발트빛",
+      "타일",
+      "아치",
+      "아래의",
+      "저녁",
+      "통근길"
+    ],
+    "date": "2026-12-13",
+    "description": "코발트색 타일이 둘러싼 지하 보행로 입구를 짙은 코트를 입은 행인이 걸어가고 따뜻한 조명이 바닥 웅덩이에 비친다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1438-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1438-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1438-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1438-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1437",
+    "title": "겨울 볕이 스민 돌계단의 우유통",
+    "category": "일상",
+    "style": "실사 사진풍",
+    "alt": "서리가 남은 돌계단 위에 스테인리스 우유통이 놓여 있고, 낮게 들어오는 겨울 햇살이 옅은 금빛 반사를 만든다.",
+    "tags": [
+      "일상",
+      "실사 사진풍",
+      "겨울",
+      "볕이",
+      "스민",
+      "돌계단의",
+      "우유통"
+    ],
+    "date": "2026-12-13",
+    "description": "서리가 남은 돌계단 위에 스테인리스 우유통이 놓여 있고, 낮게 들어오는 겨울 햇살이 옅은 금빛 반사를 만든다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1437-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1437-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1437-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1437-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1436",
+    "title": "햇살 계단에서 쉬는 작은 벽화공",
+    "category": "일러스트",
+    "style": "구아슈 그림책",
+    "alt": "복숭아색 계단에 햇살이 사선으로 들어오고, 작은 고양이 벽화공이 파란 물감통 곁에 앉아 있다.",
+    "tags": [
+      "일러스트",
+      "구아슈 그림책",
+      "햇살",
+      "계단에서",
+      "쉬는",
+      "작은",
+      "벽화공"
+    ],
+    "date": "2026-12-13",
+    "description": "복숭아색 계단에 햇살이 사선으로 들어오고, 작은 고양이 벽화공이 파란 물감통 곁에 앉아 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1436-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1436-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1436-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1436-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1435",
     "title": "새벽 시장에서 대파를 묶는 손",
     "category": "인물",
