@@ -30,6 +30,8 @@ thumbnail:
 | [일반 C형](https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261031153535930555) | 데크 4×5m, 전체 사이트 6×8m | 4인 | 20,000원 |
 | [프리캠핑](https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261031154711965548) | 잔디, 사이트 6×8m | 4인 | 15,000원 |
 
+**프리캠핑(잔디)은 현장 전기를 사용할 수 없어요.** 전기장판처럼 콘센트가 필요한 장비를 가져갈 계획이라면, 다른 구역의 전기 제공 여부를 예약 전에 확인하세요.
+
 <img src="/blog/images/seoul-nanji-winter-camping-site-shower/fig-a.webp" alt="일반 B형의 자갈, 일반 C형의 나무 데크, 프리캠핑의 잔디 바닥을 개념 그림으로 비교" width="1536" height="1024" style="width:100%;max-width:100%;height:auto" loading="lazy">
 
 세 곳 모두 사이트를 빌리는 방식이라 텐트를 직접 가져가야 해요. 예를 들어 가로폭 4.5m 텐트를 C형의 나무 데크 위에 전부 올려 쓰려는 경우, 전체 구역은 6×8m여도 데크 폭은 4m라서 계획대로 되지 않습니다. 텐트 몸체뿐 아니라 바닥 매트나 설치 공간을 함께 확인하고, 확실하지 않으면 사이트를 고르기 전에 문의하는 편이 좋아요. 표는 현재 빈자리나 특정 날짜의 예약 가능 여부를 대신하지 않습니다.
