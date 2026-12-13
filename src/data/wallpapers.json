@@ -1,5 +1,96 @@
 [
   {
+    "id": "wallpaper-bootstrap-1440",
+    "title": "검은 현무암 웅덩이에 맺힌 소금 얼음",
+    "category": "자연",
+    "style": "실사 · 50mm 필름",
+    "alt": "검은 현무암 틈에 고인 바닷물 가장자리의 얇은 흰 얼음 결정에 겨울 해안의 옅은 분홍빛이 반사된다",
+    "tags": [
+      "자연",
+      "실사 · 50mm 필름",
+      "검은",
+      "현무암",
+      "웅덩이에",
+      "맺힌",
+      "소금",
+      "얼음"
+    ],
+    "date": "2026-12-14",
+    "description": "검은 현무암 틈에 고인 바닷물 가장자리의 얇은 흰 얼음 결정에 겨울 해안의 옅은 분홍빛이 반사된다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1440-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1440-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1440-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1440-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1439",
+    "title": "지붕 위 시계의 태엽을 감는 종이 여우",
+    "category": "캐릭터",
+    "style": "페이퍼컷 · 미니어처",
+    "alt": "별빛 아래 장밋빛 지붕에 올라간 종이 여우가 작은 황동 시계의 태엽을 감는 겹종이 그림",
+    "tags": [
+      "캐릭터",
+      "페이퍼컷 · 미니어처",
+      "지붕",
+      "위",
+      "시계의",
+      "태엽을",
+      "감는",
+      "종이",
+      "여우"
+    ],
+    "date": "2026-12-14",
+    "description": "별빛 아래 장밋빛 지붕에 올라간 종이 여우가 작은 황동 시계의 태엽을 감는 겹종이 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1439-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1439-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1439-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1439-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1438",
     "title": "코발트빛 타일 아치 아래의 저녁 통근길",
     "category": "도시",
