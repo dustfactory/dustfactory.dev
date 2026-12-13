@@ -1,5 +1,94 @@
 [
   {
+    "id": "wallpaper-bootstrap-1454",
+    "title": "오래된 체육관 바닥의 주홍색 팽이",
+    "category": "소품",
+    "style": "실사 · 55mm 필름",
+    "alt": "오래된 나무 체육관 바닥에서 주홍색 나무 팽이가 돌고, 긴 가느다란 햇빛이 바닥을 지난다",
+    "tags": [
+      "소품",
+      "실사 · 55mm 필름",
+      "오래된",
+      "체육관",
+      "바닥의",
+      "주홍색",
+      "팽이"
+    ],
+    "date": "2026-12-14",
+    "description": "오래된 나무 체육관 바닥에서 주홍색 나무 팽이가 돌고, 긴 가느다란 햇빛이 바닥을 지난다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1454-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1454-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1454-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1454-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1453",
+    "title": "새벽 산길 쉼터에 멈춰 선 제설차",
+    "category": "풍경",
+    "style": "실사 · 70mm 필름",
+    "alt": "옅은 남색 새벽의 눈 덮인 산길 쉼터에 작은 주황색 제설차가 서 있고 구불구불한 타이어 자국이 보인다",
+    "tags": [
+      "풍경",
+      "실사 · 70mm 필름",
+      "새벽",
+      "산길",
+      "쉼터에",
+      "멈춰",
+      "선",
+      "제설차"
+    ],
+    "date": "2026-12-14",
+    "description": "옅은 남색 새벽의 눈 덮인 산길 쉼터에 작은 주황색 제설차가 서 있고 구불구불한 타이어 자국이 보인다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1453-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1453-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1453-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1453-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1452",
     "title": "비가 그친 골목, 금잔화 다발을 거는 꽃집 주인",
     "category": "인물",
