@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1449",
+    "title": "스테인드글라스 계단에 내려앉은 겨울빛",
+    "category": "건축",
+    "style": "실사 · 35mm 필름",
+    "alt": "오래된 실내 돌계단 끝의 좁은 스테인드글라스 창에서 푸른색과 호박색 겨울 햇빛이 계단에 비친다",
+    "tags": [
+      "건축",
+      "실사 · 35mm 필름",
+      "스테인드글라스",
+      "계단에",
+      "내려앉은",
+      "겨울빛"
+    ],
+    "date": "2026-12-14",
+    "description": "오래된 실내 돌계단 끝의 좁은 스테인드글라스 창에서 푸른색과 호박색 겨울 햇빛이 계단에 비친다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1449-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1449-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1449-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1449-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1448",
+    "title": "겨울 모래톱에 밀려온 옥빛 부표",
+    "category": "자연",
+    "style": "실사 · 50mm 필름",
+    "alt": "겨울 해변의 회색 모래 위에 성에가 낀 옥빛 유리 부표와 마모된 밧줄이 놓여 있고 얕은 물결이 뒤로 번진다",
+    "tags": [
+      "자연",
+      "실사 · 50mm 필름",
+      "겨울",
+      "모래톱에",
+      "밀려온",
+      "옥빛",
+      "부표"
+    ],
+    "date": "2026-12-14",
+    "description": "겨울 해변의 회색 모래 위에 성에가 낀 옥빛 유리 부표와 마모된 밧줄이 놓여 있고 얕은 물결이 뒤로 번진다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1448-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1448-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1448-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1448-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1447",
+    "title": "잃어버린 우산을 돌려주는 픽셀 로봇",
+    "category": "게임",
+    "style": "픽셀 아트 · 야경",
+    "alt": "비가 잦아든 해질녘 버스 쉼터에서 네모난 작은 로봇이 색이 서로 다른 우산들을 분실물 선반에 정리한다",
+    "tags": [
+      "게임",
+      "픽셀 아트 · 야경",
+      "잃어버린",
+      "우산을",
+      "돌려주는",
+      "픽셀",
+      "로봇"
+    ],
+    "date": "2026-12-14",
+    "description": "비가 잦아든 해질녘 버스 쉼터에서 네모난 작은 로봇이 색이 서로 다른 우산들을 분실물 선반에 정리한다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1447-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1447-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1447-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1447-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1446",
     "title": "운하 산책로의 은빛 자전거",
     "category": "도시",
