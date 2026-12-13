@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1452",
+    "title": "비가 그친 골목, 금잔화 다발을 거는 꽃집 주인",
+    "category": "인물",
+    "style": "실사 · 50mm 필름",
+    "alt": "비 그친 벽돌 골목의 꽃가게 앞에서 회색 앞치마를 맨 인물이 말린 주황색 금잔화 다발을 건다",
+    "tags": [
+      "인물",
+      "실사 · 50mm 필름",
+      "비가",
+      "그친",
+      "골목,",
+      "금잔화",
+      "다발을",
+      "거는",
+      "꽃집",
+      "주인"
+    ],
+    "date": "2026-12-14",
+    "description": "비 그친 벽돌 골목의 꽃가게 앞에서 회색 앞치마를 맨 인물이 말린 주황색 금잔화 다발을 건다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1452-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1452-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1452-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1452-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1451",
+    "title": "낮은 겨울빛에 반짝이는 배와 로즈메리 소다",
+    "category": "음식",
+    "style": "실사 · 85mm 필름",
+    "alt": "낮은 겨울 햇빛을 받은 유리잔에 배 슬라이스와 로즈메리 잎, 작은 탄산 기포가 보인다",
+    "tags": [
+      "음식",
+      "실사 · 85mm 필름",
+      "낮은",
+      "겨울빛에",
+      "반짝이는",
+      "배와",
+      "로즈메리",
+      "소다"
+    ],
+    "date": "2026-12-14",
+    "description": "낮은 겨울 햇빛을 받은 유리잔에 배 슬라이스와 로즈메리 잎, 작은 탄산 기포가 보인다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1451-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1451-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1451-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1451-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1450",
+    "title": "밀물에 횡단보도를 그리는 달팽이",
+    "category": "캐릭터",
+    "style": "수채 · 색연필",
+    "alt": "둥근 껍데기를 지닌 작은 달팽이가 밤바다 갯바위 사이에 밝은 징검선을 칠하는 그림",
+    "tags": [
+      "캐릭터",
+      "수채 · 색연필",
+      "밀물에",
+      "횡단보도를",
+      "그리는",
+      "달팽이"
+    ],
+    "date": "2026-12-14",
+    "description": "둥근 껍데기를 지닌 작은 달팽이가 밤바다 갯바위 사이에 밝은 징검선을 칠하는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1450-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1450-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1450-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1450-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1449",
     "title": "스테인드글라스 계단에 내려앉은 겨울빛",
     "category": "건축",
