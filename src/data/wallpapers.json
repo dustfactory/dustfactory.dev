@@ -1,5 +1,94 @@
 [
   {
+    "id": "wallpaper-bootstrap-1427",
+    "title": "겨울 햇빛이 격자로 드는 콘크리트 중정",
+    "category": "건축",
+    "style": "실사 사진풍",
+    "alt": "밝은 콘크리트 중정의 작은 천창들이 눈 위에 격자 모양의 겨울빛을 떨어뜨린다.",
+    "tags": [
+      "건축",
+      "실사 사진풍",
+      "겨울",
+      "햇빛이",
+      "격자로",
+      "드는",
+      "콘크리트",
+      "중정"
+    ],
+    "date": "2026-12-13",
+    "description": "밝은 콘크리트 중정의 작은 천창들이 눈 위에 격자 모양의 겨울빛을 떨어뜨린다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1427-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1427-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1427-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1427-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1426",
+    "title": "겨울 자작나무 숲에서 뒤돌아보는 붉은여우",
+    "category": "자연",
+    "style": "실사 사진풍",
+    "alt": "새벽빛이 비치는 눈 덮인 자작나무 숲에서 붉은여우 한 마리가 몸을 세운 채 고개를 돌리고 있다.",
+    "tags": [
+      "자연",
+      "실사 사진풍",
+      "겨울",
+      "자작나무",
+      "숲에서",
+      "뒤돌아보는",
+      "붉은여우"
+    ],
+    "date": "2026-12-13",
+    "description": "새벽빛이 비치는 눈 덮인 자작나무 숲에서 붉은여우 한 마리가 몸을 세운 채 고개를 돌리고 있다.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1426-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1426-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1426-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1426-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1425",
     "title": "구리 모카포트와 손바닥만 한 커피잔",
     "category": "정물",
