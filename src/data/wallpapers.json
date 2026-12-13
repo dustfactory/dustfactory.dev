@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1443",
+    "title": "땅속 공방에서 별빛 병을 고치는 두더지",
+    "category": "캐릭터",
+    "style": "과슈 · 그림책",
+    "alt": "오래된 땅속 공방에서 안경을 쓴 작은 두더지가 금빛 별이 담긴 유리병 하나를 고친다",
+    "tags": [
+      "캐릭터",
+      "과슈 · 그림책",
+      "땅속",
+      "공방에서",
+      "별빛",
+      "병을",
+      "고치는",
+      "두더지"
+    ],
+    "date": "2026-12-14",
+    "description": "오래된 땅속 공방에서 안경을 쓴 작은 두더지가 금빛 별이 담긴 유리병 하나를 고친다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1443-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1443-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1443-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1443-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1442",
+    "title": "겨울 햇빛 아래 버들 바구니를 엮는 손",
+    "category": "일상",
+    "style": "실사 · 35mm 필름",
+    "alt": "작업대에 내려앉은 겨울 햇빛 속에서 이름 없는 장인의 두 손이 아직 마무리하지 않은 버들 바구니 테두리를 엮는다",
+    "tags": [
+      "일상",
+      "실사 · 35mm 필름",
+      "겨울",
+      "햇빛",
+      "아래",
+      "버들",
+      "바구니를",
+      "엮는",
+      "손"
+    ],
+    "date": "2026-12-14",
+    "description": "작업대에 내려앉은 겨울 햇빛 속에서 이름 없는 장인의 두 손이 아직 마무리하지 않은 버들 바구니 테두리를 엮는다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1442-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1442-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1442-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1442-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1441",
+    "title": "문 닫은 꽃가게의 귤빛 금잔화",
+    "category": "식물",
+    "style": "실사 · 50mm 필름",
+    "alt": "문 닫은 작은 꽃가게 유리창 안에 귤빛 금잔화가 양철통에 놓여 있고 젖은 창에는 골목의 희미한 불빛이 비친다",
+    "tags": [
+      "식물",
+      "실사 · 50mm 필름",
+      "문",
+      "닫은",
+      "꽃가게의",
+      "귤빛",
+      "금잔화"
+    ],
+    "date": "2026-12-14",
+    "description": "문 닫은 작은 꽃가게 유리창 안에 귤빛 금잔화가 양철통에 놓여 있고 젖은 창에는 골목의 희미한 불빛이 비친다. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1441-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1441-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1441-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1441-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1440",
     "title": "검은 현무암 웅덩이에 맺힌 소금 얼음",
     "category": "자연",
