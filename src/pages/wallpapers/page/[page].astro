@@ -1,0 +1,23 @@
+---
+import Base from '../../../layouts/Base.astro';
+import WallGrid from '../../../components/WallGrid.astro';
+import WallChips from '../../../components/WallChips.astro';
+import Pager from '../../../components/Pager.astro';
+import { walls, galleryUrl, galleryPages, PER_PAGE, displayTitle } from '../../../lib/wallpapers';
+import '../../../styles/gallery.css';
+export function getStaticPaths() {
+  return Array.from({ length: Math.max(0, galleryPages - 1) }, (_, i) => ({ params: { page: String(i + 2) } }));
+}
+const page = Number(Astro.params.page);
+const items = walls.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+const sample = items.slice(0, 3).map(displayTitle).join(', ');
+---
+<Base title={'배경화면 아카이브 ' + page + '쪽'} description={'오리지널 배경화면 전체 ' + walls.length + '점 중 ' + page + '/' + galleryPages + '쪽: ' + sample + ' 등 ' + items.length + '점.'} canonicalPath={galleryUrl(page)}>
+<section class="gal">
+  <ol class="crumbs"><li><a href={galleryUrl(1)}>배경화면</a></li><li>{page}쪽</li></ol>
+  <header class="gal-head"><h1>배경화면 {page}쪽</h1><p>전체 {walls.length}점 중 {(page - 1) * PER_PAGE + 1}–{(page - 1) * PER_PAGE + items.length}번째 작품이에요.</p></header>
+  <WallChips />
+  <WallGrid items={items} eager={4} offset={(page - 1) * PER_PAGE} />
+  <Pager page={page} pages={galleryPages} href={galleryUrl} label="전체 작품 페이지" />
+</section>
+</Base>

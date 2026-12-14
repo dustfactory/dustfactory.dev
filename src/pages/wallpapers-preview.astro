@@ -16,7 +16,7 @@ const originalFile = (variant: Variant) => variant.source.type === 'demo'
   ? variant.source.file.replace(/\.svg$/, '.png')
   : variant.source.type === 'local' ? variant.source.file : undefined;
 ---
-<Base title="배경화면 아카이브" description="휴대폰과 데스크톱용 오리지널 배경화면. 작품과 스타일을 검색하고 기기별 구도를 볼 수 있어요.">
+<Base noindex title="배경화면 아카이브" description="휴대폰과 데스크톱용 오리지널 배경화면. 작품과 스타일을 검색하고 기기별 구도를 볼 수 있어요.">
 <section class="walls" aria-labelledby="wall-title">
   <h1 class="visually-hidden" id="wall-title">배경화면</h1>
   <header class="top">

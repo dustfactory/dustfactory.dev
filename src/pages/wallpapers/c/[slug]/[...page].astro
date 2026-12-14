@@ -1,0 +1,27 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import WallGrid from '../../../../components/WallGrid.astro';
+import WallChips from '../../../../components/WallChips.astro';
+import Pager from '../../../../components/Pager.astro';
+import { groups, catUrl, galleryUrl, PER_PAGE, groupDescription, type Group } from '../../../../lib/wallpapers';
+import { pageCount } from '../../../../lib/gallery-shared.mjs';
+import '../../../../styles/gallery.css';
+export function getStaticPaths() {
+  return groups.flatMap(g => Array.from({ length: pageCount(g.items.length, PER_PAGE) }, (_, i) => ({ params: { slug: g.slug, page: i ? String(i + 1) : undefined }, props: { group: g } })));
+}
+const { group } = Astro.props as { group: Group };
+const page = Number(Astro.params.page ?? 1);
+const pages = pageCount(group.items.length, PER_PAGE);
+const items = group.items.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+const isUi = group.slug === 'app-ui';
+const title = (isUi ? '앱 UI 시안' : group.name + ' 배경화면') + (page > 1 ? ' ' + page + '쪽' : '');
+---
+<Base title={title} description={groupDescription(group, page, pages)} canonicalPath={catUrl(group.slug, page)}>
+<section class="gal">
+  <ol class="crumbs"><li><a href={galleryUrl(1)}>배경화면</a></li><li>{page > 1 ? <a href={catUrl(group.slug)}>{group.name}</a> : group.name}</li>{page > 1 && <li>{page}쪽</li>}</ol>
+  <header class="gal-head"><h1>{title}</h1><p>{isUi ? '한 화면에 담은 창작 앱 UI 시안이에요. 실제로 조작할 수 있는 앱은 아니고, 화면 구성과 스타일을 볼 수 있어요.' : group.name + ' 분류의 오리지널 배경화면이에요.'} 모두 {group.items.length}점.</p></header>
+  <WallChips active={group.slug} />
+  <WallGrid items={items} eager={4} offset={(page - 1) * PER_PAGE} />
+  <Pager page={page} pages={pages} href={(p) => catUrl(group.slug, p)} label={group.name + ' 페이지'} />
+</section>
+</Base>

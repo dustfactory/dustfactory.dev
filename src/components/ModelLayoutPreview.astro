@@ -20,7 +20,7 @@ const { variant = 'a', listFirst = false } = Astro.props;
 const waitForCatalog = !listFirst && variant === 'b';
 const label = variant === 'a' ? '뷰어와 오른쪽 목록' : '전체 폭 뷰어와 하단 격자';
 ---
-<Base canonicalPath={listFirst ? '/blog/3d/' : `/blog/3d/preview-${variant}/`} title={listFirst ? '3D 모델' : `3D 미리보기 ${variant.toUpperCase()}`} description={listFirst ? '일상 물건을 3D로 살펴보고 GLB 파일을 내려받을 수 있습니다.' : label}>
+<Base noindex={!listFirst} canonicalPath={listFirst ? '/blog/3d/' : `/blog/3d/preview-${variant}/`} title={listFirst ? '3D 모델' : `3D 미리보기 ${variant.toUpperCase()}`} description={listFirst ? '일상 물건을 3D로 살펴보고 GLB 파일을 내려받을 수 있습니다.' : label}>
   <section class={`wrap model-gallery ${listFirst ? 'list-first' : `layout-${variant}`}`} aria-labelledby="gallery-title" data-list-first={listFirst ? 'true' : undefined} data-catalog-pending={waitForCatalog ? 'true' : undefined} data-library={url('/3d/model-viewer-4.1.0.min.js')} data-catalog={url('/3d/models.json')} data-defaults={JSON.stringify(models)}>
     <h1 id="gallery-title" class="sr-only">{listFirst ? '3D 모델' : `미리보기 ${variant.toUpperCase()}`}</h1>
     {listFirst ? <nav class="layout-previews" aria-label="레이아웃 미리보기"><span class="previews-label">레이아웃 미리보기:</span><span class="pill-group"><a href={url('/3d/preview-a/')}>A</a><a href={url('/3d/preview-b/')}>B</a></span></nav> : <nav class="preview-nav" aria-label="레이아웃 비교"><a class="btn-secondary" href={url('/3d/')}>모델 목록</a><span class="preview-nav-label">레이아웃 미리보기:</span><span class="pill-group"><a href={url('/3d/preview-a/')} aria-current={variant === 'a' ? 'page' : undefined}>A</a><a href={url('/3d/preview-b/')} aria-current={variant === 'b' ? 'page' : undefined}>B</a></span></nav>}

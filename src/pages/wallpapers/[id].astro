@@ -1,0 +1,69 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import WallGrid from '../../components/WallGrid.astro';
+import { url } from '../../lib/url';
+import { webpWidth, walls, type Wall, wallUrl, catUrl, galleryUrl, groupOf, pageTitle, metaDescription, displayTitle, appUiName, isAppUi, primary, fileUrl, tagsOf, neighbors, related, clean, dims } from '../../lib/wallpapers';
+import '../../styles/gallery.css';
+export function getStaticPaths() { return walls.map(w => ({ params: { id: w.id }, props: { w } })); }
+const { w } = Astro.props as { w: Wall };
+const site = 'https://dustfactory.dev';
+const g = groupOf(w);
+const name = isAppUi(w) ? appUiName(w) : displayTitle(w);
+const title = pageTitle(w);
+const desc = metaDescription(w);
+const lead = clean(w.alt);
+const tags = tagsOf(w);
+const uiLine = isAppUi(w) ? (tags.filter(t => t !== '앱 UI 시안' && t !== 'HTML 시안').slice(0, 2).join(' · ') || '앱') + ' 분야의 ' + (w.variants[0]?.label ?? '') + ' 화면을 ' + (w.style || 'HTML 시안') + ' 스타일로 그린 창작 시안이에요.' : '';
+const extra = uiLine || (w.description && !/^한 화면에 담은/.test(w.description) && !clean(w.description).startsWith(lead.replace(/[.]$/, '')) ? clean(w.description) : '');
+const { prev, next } = neighbors(w);
+const rel = related(w, 8);
+const p = primary(w);
+const ogFile = p.source.type === 'local' ? p.preview : undefined;
+const v0Label = (x: Wall) => x.variants[0]?.label ?? '';
+const abs = (u: string) => new URL(u, site).href;
+const crumbs = [{ n: '블로그', u: url('/') }, { n: '배경화면', u: galleryUrl(1) }, ...(g ? [{ n: g.name, u: catUrl(g.slug) }] : []), { n: name, u: wallUrl(w.id) }];
+const ld = { '@context': 'https://schema.org', '@graph': [
+  ...w.variants.map(v => ({ '@type': 'ImageObject', '@id': abs(wallUrl(w.id)) + '#' + v.key, name: name + (w.variants.length > 1 ? ' (' + v.label + ')' : ''), description: lead, contentUrl: abs(fileUrl(v) ?? url(v.preview)), thumbnailUrl: abs(url(v.preview)), width: v.width, height: v.height, encodingFormat: (fileUrl(v) ?? '').endsWith('.png') ? 'image/png' : 'image/webp', datePublished: w.date, inLanguage: 'ko', keywords: [w.category, w.style, ...tags].filter(Boolean).join(', '), creator: { '@type': 'Person', name: 'Doyou Kim', url: site + '/' }, creditText: 'MEONJI', copyrightNotice: '© Doyou Kim' })),
+  { '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.n, item: abs(c.u) })) },
+] };
+---
+<Base title={title} description={desc} canonicalPath={wallUrl(w.id)} image={ogFile ? { src: ogFile, alt: w.alt, width: p.width, height: p.height } : undefined}>
+<Fragment slot="head"><script type="application/ld+json" set:html={JSON.stringify(ld)} /></Fragment>
+<section class="gal">
+  <ol class="crumbs">{crumbs.slice(1, -1).map(c => <li><a href={c.u}>{c.n}</a></li>)}<li aria-current="page">{name}</li></ol>
+  <article class="item">
+    <div class="item-media">
+      {w.variants.map((v, i) => { const full = fileUrl(v); const pw = v.preview.endsWith('.webp') ? webpWidth(v.preview) : undefined; const big = !!(full && full.endsWith('.webp') && pw && pw < v.width); return <figure class={v.key}>
+        <a class="frame" href={full ?? url(v.preview)}><img src={url(v.preview)} srcset={big ? url(v.preview) + ' ' + pw + 'w, ' + full + ' ' + v.width + 'w' : undefined} sizes={big ? (v.key === 'phone' ? '380px' : '(max-width: 860px) 100vw, 60vw') : undefined} alt={w.alt + (w.variants.length > 1 ? ' (' + v.label + ' 구도)' : '')} width={v.width} height={v.height} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" /></a>
+        <figcaption>{v.label} · {v.width} × {v.height}</figcaption>
+      </figure>; })}
+    </div>
+    <div class="item-info">
+      <h1>{name}</h1>
+      <p class="lead">{lead}{extra && <> {extra}</>}</p>
+      <dl>
+        <dt>분류</dt><dd>{g ? <a href={catUrl(g.slug)}>{w.category}</a> : w.category}</dd>
+        {w.style && <><dt>스타일</dt><dd>{w.style}</dd></>}
+        <dt>크기</dt><dd>{dims(w)}</dd>
+        <dt>공개일</dt><dd><time datetime={w.date}>{w.date.replaceAll('-', '.')}</time></dd>
+        <dt>만든 곳</dt><dd>MEONJI</dd>
+      </dl>
+      {tags.length > 0 && <ul class="item-tags" aria-label="태그">{tags.map(t => <li>{t}</li>)}</ul>}
+      <div class="item-dl">
+        {w.variants.map((v, i) => { const f = fileUrl(v); return f ? <a class={i === 0 ? 'btn-primary' : 'btn-secondary'} href={f} download><Icon name="download" size={17} />{v.label} {f.endsWith('.png') ? 'PNG' : 'WebP'} 원본</a> : <span class="item-note">{v.label} 원본 비공개</span>; })}
+      </div>
+      <p class="item-note">{isAppUi(w) ? '한 화면에 담은 창작 앱 UI 시안이에요. 실제로 동작하는 앱은 아니에요.' : (w.variants.length > 1 ? '데스크톱과 휴대폰 구도를 따로 준비했어요.' : v0Label(w) + ' 구도 한 가지예요.')}</p>
+    </div>
+  </article>
+  <nav class="item-steps" aria-label="이전·다음 작품">
+    {prev && <a class="prev" href={wallUrl(prev.id)} rel="prev"><small><Icon name="arrow-left" size={14} />더 최근 작품</small>{isAppUi(prev) ? appUiName(prev) : displayTitle(prev)}</a>}
+    {next && <a class="next" href={wallUrl(next.id)} rel="next"><small>이전 작품<Icon name="arrow-right" size={14} /></small>{isAppUi(next) ? appUiName(next) : displayTitle(next)}</a>}
+  </nav>
+  {rel.length > 0 && <section class="gal-section" aria-labelledby="rel-title">
+    <h2 id="rel-title">{g ? g.name + '의 다른 작품' : '비슷한 작품'}</h2>
+    <WallGrid items={rel} eager={0} />
+    <p>{g ? <a class="btn-secondary" href={catUrl(g.slug)}>{g.name} 전체 보기</a> : <a class="btn-secondary" href={galleryUrl(1)}>배경화면 전체 보기</a>}</p>
+  </section>}
+</section>
+</Base>

@@ -1,0 +1,8 @@
+---
+import { type Model, modelUrl } from '../lib/models';
+interface Props { items: Model[]; eager?: number; }
+const { items, eager = 6 } = Astro.props;
+---
+<ul class="model-grid">
+  {items.map((m, i) => <li><a href={modelUrl(m.id)}><img src={m.preview} alt={m.name + ' 3D 모델 미리보기'} width="400" height="300" loading={i < eager ? 'eager' : 'lazy'} decoding="async" /><span>{m.name}</span></a></li>)}
+</ul>

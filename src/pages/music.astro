@@ -2,9 +2,25 @@
 import Icon from '../components/Icon.astro';
 import { SITE_TITLE } from '../consts';
 import { url } from '../lib/url';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+// Build-time track list (2026-12-14): public/music/tracks.json is rendered into the HTML and MusicRecording JSON-LD,
+// so crawlers see the songs without running player-v5.js (which still takes over the list for playback).
+type Track = { title: string; file: string; genre?: string; description?: string; instrumental?: boolean; date?: string; cover?: string; album?: string; trackNumber?: number | null; duration?: number };
+type Album = { title: string; slug: string; concept?: string; cover?: string };
+const catalog = (() => { try { return JSON.parse(readFileSync(join(process.cwd(), 'public/music/tracks.json'), 'utf8')) as { tracks?: Track[]; albums?: Album[] }; } catch { return {}; } })();
+const tracks = (catalog.tracks ?? []).filter(t => t && t.title && t.file);
+const albums = catalog.albums ?? [];
+const albumName = (slug?: string) => albums.find(a => a.slug === slug)?.title;
+const iso = (s?: number) => { const r = Math.round(s ?? 0); return r ? 'PT' + Math.floor(r / 60) + 'M' + (r % 60) + 'S' : undefined; };
+const mmss = (s?: number) => { const r = Math.round(s ?? 0); return r ? Math.floor(r / 60) + ':' + String(r % 60).padStart(2, '0') : ''; };
+const site = 'https://dustfactory.dev';
+const musicLd = { '@context': 'https://schema.org', '@type': 'MusicPlaylist', name: 'Dustfactory Music', url: site + '/music/', numTracks: tracks.length, creator: { '@type': 'Person', name: 'Doyou Kim', url: site + '/' },
+  track: tracks.map(t => ({ '@type': 'MusicRecording', name: t.title, ...(t.genre ? { genre: t.genre } : {}), ...(t.description ? { description: t.description } : {}), ...(iso(t.duration) ? { duration: iso(t.duration) } : {}), ...(t.date ? { datePublished: t.date } : {}), ...(albumName(t.album) ? { inAlbum: { '@type': 'MusicAlbum', name: albumName(t.album) } } : {}), audio: { '@type': 'AudioObject', contentUrl: site + url('/music/' + t.file), encodingFormat: 'audio/mpeg' }, byArtist: { '@type': 'Person', name: 'Doyou Kim' } })) };
 
 const title = `Music | ${SITE_TITLE}`;
-const description = 'Suno로 만든 곡을 모아 두는 도유의 음악 페이지.';
+const description = tracks.length ? 'Suno로 만든 곡 ' + tracks.length + '곡을 모아 두는 도유의 음악 페이지. ' + tracks.slice(0, 3).map(t => t.title).join(', ') + ' 등.' : 'Suno로 만든 곡을 모아 두는 도유의 음악 페이지.';
 const canonical = new URL('/music/', Astro.site);
 const nav = [
   { href: '/music/', label: 'Music', icon: 'music', current: true },
@@ -43,6 +59,7 @@ const nav = [
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
+  {tracks.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(musicLd)} />}
 </head>
 <body>
   <div class="music" data-music data-catalog={url('/music/tracks.json')}>
@@ -75,9 +92,9 @@ const nav = [
       <section class="library" aria-labelledby="tracks-heading">
         <div class="section-head">
           <h2 id="tracks-heading" tabindex="-1">곡 목록</h2>
-          <span class="count" data-count aria-label="곡 수">0곡</span>
+          <span class="count" data-count aria-label="곡 수">{tracks.length}곡</span>
         </div>
-        <p class="catalog-status" data-catalog-status role="status">아직 공개한 곡이 없어요.</p>
+        <p class="catalog-status" data-catalog-status role="status">{tracks.length ? '곡 목록을 불러오는 중…' : '아직 공개한 곡이 없어요.'}</p>
         <div data-tracks hidden>
           <section class="release-group" data-album-section aria-labelledby="album-heading" hidden>
             <h3 id="album-heading">앨범</h3>
@@ -109,6 +126,16 @@ const nav = [
           </li>
         </template>
         <noscript><p class="catalog-status">곡을 재생하려면 자바스크립트를 켜 주세요.</p></noscript>
+        {tracks.length > 0 && <section class="track-index" aria-labelledby="track-index-heading">
+          <h2 id="track-index-heading">곡 소개</h2>
+          <ol>
+            {tracks.map(t => <li id={'track-' + t.file.replace(/\.mp3$/, '')}>
+              <strong>{t.title}</strong>
+              <span class="track-index-meta">{[t.genre, albumName(t.album) && '앨범 ' + albumName(t.album), t.instrumental ? '연주곡' : '', mmss(t.duration), t.date?.replaceAll('-', '.')].filter(Boolean).join(' · ')}</span>
+              {t.description && <p>{t.description}</p>}
+            </li>)}
+          </ol>
+        </section>}
       </section>
 
     </main>
@@ -311,6 +338,13 @@ const nav = [
   .track-text strong, .track-text small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .track-text strong { font-size: 15px; font-weight: 640; }
   .track-text small { color: var(--muted); font-size: 12px; margin-top: 4px; }
+  .track-index { margin-top: 40px; }
+  .track-index h2 { font-size: 17px; margin: 0 0 8px; letter-spacing: -.02em; }
+  .track-index ol { list-style: none; margin: 0; padding: 0; }
+  .track-index li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .track-index strong { display: block; font-size: 15px; }
+  .track-index-meta { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+  .track-index p { margin: 6px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
 
   .dock {
     position: fixed;

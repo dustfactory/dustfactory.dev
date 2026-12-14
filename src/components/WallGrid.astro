@@ -1,0 +1,15 @@
+---
+import { url } from '../lib/url';
+import { type Wall, wallUrl, thumbVariant, fileUrl, displayTitle, appUiName, isAppUi } from '../lib/wallpapers';
+interface Props { items: Wall[]; eager?: number; offset?: number; }
+const { items, eager = 4, offset = 0 } = Astro.props;
+---
+<ul class="wall-grid">
+  {items.map((item, n) => { const i = n + offset; const v = thumbVariant(item, i); const dl = fileUrl(v); const name = isAppUi(item) ? appUiName(item) : displayTitle(item); return <li class="wall-pin" data-cat={item.category}>
+    <a class="wall-tile" href={wallUrl(item.id)}>
+      <span class="wall-art" style={'aspect-ratio:' + v.width + '/' + v.height}><img src={url(v.preview)} alt={item.alt} width={v.width} height={v.height} decoding="async" loading={n < eager ? 'eager' : 'lazy'} fetchpriority={n < 2 ? 'high' : undefined} /></span>
+      <span class="wall-name">{name}</span><span class="wall-tag">{item.category} · {item.style}</span>
+    </a>
+    {dl && <a class="wall-dl" href={dl} download aria-label={name + ' ' + v.label + ' 원본 다운로드'}>저장</a>}
+  </li>; })}
+</ul>

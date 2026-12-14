@@ -1,0 +1,12 @@
+---
+import { groups, catUrl, walls } from '../lib/wallpapers';
+import { url } from '../lib/url';
+interface Props { active?: string; limit?: number; }
+const { active, limit = 14 } = Astro.props;
+const shown = groups.slice(0, limit);
+---
+<ul class="gal-chips" aria-label="배경화면 분류">
+  <li><a href={url('/wallpapers/')} aria-current={!active ? 'page' : undefined}>전체 <span>{walls.length}</span></a></li>
+  {shown.map(g => <li><a href={catUrl(g.slug)} aria-current={active === g.slug ? 'page' : undefined}>{g.name} <span>{g.items.length}</span></a></li>)}
+  {groups.length > limit && <li><a href={url('/wallpapers/#categories')}>분류 더 보기</a></li>}
+</ul>

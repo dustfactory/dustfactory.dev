@@ -1,0 +1,62 @@
+---
+import Icon from './Icon.astro';
+import { url } from '../lib/url';
+---
+<div class="gal-search" role="search" aria-label="배경화면 검색" data-wall-search data-index={url('/wallpapers/index.json')} data-base={url('/wallpapers/')}>
+  <label for="wall-search" class="sr-only">작품 검색</label>
+  <Icon name="search" class="search-icon" size={19} />
+  <input id="wall-search" type="search" placeholder="제목, 태그, 스타일로 전체 작품 검색" autocomplete="off" />
+  <button type="button" class="clear" aria-label="검색어 지우기" hidden><Icon name="close" size={16} /></button>
+</div>
+<section class="gal-results" aria-live="polite" hidden>
+  <p class="gal-count" data-result-count></p>
+  <ul class="wall-grid" data-results></ul>
+  <p class="gal-empty" data-result-empty hidden>일치하는 작품이 없어요. 다른 제목이나 태그로 찾아보세요.</p>
+</section>
+<script>
+  type Row = [string, string, string, string, string, number, number];
+  const box = document.querySelector<HTMLElement>('[data-wall-search]');
+  if (box) {
+    const field = box.querySelector<HTMLInputElement>('input')!;
+    const clear = box.querySelector<HTMLButtonElement>('.clear')!;
+    const results = document.querySelector<HTMLElement>('.gal-results')!;
+    const list = results.querySelector<HTMLElement>('[data-results]')!;
+    const count = results.querySelector<HTMLElement>('[data-result-count]')!;
+    const empty = results.querySelector<HTMLElement>('[data-result-empty]')!;
+    const page = [...document.querySelectorAll<HTMLElement>('[data-default-view]')];
+    const base = box.dataset.base!;
+    let rows: Promise<Row[]> | undefined;
+    const load = () => rows ??= fetch(box.dataset.index!).then(r => r.json() as Promise<Row[]>).catch(e => { rows = undefined; throw e; });
+    const norm = (s: string) => s.normalize('NFKC').trim().toLowerCase();
+    function tile([id, title, cat, , preview, w, h]: Row) {
+      const li = document.createElement('li'); li.className = 'wall-pin'; li.dataset.cat = cat;
+      const a = document.createElement('a'); a.className = 'wall-tile'; a.href = base + id + '/';
+      const art = document.createElement('span'); art.className = 'wall-art'; art.style.aspectRatio = w + '/' + h;
+      const img = document.createElement('img'); img.src = preview; img.alt = title; img.width = w; img.height = h; img.loading = 'lazy'; img.decoding = 'async';
+      const name = document.createElement('span'); name.className = 'wall-name'; name.textContent = title;
+      const tag = document.createElement('span'); tag.className = 'wall-tag'; tag.textContent = cat;
+      art.append(img); a.append(art, name, tag); li.append(a); return li;
+    }
+    function show(matches: Row[], label: string) {
+      list.replaceChildren(...matches.slice(0, 240).map(tile));
+      count.textContent = label + ' ' + matches.length + '개' + (matches.length > 240 ? ' (앞 240개 표시)' : '');
+      empty.hidden = matches.length > 0;
+      results.hidden = false; page.forEach(el => el.hidden = true);
+    }
+    function reset() { results.hidden = true; list.replaceChildren(); page.forEach(el => el.hidden = false); }
+    let timer = 0;
+    async function run() {
+      const terms = norm(field.value).split(/\s+/).filter(Boolean);
+      clear.hidden = !field.value;
+      if (!terms.length) { reset(); return; }
+      const all = await load();
+      show(all.filter(r => terms.every(t => r[3].includes(t))), '검색 결과');
+    }
+    field.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(run, 120); });
+    clear.addEventListener('click', () => { field.value = ''; void run(); field.focus(); });
+    const cat = new URLSearchParams(location.search).get('category');
+    if (cat) void load().then(all => show(all.filter(r => r[2] === cat), cat));
+    const hash = (() => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } })();
+    if (hash && hash !== 'main' && /^[a-z0-9-]+$/.test(hash)) void load().then(all => { if (all.some(r => r[0] === hash)) location.replace(base + hash + '/'); });
+  }
+</script>

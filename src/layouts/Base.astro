@@ -48,6 +48,7 @@ const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
       })();
     </script>
     <script type="application/ld+json" set:html={JSON.stringify({"@context": "https://schema.org", "@graph": [{"@type": "Blog", "@id": "https://dustfactory.dev/blog/#blog", "url": "https://dustfactory.dev/blog/", "name": "Doyou's Blog", "inLanguage": "ko", "author": {"@id": "https://dustfactory.dev/#person"}}, {"@type": "Person", "@id": "https://dustfactory.dev/#person", "name": "Doyou Kim", "alternateName": ["김도유", "dustfactory"], "url": "https://dustfactory.dev/", "sameAs": ["https://github.com/dustfactory", "https://dustfactory.dev/blog/"]}]})} />
+    <slot name="head" />
     <!-- Google tag (gtag.js) -->
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-JHE7QRQW2W"></script>
     <script is:inline>

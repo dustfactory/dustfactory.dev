@@ -2,7 +2,8 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
-import { readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { categoryGroups, catSlug, fileOfVariant, sortModels, sortWallpapers } from './src/lib/gallery-shared.mjs';
 import { fileURLToPath } from 'node:url';
 
 // Sitemap policy (2026-12-03): thin tag pages (<= THIN_TAG_MAX posts) are noindex + left out of the sitemap
@@ -28,6 +29,23 @@ const tagPosts = new Map();
 for (const p of posts) for (const t of p.tags) tagPosts.set(t, [...(tagPosts.get(t) || []), p]);
 const thinTags = new Set([...tagPosts].filter(([, v]) => v.length <= THIN_TAG_MAX).map(([k]) => k));
 const buildDate = new Date();
+
+// Gallery sitemap policy (2026-12-14): per-work wallpaper/App UI pages and per-model 3D pages carry image:image entries
+// (full-size wallpaper files, 3D preview PNGs) and their own lastmod; design previews (/blog/wallpapers-preview/,
+// /blog/3d/preview-a|b/) are noindex and left out. Data is read from the same files the pages are built from.
+const readJson = (rel) => JSON.parse(readFileSync(fileURLToPath(new URL(rel, import.meta.url)), 'utf8'));
+const walls = sortWallpapers([...readJson('./src/data/wallpapers.json'), ...readJson('./src/data/app-ui-wallpapers.json')]);
+const wallById = new Map(walls.map((w) => [w.id, w]));
+const wallGroups = new Map(categoryGroups(walls).map((g) => [g.slug, g]));
+const newestWall = walls[0] ? new Date(walls[0].date) : null;
+let models = [];
+try { models = sortModels(readJson('./public/3d/models.json').models); } catch { models = []; }
+const publicDir = fileURLToPath(new URL('./public/', import.meta.url));
+const modelDate = (m) => { try { return statSync(publicDir + m.preview.replace(/^\/blog\//, '')).mtime; } catch { return null; } };
+const modelById = new Map(models.map((m) => [m.id, m]));
+const newestModel = models.reduce((d, m) => { const x = modelDate(m); return x && (!d || x > d) ? x : d; }, null);
+const absUrl = (path) => new URL(path, process.env.SITE_URL || 'https://dustfactory.dev').href;
+const noSitemap = new Set(['/blog/wallpapers-preview', '/blog/3d/preview-a', '/blog/3d/preview-b', '/blog/wallpapers/index.json']);
 const allNewest = newest(posts) || buildDate;
 
 export default defineConfig({
@@ -42,6 +60,7 @@ export default defineConfig({
     sitemap({
       filter: (page) => {
         const path = decodeURIComponent(new URL(page).pathname);
+        if (noSitemap.has(path.replace(/\/$/, ''))) return false;
         if (path === '/blog/music' || path === '/blog/music/') return false;
         if (path === '/blog/music/preview' || path === '/blog/music/preview/') return false;
         const m = path.match(/^\/blog\/tags\/([^/]+)\/?$/);
@@ -56,6 +75,19 @@ export default defineConfig({
         else if ((m = path.match(/^\/blog\/tags\/([^/]+)\/?$/))) d = newest(tagPosts.get(m[1]) || []);
         else if ((m = path.match(/^\/blog\/categories\/([^/]+)\/?$/))) d = newest(posts.filter((p) => p.category === m[1]));
         else if (path === '/blog' || path === '/blog/' || /^\/blog\/(tags|categories)\/?$/.test(path)) d = allNewest;
+        else if ((m = path.match(/^\/blog\/wallpapers\/c\/([^/]+)\/(?:\d+\/)?$/))) { const g = wallGroups.get(m[1]); d = g && g.items[0] ? new Date(g.items[0].date) : newestWall; }
+        else if (/^\/blog\/wallpapers\/(?:page\/\d+\/)?$/.test(path)) d = newestWall;
+        else if ((m = path.match(/^\/blog\/wallpapers\/([^/]+)\/$/)) && wallById.has(m[1])) {
+          const w = wallById.get(m[1]);
+          d = new Date(w.date);
+          item.img = w.variants.map((v) => ({ url: absUrl('/blog' + (fileOfVariant(v) || v.preview)), title: w.title + (w.variants.length > 1 ? ' (' + v.label + ')' : ''), caption: w.alt }));
+        }
+        else if (/^\/blog\/3d\/(?:page\/\d+\/)?$/.test(path)) d = newestModel;
+        else if ((m = path.match(/^\/blog\/3d\/([^/]+)\/$/)) && modelById.has(m[1])) {
+          const md = modelById.get(m[1]);
+          d = modelDate(md);
+          item.img = [{ url: absUrl(md.preview), title: md.name + ' 3D 모델', caption: md.description || md.name }];
+        }
         item.lastmod = iso(d || buildDate);
         return item;
       },

@@ -1,4 +1,30 @@
 ---
-import ModelLayoutPreview from '../components/ModelLayoutPreview.astro';
+import Base from '../layouts/Base.astro';
+import ModelGrid from '../components/ModelGrid.astro';
+import Pager from '../components/Pager.astro';
+import { models, modelPages, modelListUrl, MODELS_PER_PAGE } from '../lib/models';
+import '../styles/gallery.css';
+const page = 1;
+const items = models.slice((page - 1) * MODELS_PER_PAGE, page * MODELS_PER_PAGE);
+const sample = items.slice(0, 3).map(m => m.name).join(', ');
+const title = '3D 모델' + (page > 1 ? ' ' + page + '쪽' : '');
+const description = page > 1
+  ? '오리지널 3D 모델 ' + models.length + '개 중 ' + page + '/' + modelPages + '쪽: ' + sample + ' 등 ' + items.length + '개. GLB 파일로 내려받을 수 있어요.'
+  : '일상 물건과 오리지널 캐릭터 3D 모델 ' + models.length + '개. 브라우저에서 돌려 보고 GLB 파일을 내려받을 수 있어요.';
 ---
-<ModelLayoutPreview listFirst />
+<Base title={title} description={description} canonicalPath={modelListUrl(page)}>
+<section class="gal">
+  {page > 1 && <ol class="crumbs"><li><a href={modelListUrl(1)}>3D 모델</a></li><li>{page}쪽</li></ol>}
+  <header class="gal-head"><h1>{title}</h1><p>{page > 1 ? '전체 ' + models.length + '개 중 ' + ((page - 1) * MODELS_PER_PAGE + 1) + '–' + ((page - 1) * MODELS_PER_PAGE + items.length) + '번째 모델이에요.' : 'MEONJI가 만든 3D 모델 ' + models.length + '개. 모델을 누르면 뷰어에서 돌려 보고 GLB 파일을 내려받을 수 있어요.'}</p></header>
+  <p class="gal-count">{page > 1 ? page + '쪽 · ' : '최신순 · '}{items.length}개</p>
+  <ModelGrid items={items} eager={page > 1 ? 4 : 8} />
+  <Pager page={page} pages={modelPages} href={modelListUrl} label="3D 모델 페이지" />
+</section>
+</Base>
+<script>
+  // Old in-page links (/blog/3d/#<id>, /blog/3d/?layout=a#<id>) now open the model's own page.
+  const id = (() => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } })();
+  if (id && id !== 'main' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) {
+    fetch('/blog/3d/models.json').then(r => r.json()).then((d: { models?: { id: string }[] }) => { if (d.models?.some(m => m.id === id)) location.replace('/blog/3d/' + id + '/'); }).catch(() => {});
+  }
+</script>

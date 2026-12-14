@@ -1,0 +1,13 @@
+---
+import Icon from './Icon.astro';
+interface Props { page: number; pages: number; href: (p: number) => string; label?: string; }
+const { page, pages, href, label = '페이지' } = Astro.props;
+const nums = [...new Set([1, page - 2, page - 1, page, page + 1, page + 2, pages])].filter(p => p >= 1 && p <= pages).sort((a, b) => a - b);
+---
+{pages > 1 && <nav class="pager-nav" aria-label={label}>
+  {page > 1 ? <a class="pager-step" href={href(page - 1)} rel="prev"><Icon name="arrow-left" size={16} />이전</a> : <span class="pager-step" aria-disabled="true"><Icon name="arrow-left" size={16} />이전</span>}
+  <ol>
+    {nums.map((p, i) => <>{i > 0 && p - nums[i - 1] > 1 && <li class="gap" aria-hidden="true">…</li>}<li><a href={href(p)} aria-current={p === page ? 'page' : undefined}>{p}</a></li></>)}
+  </ol>
+  {page < pages ? <a class="pager-step" href={href(page + 1)} rel="next">다음<Icon name="arrow-right" size={16} /></a> : <span class="pager-step" aria-disabled="true">다음<Icon name="arrow-right" size={16} /></span>}
+</nav>}
