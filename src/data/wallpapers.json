@@ -1,5 +1,141 @@
 [
   {
+    "id": "wallpaper-bootstrap-1466",
+    "title": "겨울 물레방아 아래 작은 헌책방",
+    "category": "일러스트",
+    "style": "픽셀 아트 · 인디 게임",
+    "alt": "푸른 겨울 물길 옆에 불 켜진 작은 헌책방이 있고, 건물에 달린 나무 물레방아와 창가 책장이 보이는 픽셀 아트.",
+    "tags": [
+      "일러스트",
+      "픽셀 아트 · 인디 게임",
+      "겨울",
+      "물레방아",
+      "아래",
+      "작은",
+      "헌책방"
+    ],
+    "date": "2026-12-14",
+    "description": "푸른 겨울 물길 옆에 불 켜진 작은 헌책방이 있고, 건물에 달린 나무 물레방아와 창가 책장이 보이는 픽셀 아트.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1466-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1466-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1466-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1466-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1465",
+    "title": "마지막 버스가 떠난 뒤 벤치 위의 빨간 벙어리장갑",
+    "category": "도시·건축",
+    "style": "실사 · 야간 스냅",
+    "alt": "눈이 살짝 쌓인 버스 정류장 나무 벤치 중앙에 빨간 벙어리장갑 한 짝이 놓여 있고, 유리 너머로 따뜻한 가로등 불빛이 번지는 겨울 야경.",
+    "tags": [
+      "도시·건축",
+      "실사 · 야간 스냅",
+      "마지막",
+      "버스가",
+      "떠난",
+      "뒤",
+      "벤치",
+      "위의",
+      "빨간",
+      "벙어리장갑"
+    ],
+    "date": "2026-12-14",
+    "description": "눈이 살짝 쌓인 버스 정류장 나무 벤치 중앙에 빨간 벙어리장갑 한 짝이 놓여 있고, 유리 너머로 따뜻한 가로등 불빛이 번지는 겨울 야경.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1465-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1465-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1465-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1465-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1464",
+    "title": "첫 스케이트 자국이 남은 아침 빙판",
+    "category": "풍경·일상",
+    "style": "실사·필름 사진",
+    "alt": "옅은 아침 햇살이 드는 야외 빙판 위로 얕은 스케이트 자국 두 줄이 곡선을 그리며 이어지는 사진풍 장면.",
+    "tags": [
+      "풍경·일상",
+      "실사·필름 사진",
+      "첫",
+      "스케이트",
+      "자국이",
+      "남은",
+      "아침",
+      "빙판"
+    ],
+    "date": "2026-12-14",
+    "description": "옅은 아침 햇살이 드는 야외 빙판 위로 얕은 스케이트 자국 두 줄이 곡선을 그리며 이어지는 사진풍 장면.. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1464-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1464-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1464-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1464-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1463",
     "title": "서리 내린 개암나무에 앉은 어치",
     "category": "자연·동물",
