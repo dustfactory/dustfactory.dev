@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import pilot from '../../data/noindex-pilot-20261215.json';
 import Icon from '../../components/Icon.astro';
 import WallGrid from '../../components/WallGrid.astro';
 import { url } from '../../lib/url';
@@ -28,7 +29,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.n, item: abs(c.u) })) },
 ] };
 ---
-<Base title={title} description={desc} canonicalPath={wallUrl(w.id)} image={ogFile ? { src: ogFile, alt: w.alt, width: p.width, height: p.height } : undefined}>
+<Base noindex={pilot.wallpapers.includes(w.id)} title={title} description={desc} canonicalPath={wallUrl(w.id)} image={ogFile ? { src: ogFile, alt: w.alt, width: p.width, height: p.height } : undefined}>
 <Fragment slot="head"><script type="application/ld+json" set:html={JSON.stringify(ld)} /></Fragment>
 <section class="gal">
   <ol class="crumbs">{crumbs.slice(1, -1).map(c => <li><a href={c.u}>{c.n}</a></li>)}<li aria-current="page">{name}</li></ol>

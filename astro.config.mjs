@@ -45,6 +45,11 @@ const modelDate = (m) => { try { return statSync(publicDir + m.preview.replace(/
 const modelById = new Map(models.map((m) => [m.id, m]));
 const newestModel = models.reduce((d, m) => { const x = modelDate(m); return x && (!d || x > d) ? x : d; }, null);
 const absUrl = (path) => new URL(path, process.env.SITE_URL || 'https://dustfactory.dev').href;
+const pilot = readJson('./src/data/noindex-pilot-20261215.json');
+const pilotNoindex = new Set([
+  ...pilot.wallpapers.map((id) => '/blog/wallpapers/' + id),
+  ...pilot.models.map((id) => '/blog/3d/' + id),
+]);
 const noSitemap = new Set(['/blog/wallpapers-preview', '/blog/3d/preview-a', '/blog/3d/preview-b', '/blog/wallpapers/index.json']);
 const allNewest = newest(posts) || buildDate;
 
@@ -60,6 +65,7 @@ export default defineConfig({
     sitemap({
       filter: (page) => {
         const path = decodeURIComponent(new URL(page).pathname);
+        if (pilotNoindex.has(path.replace(/\/$/, ''))) return false;
         if (noSitemap.has(path.replace(/\/$/, ''))) return false;
         if (path === '/blog/music' || path === '/blog/music/') return false;
         if (path === '/blog/music/preview' || path === '/blog/music/preview/') return false;

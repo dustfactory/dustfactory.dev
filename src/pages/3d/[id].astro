@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import pilot from '../../data/noindex-pilot-20261215.json';
 import Icon from '../../components/Icon.astro';
 import ModelGrid from '../../components/ModelGrid.astro';
 import { url } from '../../lib/url';
@@ -18,7 +19,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'BreadcrumbList', itemListElement: [{ n: '블로그', u: url('/') }, { n: '3D 모델', u: modelListUrl(1) }, { n: m.name, u: modelUrl(m.id) }].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.n, item: abs(c.u) })) },
 ] };
 ---
-<Base title={m.name + ' 3D 모델 (GLB)'} description={desc.length > 160 ? desc.slice(0, 159) + '…' : desc} canonicalPath={modelUrl(m.id)}>
+<Base noindex={pilot.models.includes(m.id)} title={m.name + ' 3D 모델 (GLB)'} description={desc.length > 160 ? desc.slice(0, 159) + '…' : desc} canonicalPath={modelUrl(m.id)}>
 <Fragment slot="head"><script type="application/ld+json" set:html={JSON.stringify(ld)} /></Fragment>
 <section class="gal">
   <ol class="crumbs"><li><a href={modelListUrl(1)}>3D 모델</a></li><li aria-current="page">{m.name}</li></ol>
