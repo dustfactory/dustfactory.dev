@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/chrome-spell-check-basic-vs-enhanced/thumbnail.webp"
+  alt: "크롬 맞춤법 검사에서 기본과 향상된 검사의 입력 데이터 전송 차이를 살피는 안내 그림."
+  width: 1200
+  height: 1200
 title: "크롬 맞춤법 검사 설정: 기본과 향상된 검사는 뭐가 다를까?"
 description: "Chrome 맞춤법 검사 켜기와 끄기, 구글로 입력 텍스트가 전송되는 조건, 윈도우·맥에서 빨간 밑줄이 안 뜰 때 확인할 순서를 정리합니다."
 category: "it"
@@ -29,12 +34,16 @@ Chrome을 쓰는 윈도우·맥·리눅스 컴퓨터를 기준으로 설명합�
 
 일단 기본 맞춤법 검사부터 써보세요. 회사 메일, 건강 관련 신청서, 타인의 개인정보가 포함된 입력란을 자주 쓰면 굳이 향상된 모드를 켤 이유가 적습니다. 반대로 기본에서 잘 못 잡아내는 일반 영문 오타 때문에 향상된 모드를 쓰고 싶다면, 소속 기관의 데이터 이용 규칙부터 확인하세요. 표의 전송 여부는 Chrome 맞춤법 기능에 관한 설명이에요. 사이트 자체의 저장이나 확장 프로그램의 데이터 처리까지 막는다는 뜻은 아닙니다.
 
+<img src="/blog/images/chrome-spell-check-basic-vs-enhanced/basic-vs-enhanced-text-flow.webp" alt="기본 맞춤법 검사에서는 입력 텍스트를 구글에 보내지 않고, 향상된 맞춤법 검사에서는 추천을 위해 입력 텍스트를 구글에 보낸다는 비교 도식." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 컴퓨터에서 설정하는 방법
 
 1. Chrome 오른쪽 위 점 세 개를 누르고 설정을 엽니다. 왼쪽 메뉴에서 언어를 고릅니다. 메뉴를 못 찾으면 주소창에 `chrome://settings/languages`를 직접 넣어도 됩니다.
 2. 맞춤법 검사 항목에서 웹페이지 입력 시 맞춤법 오류 확인을 켭니다. 자주 쓰는 프로필이 여러 개라면 오른쪽 위 프로필 표시를 보고 지금 설정하는 창이 맞는지 확인하세요.
 3. 기본 맞춤법 검사와 향상된 맞춤법 검사 중 하나를 고릅니다. 빨간 밑줄을 없애고 싶은 경우에는 향상된 모드를 끄는 데서 멈추지 말고, 맞춤법 검사 자체를 끄세요.
 4. 현재 페이지에 쓰던 초안이 있다면 먼저 저장하세요. 그런 뒤 전송 버튼을 누를 필요가 없는 일반 입력란에서, 지원하는 언어의 가짜 예문으로 확인합니다. 영어 검사를 보려면 예를 들어 `I recieved the letter.`를 적고 마지막에 공백을 넣어요. `recieved`에 표시되거나 우클릭 제안에 `received`가 보이는지 확인합니다. 이 예문은 검사 경로를 비교하기 위한 것이지, 모든 사이트에서 같은 표시가 뜬다는 보장은 아닙니다.
+
+<img src="/blog/images/chrome-spell-check-basic-vs-enhanced/choose-spell-check-setting.webp" alt="데스크톱 크롬에서 설정과 언어를 열어 맞춤법 검사 방식에 기본 또는 향상된 검사를 선택하는 순서." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 한 곳에서만 밑줄이 안 보일 때
 

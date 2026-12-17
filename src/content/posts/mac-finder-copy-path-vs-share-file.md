@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/mac-finder-copy-path-vs-share-file/thumbnail.webp"
+  alt: "Finder에서 파일이 있는 경로와 파일 자체를 구분하는 방법을 소개하는 표지 그림."
+  width: 1200
+  height: 1200
 title: "맥 파일 경로 복사: Finder에서 위치만 복사하고 다시 여는 법"
 description: "맥에서 파일 자체가 아닌 경로를 복사하는 메뉴, Finder에서 받은 폴더 경로를 여는 단축키, 다른 사람에게는 파일 첨부나 공유 링크가 필요한 이유를 정리합니다."
 category: "it"
@@ -24,6 +29,8 @@ draft: false
 
 별도 앱이나 비용은 없고, 따라 하는 데 1~2분이면 됩니다. 이 글은 맥에서 Finder를 사용하는 경우를 기준으로 해요. 외장 디스크나 서버 공유 폴더의 경로를 다시 사용할 때는 그 볼륨이 먼저 연결되어 있어야 합니다. 경로가 남아 있는 것과 연결된 상태라는 건 별개예요.
 
+<img src="/blog/images/mac-finder-copy-path-vs-share-file/finder-copy-as-pathname.webp" alt="Finder 항목을 오른쪽 클릭한 뒤 Option 키를 누르고 경로 이름 복사 메뉴를 선택하는 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 언제 경로를 보내고 언제 파일을 보낼까?
 
 | 상황 | 보낼 것 |
@@ -35,6 +42,8 @@ draft: false
 예를 들어 프로젝트의 PDF가 이미 팀 공유 폴더에 있고 상대도 그 폴더에 접근할 수 있다면, 팀 경로 안에서 어느 폴더에 있는지 알려주는 것만으로 충분할 수 있어요. 반면 개인 다운로드나 바탕화면에만 있는 문서라면, 상대에게는 첨부나 승인된 공유 링크가 필요해요. 같은 이름의 폴더를 각자 사용하더라도 서로의 저장 공간을 연결하는 기능은 아니니까요.
 
 공용 채팅에 경로를 붙여 넣기 전에는 사용자 이름과 고객명, 프로젝트명 같은 중간 폴더가 함께 노출되지 않는지 확인하세요. 경로 자체로 파일 읽기 권한이 생기지 않더라도 이름과 폴더 구조는 공개될 수 있습니다. 링크를 줄 때는 상대방에게 꼭 필요한 범위로 열람 권한을 지정하고, 무작정 모든 사람에게 공개로 바꿀 필요는 없어요.
+
+<img src="/blog/images/mac-finder-copy-path-vs-share-file/pathname-or-actual-file.webp" alt="같은 맥에서 위치만 다시 찾을 때는 경로를 복사하고 다른 사람에게 파일을 전달할 때는 파일을 공유해야 한다는 비교 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 받은 경로로 Finder에서 다시 열기
 

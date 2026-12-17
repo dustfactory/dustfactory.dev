@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/excel-filter-visible-rows-subtotal-9-109/thumbnail.webp"
+  alt: "스프레드시트에서 필터와 숨긴 행의 부분합을 비교하는 엑셀 SUBTOTAL 9와 109 안내."
+  width: 1200
+  height: 1200
 title: "엑셀 필터한 행만 더하기: SUM과 SUBTOTAL 9·109 차이"
 description: "엑셀에서 필터에 남은 행만 합산하는 SUBTOTAL 수식과 수동 숨기기 차이를, 숫자 세 개를 넣은 비교 표로 확인합니다."
 category: "it"
@@ -37,6 +42,8 @@ D6에 `=SUM(B2:B4)`, D7에 `=SUBTOTAL(9,B2:B4)`, D8에 `=SUBTOTAL(109,B2:B4)`를
 
 마지막 줄을 손으로 세면 더 쉬워요. 9는 필터로 빠진 30만 빼고 직접 숨긴 20은 더해요. 그러니 10+20=30이에요. 109는 필터에서 빠진 30과 수동 숨김 20을 모두 빼서 10만 남습니다. 표는 [Microsoft의 SUBTOTAL 설명](https://support.microsoft.com/ko-kr/excel/functions/subtotal-function)에 적힌 규칙을 예제 숫자에 적용한 기대 결과예요. 특정 Excel 버전에서 앱 화면을 직접 테스트했다는 의미는 아닙니다.
 
+<img src="/blog/images/excel-filter-visible-rows-subtotal-9-109/subtotal-9-vs-109.webp" alt="값 10, 20, 30을 비교해서 필터로 제외된 30은 두 식 모두 제외하고, 수동 숨김 20은 9만 더해 결과가 30과 10으로 달라진다는 도식." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 내 파일에서 적용하는 순서
 
 1. 금액 열에서 실제 값이 들어 있는 첫 행과 마지막 행을 확인해요. 예를 들어 B2:B150이라면 제목 셀 B1이나 별도로 입력한 합계 행은 포함하지 않습니다.
@@ -45,6 +52,8 @@ D6에 `=SUM(B2:B4)`, D7에 `=SUBTOTAL(9,B2:B4)`, D8에 `=SUBTOTAL(109,B2:B4)`를
 4. 처음엔 모든 필터를 풀고 예상 합계와 맞춰 보세요. 그다음 값이 분명한 한 행만 필터로 빼고, 수식이 그 금액만큼 줄었는지 보면 됩니다. 직접 숨김도 써야 하는 파일이라면 필터를 풀고 한 행을 수동으로 숨겨 9와 109를 비교하세요.
 
 전체 금액과 지금 화면에 보이는 금액이 둘 다 필요한 보고서라면 수식을 하나로 합치지 않는 편이 좋아요. 예를 들어 “전체 신청 금액”은 SUM, “현재 필터로 확인한 금액”은 SUBTOTAL 109를 각각 표시해요. 그러면 동료나 내가 필터를 바꿔도 어떤 숫자를 회의 자료에 붙여야 하는지 바로 알 수 있어요. 공유 문서에서 각자가 남에게 영향을 주지 않고 필터를 보는 방법은 [엑셀 Sheet View에서 내 필터만 따로 보기](/blog/posts/excel-sheet-view-private-filter/)가 다룹니다. 그 기능이 어떤 금액을 더할지를 대신 정해 주는 건 아니에요.
+
+<img src="/blog/images/excel-filter-visible-rows-subtotal-9-109/visible-total-workflow.webp" alt="세로 값 범위를 고른 뒤 필터와 수동 숨김을 구분하고, 필요한 SUBTOTAL 번호 9 또는 109를 선택하는 작업 순서." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 표의 요약 행과 흔한 실수
 

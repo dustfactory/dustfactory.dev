@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/geminids-2026-korea-livestream-skywatching/thumbnail.webp"
+  alt: "보라색 겨울 하늘의 유성을 바라보는 인물과 2026 쌍둥이자리 유성우 제목을 넣은 설명용 그림."
+  width: 1200
+  height: 1200
 title: "2026 쌍둥이자리 유성우: 12월 14일 생중계와 관측 시간"
 description: "12월 14일 밤 9시 국립과천과학관 쌍둥이자리 유성우 생중계, 밤 11시 예상 극대, 서울에서 맨눈으로 볼 때의 준비와 공식 채널을 정리합니다."
 category: "life"
@@ -25,6 +30,8 @@ draft: false
 
 [과학기술정보통신부 보도자료](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793592&pWiseMinistry=ministryNews&repCode=A00033&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98)와 [한국천문연구원 12월 천문 달력](https://www.kasi.re.kr/file/1795418647258_1.pdf#page=7)을 기준으로 정리했어요. 이번 방송은 과천, 천안홍대용과학관, 밀양아리랑우주천문대, 하와이 마우나케아 등 4곳의 관측을 연결할 예정입니다. 한 화면으로 여러 곳의 관측을 따라갈 수 있다는 점이 집에서 보기 좋은 이유예요. 어느 관측지에서 유성이 몇 개 보일지까지 보장한다는 뜻은 아닙니다.
 
+<img src="/blog/images/geminids-2026-korea-livestream-skywatching/official-stream-location.webp" alt="국립과천과학관 공식 유튜브 채널의 라이브 탭에서 지난 방송을 확인하는 위치를 나타낸 도식." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 집에서 생중계 찾는 순서
 
 1. [국립과천과학관 공식 유튜브의 라이브 탭](https://www.youtube.com/channel/UCWnC1rQyetvJ29Qjt2mQpoA/streams)을 엽니다. 휴대폰에서 앱으로 넘어가면 채널 이름이 국립과천과학관인지 확인하고 라이브 탭으로 가면 돼요.
@@ -33,6 +40,8 @@ draft: false
 4. 화면이 어둡다고 영상이 멈춘 건 아닐 수 있어요. 천체 관측 화면은 공연 영상처럼 계속 장면이 바뀌지 않습니다. 영상 재생 시간이나 소리가 움직이는지 먼저 보고, 화면 전체에서 짧게 지나가는 빛을 찾아보세요. 자정에 접속하더라도 한국 기준 15일 새벽 1시까지가 안내된 방송 시간이에요.
 
 연령 제한이나 현장 예약을 전제로 안내하는 글은 아니에요. 공식 공개 채널에서 방송을 찾는 방법입니다. 모바일 데이터가 부담되면 와이파이에서 켜고, 새벽에 보기 어려운 가족과는 같은 화면으로 21시대부터 가볍게 보는 편이 편합니다. 중계가 끝난 뒤 다시보기 제공 여부는 아직 당연한 것으로 가정하지 마세요.
+
+<img src="/blog/images/geminids-2026-korea-livestream-skywatching/dark-sky-viewing-setup.webp" alt="도시 조명을 피하고 어둠에 약 30분 눈을 적응시킨 뒤 망원경 없이 넓은 하늘을 보는 유성 관측 준비 순서." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 집 근처에서 직접 본다면
 
