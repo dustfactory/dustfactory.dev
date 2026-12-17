@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/mac-trackpad-three-finger-drag-vs-drag-lock/thumbnail.webp"
+  alt: "맥 트랙패드에서 손을 뗐을 때 창이 계속 따라오는지 확인하는 그림"
+  width: 1200
+  height: 1200
 title: "맥 트랙패드 드래그가 안 놓일 때: 세 손가락과 드래그 잠금 차이"
 description: "맥북과 Magic Trackpad에서 손을 떼도 창이 따라올 때, 드래그 잠금과 세 손가락 드래그가 시작되고 끝나는 조건을 비교하는 방법입니다."
 category: it
@@ -15,6 +20,8 @@ Finder 창을 구석으로 옮겼는데 손가락을 트랙패드에 다시 올�
 
 이 안내는 Mac에서 트랙패드로 창이나 항목을 옮기는 사람을 대상으로 합니다. Apple은 세 손가락 옵션을 Force Touch를 지원하는 트랙패드의 기능으로 안내합니다. macOS에 따라 메뉴 이름이 다를 수 있습니다. 외장 마우스의 버튼을 누른 채 끄는 동작과도 구분하세요. [Apple의 세 손가락 드래그 안내](https://support.apple.com/ko-kr/102341)
 
+<img src="/blog/images/mac-trackpad-three-finger-drag-vs-drag-lock/drag-end-rules.webp" alt="드래그 잠금 사용 시 한 번 더 탭해 놓고 세 손가락 드래그는 손을 떼어 놓는 방식의 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 시작하는 법보다 놓는 법을 고르세요
 
 | 방식 | 어떻게 잡나요? | 어떻게 놓나요? | 어울리는 상황 |
@@ -24,6 +31,8 @@ Finder 창을 구석으로 옮겼는데 손가락을 트랙패드에 다시 올�
 | 세 손가락으로 드래그 | 이동할 항목 위에서 세 손가락을 움직임 | 손가락을 떼어 종료 | 창을 자주 짧게 옮기기 |
 
 첫째와 둘째는 시작하는 동작이 같습니다. 손을 뗀 다음에만 차이가 납니다. Apple에 따르면 잠금을 쓰지 않는 방식도 트랙패드 **가장자리에서는 1초 이내**로 이어질 수 있습니다. 손가락을 다시 올려 놓을 시간을 주기 위해서입니다. 여기서도 탭하면 바로 멈춥니다. 가장자리에서만 잠깐 이어지는 것과, 가운데에서도 놓이지 않은 채 탭을 기다리는 것을 구분해 보세요. [포인터 제어의 드래그 방식 설명](https://support.apple.com/ko-kr/guide/mac-help/unac899/mac)
+
+<img src="/blog/images/mac-trackpad-three-finger-drag-vs-drag-lock/test-one-window.webp" alt="실제 파일 대신 Finder 창의 제목 막대를 옮긴 뒤 손을 떼어 동작을 확인하는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 창 하나만 열어 직접 구분하기
 

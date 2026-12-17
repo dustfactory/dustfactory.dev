@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-17-market-binance-nest-usdc-forfeiture/thumbnail.webp"
+  alt: "동결된 USDC의 반환 청구와 법적 절차를 상징하는 문서와 저울 그림"
+  width: 1200
+  height: 1200
 title: "바이낸스 보관법인, 동결된 USDC 11억6,700만달러 반환 청구 — '3억4,231만달러는 훔쳐간 적도 없다'"
 description: "바이낸스닷컴의 청산·보관법인 네스트가 미국 정부의 몰수 절차에 걸린 USDC 11억6,700만달러 전액의 반환을 청구했습니다. 이 중 3억4,231만달러는 공격자가 자사 주소를 떠나게 한 적도, 보유한 적도 없다는 주장입니다. 한편 미국 현물 비트코인 ETF는 12월 16일 2억8,160만달러가 빠져나가며 닷새 연속 순유출 합계가 10억6,000만달러에 달했습니다."
 pubDate: "2026-12-17T09:35:00Z"
@@ -8,6 +13,8 @@ draft: false
 ---
 
 바이낸스닷컴의 청산·결제·보관을 맡는 네스트 클리어링 앤드 커스터디(Nest Clearing and Custody Limited, NCCL)가 미국 정부의 몰수 절차에 걸린 USDC 약 11억6,700만달러 전액의 반환을 청구했습니다. 12월 2일(현지시간) 워싱턴DC 연방지방법원에 제출된 확인 청구(verified claim) 내용이 12월 17일 보도됐습니다. 아직 법원이 청구를 받아들인 것은 아니며, 소유권을 둘러싼 다툼이 본격화한 단계입니다.
+
+<img src="/blog/images/2026-12-17-market-binance-nest-usdc-forfeiture/request-versus-decision.webp" alt="반환을 요구한 청구 문서와 아직 그 청구와 별개인 판단 절차를 구분한 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 쟁점은 3억4,231만달러
 
@@ -23,6 +30,8 @@ draft: false
 - **'선량한 소유자' 주장.** 네스트는 미국 연방법전 18편 983조(d)의 선량한 소유자(innocent owner) 보호를 근거로 들었습니다. 소유권이 도난 이전부터 있었고 범죄 행위를 알지 못했다는 주장입니다. 네스트는 원래 해커가 자산을 더 가져가지 못하도록 정부의 동결 신청에 동의했지만, 이제는 법적 소유권을 근거로 몰수에 맞서고 있습니다.
 - **요구 내용.** 네스트는 동결 재산에 대한 모든 권리를 인정하고, 원래 스테이블코인이나 같은 양의 신규 발행 USDC, 또는 달러 상당액을 돌려달라고 법원에 요청했습니다. 서클은 몰수 명령이 내려지면 동결분과 같은 양의 대체 USDC를 발행하기로 합의한 상태입니다.
 - **사용자 잔액.** 네스트는 계열사와 함께 영향받은 모든 사용자 계정 잔액을 복원하고 손실을 자사 대차대조표로 흡수했다고 밝혔습니다. 바이낸스는 단계적 복원 끝에 11월 26일 출금 중단을 해제했습니다.
+
+<img src="/blog/images/2026-12-17-market-binance-nest-usdc-forfeiture/separate-etf-flows.webp" alt="별도로 집계하는 비트코인 ETF의 자금 유출을 개념적으로 보여주는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 비트코인 ETF, 닷새 10억6,000만달러 유출
 

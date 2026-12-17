@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-17-market-kospi-kosdaq-close/thumbnail.webp"
+  alt: "코스피와 코스닥 마감 자료를 각각 확인하는 편집자 일러스트"
+  width: 1200
+  height: 1200
 title: "코스피 +2.26%·코스닥 +1.49% 마감 — 기관 8,367억 홀로 매수, 반도체 급등에 5,150선 회복"
 description: "2026년 12월 17일 코스피가 전일 대비 2.26% 오른 5,153.66, 코스닥이 1.49% 오른 743.46으로 마감했습니다. 간밤 미국 반도체주 급등에 3% 넘게 출발한 뒤 상승폭을 일부 반납했지만, 기관이 8,367억 원을 홀로 순매수하며 지수를 떠받쳤습니다. 외국인은 10거래일 연속 순매도를 이어갔습니다."
 pubDate: "2026-12-17T06:41:00Z"
@@ -8,6 +13,8 @@ draft: false
 ---
 
 2026년 12월 17일 국내 증시는 코스피와 코스닥이 동반 상승 마감했습니다. 간밤 미국 반도체주 급등 훈풍에 장 초반 3% 넘게 치솟았던 코스피는 상승폭을 일부 반납했지만, 기관의 대규모 매수에 힘입어 5,150선을 지켜냈습니다. 전날 장중 급락을 딛고 V자 반등했던 데 이어 이틀 연속 상승입니다.
+
+<img src="/blog/images/2026-12-17-market-kospi-kosdaq-close/two-close-indexes.webp" alt="코스피와 코스닥 종가를 서로 다른 지표로 읽도록 두 카드에 나눈 개념도" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 마감 수치
 
@@ -20,6 +27,8 @@ draft: false
 - **코스닥:** 741.91로 출발해 장중 745.21까지 올랐고, 743.46으로 마쳤습니다. 거래대금은 6조 9,978억 원입니다.
 
 코스피 종가 변동률 +2.26%는 마감 발행 기준인 ±1.5%를 넘었습니다.
+
+<img src="/blog/images/2026-12-17-market-kospi-kosdaq-close/flow-participants.webp" alt="투자자별 수급과 지수 마감 수치가 별도 항목임을 보여주는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 수급
 

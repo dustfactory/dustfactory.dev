@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-drive-shortcut-visible-but-no-access/thumbnail.webp"
+  alt: "공유 폴더에 보이는 바로가기와 접근이 제한된 원본 문서를 구분한 그림"
+  width: 1200
+  height: 1200
 title: "구글 드라이브 바로가기는 보이는데 안 열릴 때: 원본 권한 확인법"
 description: "팀 공유 폴더에서 Google Drive 바로가기가 보이지만 열리지 않을 때, 원본 접근 권한과 로그인 계정을 확인하고 사본과 구분하는 방법입니다."
 category: it
@@ -25,6 +30,8 @@ draft: false
 
 Google은 바로가기 하나를 여러 곳에서 쓸 수 있도록 허용합니다. 공식 도움말 기준 한 사람이 파일이나 폴더 하나에 직접 만들 수 있는 바로가기는 최대 500개, 해당 항목을 가리키는 전체 바로가기는 최대 5,000개입니다. 하지만 바로가기 개수는 접근 권한을 바꾸지 않습니다. 폴더를 두 곳 열어 볼 수 있더라도 원본은 한 곳의 공유 설정을 따릅니다. [Google 바로가기 도움말](https://support.google.com/drive/answer/9700156?co=GENIE.Platform%3DDesktop&hl=ko)
 
+<img src="/blog/images/google-drive-shortcut-visible-but-no-access/shortcut-original-account.webp" alt="바로가기인지 확인한 뒤 현재 계정과 원본 접근 권한을 확인하는 흐름" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 파일이 안 열릴 때, 세 곳을 순서대로 보세요
 
 1. **팀 폴더에서 항목 종류를 확인합니다.** 바로가기 표시가 붙어 있다면 폴더 안의 이름이 실제 파일을 뜻한다고 가정하지 마세요. 동료에게는 목록이 보이는지, 항목을 눌렀을 때 액세스 요청 화면이 나오는지, 아니면 항목 자체가 없다고 나오는지만 먼저 물어보면 됩니다. 폴더가 아예 안 열리는 상황이라면 이 글의 바로가기 점검보다 먼저 폴더 접근을 확인해야 합니다.
@@ -32,6 +39,8 @@ Google은 바로가기 하나를 여러 곳에서 쓸 수 있도록 허용합니
 3. **원본을 열 수 있는 사람이 실제 파일의 공유 화면을 봅니다.** 바로가기 이름만 보고 폴더 권한을 바꾸지 말고, 연결된 원본을 열어 공유 버튼을 누릅니다. 누락된 사람이 있고 업무상 필요한 자료라면 소유자가 해당 계정이나 승인된 그룹에 필요한 역할을 줍니다. 읽기만 필요하면 뷰어부터 확인하세요. 바꾼 뒤에는 소유자 화면에서 한 번 더 열어보는 대신, 막혔던 동료가 같은 계정으로 실제 바로가기를 다시 열어 봅니다. [파일 공유와 역할 설정](https://support.google.com/drive/answer/2494822?hl=ko)
 
 이 과정에서도 원본 자체가 확인되지 않으면 소유자에게 휴지통이나 복원 가능 여부를 확인해 달라고 하세요. Google 도움말은 파일을 열 권한이 없거나, 원본이 휴지통에 있거나, 원본이 삭제된 경우에 바로가기가 작동하지 않을 수 있다고 안내합니다. 권한 문제와 원본이 없는 문제는 같은 조치로 해결되지 않습니다.
+
+<img src="/blog/images/google-drive-shortcut-visible-but-no-access/live-link-versus-copy.webp" alt="최신 원본을 가리키는 바로가기와 제출 때 따로 보관하는 사본을 비교한 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 최신 일정표와 제출본을 분리해 보세요
 
