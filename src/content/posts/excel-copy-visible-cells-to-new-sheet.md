@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/excel-copy-visible-cells-to-new-sheet/thumbnail.webp"
+  alt: "엑셀에서 화면에 보이는 셀만 골라 새 시트에 옮기는 안내 표지."
+  width: 1200
+  height: 1200
 title: "엑셀에서 보이는 셀만 복사: 숨긴 행을 빼고 새 시트에 옮기기"
 description: "엑셀에서 숨긴 행과 열을 빼고 복사하는 Windows 방법, 웹용 Excel 표의 예외, 새 파일에서 누락을 확인하는 예제입니다."
 category: it
@@ -25,12 +30,16 @@ draft: false
 
 여기서 표는 제목 행에 색을 칠해 놓은 목록이 아니라 표로 서식 지정을 적용한 Excel 표를 뜻합니다. 웹에서 표에 필터를 건 경우의 예외를 수동으로 숨긴 모든 행과 열에 확대해서 적용하지 마세요. 중요한 파일이라면 직접 복사 결과를 확인하거나 확실히 대조할 수 있는 Windows 앱 경로를 쓰세요.
 
+<img src="/blog/images/excel-copy-visible-cells-to-new-sheet/visible-cells-copy-then-paste.webp" alt="원본 범위에서 보이는 셀만 선택하고 복사한 다음 빈 시트에 붙여넣는 순서." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## Windows에서 범위를 지정해 복사하기
 
 1. 제목 행부터 마지막 데이터 행까지 필요한 범위를 잡아요. 예를 들어 신청 번호와 날짜가 A1:D5에 있다면 그 사각형만 선택하세요. 열 문자 A:D 전체를 고르면 근처 메모나 나중에 추가한 데이터까지 들어올 수 있어요.
 2. 홈 → 찾기 및 선택 → 이동 옵션을 열어요. 문서 번역이나 버전에 따라 마지막 메뉴가 ‘선택으로 이동’으로 보일 수 있습니다. Ctrl+G를 누른 뒤 ‘옵션’을 여는 방법도 있어요.
 3. 화면에 보이는 셀만을 선택하고 확인한 뒤 Ctrl+C를 누르세요. 그다음 다른 원본 셀을 다시 클릭해서 선택 범위를 바꾸지 말고, 받을 시트 탭이나 별도 통합 문서로 이동하세요.
 4. 필터와 숨긴 행이 없는 빈 시트의 A1처럼 왼쪽 위 셀을 하나만 고르고 붙여 넣어요. 원본에 빈틈이 있더라도 복사된 데이터는 대상에서 이어 붙을 수 있습니다. 기존 표 위에 겹쳐 붙이면 남아 있던 데이터와 섞여 결과를 읽기 어려워요.
+
+<img src="/blog/images/excel-copy-visible-cells-to-new-sheet/practice-original-vs-clean-sheet.webp" alt="연습용 예시에서 확정 행만 골라 새 시트에 옮기면 AP-41과 AP-43이 남는 비교 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 연습용 4행으로 확인하기
 

@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/mac-onedrive-keep-on-device-vs-free-up-space/thumbnail.webp"
+  alt: "구름에만 있는 파일과 맥에서 오프라인으로 열도록 고정한 파일을 나란히 비교한 그림"
+  width: 1200
+  height: 1200
 title: "맥 OneDrive 오프라인 파일: 항상 유지와 공간 확보의 차이"
 description: "맥 Finder에서 원드라이브 파일을 오프라인으로 고정할 때와 맥에 내려받은 사본만 비울 때의 차이. 구름과 체크가 함께 보이는 경우와 출발 전 확인 순서를 정리했어요."
 category: it
@@ -25,6 +30,8 @@ draft: false
 | ‘공간 확보’로 온라인 전용 전환 | 다시 받기 전에는 안 됨 | 그대로 |
 | 동기화 폴더에서 휴지통으로 이동 | 파일이 삭제됨 | 삭제가 동기화될 수 있음 |
 
+<img src="/blog/images/mac-onedrive-keep-on-device-vs-free-up-space/pin-and-test-offline.webp" alt="발표 자료만 골라 ‘항상 이 장치에 유지’를 선택하고 다운로드가 끝난 뒤 Wi-Fi를 꺼서 파일을 직접 여는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 출발 전에는 필요한 폴더만 고정해요
 
 1. 인터넷에 연결된 상태에서 Finder 사이드바의 ‘위치’에 있는 OneDrive를 여세요. 개인과 회사 계정을 둘 다 쓰면 먼저 어느 계정에 자료가 있는지 확인해요.
@@ -33,6 +40,8 @@ draft: false
 4. Wi-Fi를 잠깐 끄고, 열어 둔 미리보기가 아니라 Finder에서 PPT·PDF를 새로 여세요. 휴대전화 테더링이나 유선망이 연결되어 있으면 역시 끄거나 연결을 끊어야 오프라인 확인이 됩니다. 문서가 정상적으로 열리는지 확인하고 나서 네트워크를 다시 켜세요.
 
 자료가 3개면 3개를 모두 여는 게 좋아요. 특히 PDF만 테스트하고 PPT는 넘기기 쉬운데, 하나를 열었다고 같은 폴더의 나머지 자료도 전부 준비됐다는 뜻은 아니에요. PPT에 온라인 영상이나 링크가 있으면 파일 자체가 열려도 그 안의 인터넷 자료까지 자동으로 따라오지는 않아요. 실제로 보여줄 슬라이드도 한 번 넘겨 보세요.
+
+<img src="/blog/images/mac-onedrive-keep-on-device-vs-free-up-space/free-space-vs-trash.webp" alt="공간 확보는 맥의 사본만 비우고 클라우드 원본은 유지하지만, 휴지통으로 옮기면 삭제도 동기화될 수 있다는 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 돌아온 뒤에는 삭제가 아니라 ‘공간 확보’
 

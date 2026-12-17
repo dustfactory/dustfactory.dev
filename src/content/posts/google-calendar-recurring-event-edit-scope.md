@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-calendar-recurring-event-edit-scope/thumbnail.webp"
+  alt: "달력에 표시된 한 회차를 중심으로 반복 일정의 수정 범위를 나눠 살펴보는 그림"
+  width: 1200
+  height: 1200
 title: "구글 캘린더 반복 일정 수정: 이번만 바꿀지 다음부터 바꿀지"
 description: "구글 캘린더에서 반복 일정의 이번 회차만 옮기거나, 특정 날짜부터 매주 새 시간으로 바꾸는 법. 첫 회차에서 향후 일정 옵션이 안 보이는 이유도 정리했어요."
 category: it
@@ -11,6 +16,8 @@ draft: false
 - 다음 주부터 시간이 계속 바뀐다면 새 시간이 시작되는 날짜를 골라 <strong>‘이 일정 및 향후 일정’</strong>으로 저장하세요.
 - <strong>‘모든 일정’</strong>은 지난 회차도 바꿀 수 있어요. 과거 기록을 남겨야 한다면 선택하지 마세요.
 
+<img src="/blog/images/google-calendar-recurring-event-edit-scope/choose-date-and-scope.webp" alt="반복 일정에서 이번 한 번은 ‘이 일정’, 그날부터는 ‘이 일정 및 향후 일정’, 과거를 포함한 전체는 ‘모든 일정’을 고르는 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 저장 버튼보다 먼저 날짜를 고르세요
 
 매주 월요일 오후 2시에 열던 회의가 있다고 해 볼게요. 이번 월요일만 오후 3시로 옮기는 것과, 다음 월요일부터 쭉 오후 3시에 여는 건 다른 변경이에요. 두 경우 모두 시간을 3시로 고치지만, 처음에 여는 날짜와 저장할 때 고르는 범위가 달라요. 다음 주부터 바뀌는데 이번 주 회의를 열어 ‘이 일정 및 향후 일정’을 누르면 이번 주도 같이 바뀝니다.
@@ -22,6 +29,8 @@ draft: false
 | 이번 주 한 번만 | 이번 주 회의 | 이 일정 |
 | 다음 주부터 계속 | 새 시간이 처음 적용될 회의 | 이 일정 및 향후 일정 |
 | 지나간 날짜도 포함해 전부 | 해당 반복 일정 | 모든 일정 |
+
+<img src="/blog/images/google-calendar-recurring-event-edit-scope/december-28-start-example.webp" alt="12월 21일 회의는 오후 2시로 두고, 12월 28일부터 바꿔 12월 28일과 1월 4일은 모두 오후 3시가 된 예시" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 예시: 12월 28일부터 회의가 오후 3시라면
 

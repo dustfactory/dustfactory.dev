@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/mac-finder-file-extension-global-vs-individual/thumbnail.webp"
+  alt: "같은 이름으로 보이는 두 문서를 비교해 Finder에서 PDF와 DOCX 확장자를 확인하는 모습"
+  width: 1200
+  height: 1200
 title: "맥 Finder 확장자 확인: 파일 하나만 보이게 할 때와 전체를 켤 때"
 description: "정보 가져오기와 Finder 고급 설정이 충돌할 때 어느 쪽이 우선인지, 이름을 수정하지 않고 .pdf.pdf 같은 중복 확장자를 확인하는 방법입니다."
 category: it
@@ -11,6 +16,8 @@ draft: false
 - 폴더를 훑으며 여러 파일을 비교할 때는 Finder 고급 설정에서 모든 파일 확장자 보기를 켜세요. 이 설정은 파일별 가리기보다 우선합니다.
 - 전체 보기를 끈다고 전부 가려지는 건 아니에요. 원래 파일마다 저장돼 있던 표시 상태가 다시 적용됩니다.
 
+<img src="/blog/images/mac-finder-file-extension-global-vs-individual/one-file-get-info.webp" alt="제출할 파일 하나를 선택하고 Command+I의 ‘이름 및 확장자’에서 실제 이름을 읽는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 제출할 파일이 하나라면 이름부터 확인하세요
 
 Finder에 과제 파일이 ‘발표자료’로 보여서 확장자가 없다고 판단하기 쉬워요. 하지만 이름 끝의 일부가 가려져 있을 수 있습니다. 이때 .pdf를 먼저 붙이면 결과가 원래 이름과 달라지거나, 확장자가 두 번 붙은 파일을 만들 수도 있어요. 파일을 변환할 계획이 없고 이름만 확인하려는 거라면 원본을 건드리지 않는 순서로 시작하세요.
@@ -21,6 +28,8 @@ Finder에 과제 파일이 ‘발표자료’로 보여서 확장자가 없다�
 4. 앞으로도 그 파일만 Finder 목록에서 확장자가 보이게 하고 싶다면 같은 항목의 **확장자 가리기** 체크를 풉니다. 반대로 파일 하나만 가리려면 체크하되, 전체 확장자 보기부터 확인해야 해요.
 
 가령 이름 칸에 ‘발표자료.pdf’라고 적혀 있으면, Finder 목록에서 ‘발표자료’로 보였더라도 또 .pdf를 붙일 필요가 없어요. 이미 ‘발표자료.pdf.pdf’라면, 점 뒤의 마지막 부분만 보지 말고 전체 이름을 봐야 중복을 알 수 있죠. 앱에서 실제로 여는 것과 제출처가 요구하는 파일 형식도 따로 확인하세요. 이름이 PDF처럼 보인다고 내용까지 PDF인 건 아닙니다.
+
+<img src="/blog/images/mac-finder-file-extension-global-vs-individual/global-display-priority.webp" alt="Finder에서 모든 파일 확장자 보기가 켜져 있으면 개별 가리기보다 우선하고, 끄면 각 파일의 저장된 설정을 따르는 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 여러 파일을 비교할 때는 전체 표시가 편합니다
 

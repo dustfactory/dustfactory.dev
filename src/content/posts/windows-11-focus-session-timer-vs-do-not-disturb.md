@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/windows-11-focus-session-timer-vs-do-not-disturb/thumbnail.webp"
+  alt: "25분 집중 타이머 옆에 새 메일 알림이 함께 표시되는 상황을 보여주는 그림"
+  width: 1200
+  height: 1200
 title: "윈도우 11 집중 세션: 타이머만 쓰고 업무 알림은 받는 방법"
 description: "윈도우 11 집중 세션에서 방해 금지만 빼고 타이머를 쓰는 법. 작업 표시줄 배지와 메시지 배너를 구분하고, 집중이 끝났는데 알림이 안 올 때 확인할 순서를 정리했어요."
 category: it
@@ -24,6 +29,8 @@ draft: false
 | 회의가 끝날 때까지 배너만 줄이기 | 방해 금지 수동 켜기 | 집중 타이머는 시작되지 않으며 허용한 알림은 통과할 수 있음 |
 | 매일 일정한 시간에 배너 줄이기 | 방해 금지의 시간대 규칙 | 지정 시간에 자동으로 켜지며 집중 세션과 별도로 작동 |
 
+<img src="/blog/images/windows-11-focus-session-timer-vs-do-not-disturb/focus-timer-keep-banners.webp" alt="설정의 시스템 집중에서 ‘방해 금지 켜기’의 체크만 풀고 25분 집중 타이머를 시작하는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 타이머를 켜기 전에 집중 옵션을 바꿔요
 
 1. Win+I를 눌러 설정 → 시스템 → 집중으로 들어가세요. 메뉴가 ‘포커스’로 보이는 환경도 있어요.
@@ -32,6 +39,8 @@ draft: false
 4. 시작한 뒤 Win+N을 열어 방해 금지가 꺼져 있는지 확인해요. 기다리는 앱의 배너가 중요한 날에는 그 앱의 테스트 알림 하나로 확인하고 시작하는 게 좋아요. 방해 금지가 꺼져 있어도 해당 앱의 알림이나 배너를 따로 꺼뒀다면 다시 켜지지는 않아요.
 
 일반 타이머만 필요하면 시작 메뉴에서 시계를 찾아 ‘타이머’를 선택하세요. 10분처럼 원하는 시간을 새로 만들 수 있어요. 음악이나 알림 소리가 필요한 작업이라면 PC 볼륨도 같이 확인하세요. Microsoft는 알림이 기기가 깨어 있을 때만 표시된다는 경고가 나오면 절전 설정을 보라고 안내해요. 회의 시작이나 외출처럼 놓치면 곤란한 시간은 본인 기기에서 미리 소리를 확인해 두는 편이 안전해요.
+
+<img src="/blog/images/windows-11-focus-session-timer-vs-do-not-disturb/after-focus-check-notifications.webp" alt="집중 종료 후 Win+N으로 방해 금지를 먼저 확인한 다음, 자동 규칙이나 앱별 배너 설정을 확인하는 흐름도" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 끝났는데 알림이 안 돌아올 때 확인할 순서
 

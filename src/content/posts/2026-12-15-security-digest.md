@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-15-security-digest/thumbnail.webp"
+  alt: "12월 15일 보안 브리핑을 알리는 삽화. 자물쇠와 돋보기로 방어 관점을 표현했습니다."
+  width: 1200
+  height: 1200
 title: "2026-12-15 보안 뉴스 다이제스트 — Vite 백도어의 AI 도구 자격증명 탈취, 한미약품·아트박스·제주도시가스 유출, 공급망 공격 잇따라"
 description: "12월 15일 보안 뉴스 다이제스트. Vite CVE-2026-140097 백도어가 Claude Code·Codex 자격증명을 노리고, 한미약품그룹·아트박스 품·제주도시가스 개인정보 유출이 확인됐으며, Mailbird·Popup Maker·zotero-mcp-server·DEUTZ 공급망 공격과 Microsoft 365 SoftSeal 피싱 결함, PAL CLOSET 960만 계정 유출까지 정리."
 pubDate: 2026-12-15T11:09:00Z
@@ -14,6 +19,8 @@ draft: false
 개발자 관점: 개발 서버를 네트워크에 여는 순간 AI 코딩 도구의 자격증명 저장소가 통째로 표적이 됩니다. 개발 서버는 루프백에만 바인딩하고, 노출됐던 적이 있으면 자격증명 교체를 전제해야 합니다.
 
 출처: The Hacker News·Lupovis, 12/14
+
+<img src="/blog/images/2026-12-15-security-digest/personal-data-incident-awareness.webp" alt="유출 공지는 출처를 따로 확인하고 계정의 보안 알림을 살펴본다는 대응 개념도." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 한미약품그룹 해킹 — 주민번호·계좌번호·건강정보 문서 반출
 
@@ -38,6 +45,8 @@ draft: false
 개발자 관점: 요금 자동이체용 계좌 정보가 고객 DB에 평문으로 모여 있는지가 피해 규모를 가릅니다. 결제 정보는 토큰화·분리 보관이 원칙입니다.
 
 출처: 뉴시스, 12/15
+
+<img src="/blog/images/2026-12-15-security-digest/software-supplier-defense-review.webp" alt="소프트웨어 공급망 공지를 읽을 때 공식 배포 출처와 제품 버전을 확인하는 방어적 점검 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 5. 공급망 공격 잇따라 — Mailbird·Popup Maker·zotero-mcp-server·DEUTZ
 
