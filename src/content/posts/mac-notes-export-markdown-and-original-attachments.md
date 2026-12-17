@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/mac-notes-export-markdown-and-original-attachments/thumbnail.webp"
+  alt: "맥 메모를 본문과 사진·스캔 파일로 나누어 보관하는 모습을 그린 그림"
+  width: 1200
+  height: 1200
 title: "맥 메모를 옮길 때: 마크다운과 스캔 원본 따로 저장하기"
 description: "Mac 메모에서 Markdown이나 PDF로 본문을 내보내고, 사진과 여러 쪽 스캔은 따로 저장해 누락을 확인하는 순서입니다."
 category: it
@@ -24,12 +29,16 @@ draft: false
 | 증빙 스캔과 사진을 보존하기 | 첨부 파일 따로 저장 | 스캔 페이지 수, 마지막 페이지, 사진 열림 |
 | 문단 한두 개만 옮기기 | 지원 버전에서 Markdown으로 복사 | 붙여 넣은 내용과 링크가 맞는지 |
 
+<img src="/blog/images/mac-notes-export-markdown-and-original-attachments/body-export-choice.webp" alt="편집이 필요하면 마크다운, 레이아웃을 보며 읽으려면 PDF를 고르는 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 본문을 Markdown이나 PDF로 내보내기
 
 1. Finder에서 `면접자료-이관`처럼 새 폴더를 만듭니다. 여러 메모를 옮기더라도 처음에는 첨부가 있는 대표 메모 하나만 고릅니다. 이 단계에서 기존 메모를 삭제하거나 위치를 바꿀 필요는 없습니다.
 2. 메모 앱에서 해당 메모를 클릭한 뒤 **파일 → 내보내기 메뉴**를 엽니다. Apple 설명서 기준으로 Tahoe 26 영문 메뉴는 `Export as`, Golden Gate 27 한국어 메뉴는 **다음으로 내보내기**입니다. **Markdown** 또는 **PDF**를 선택해 새 폴더에 저장하세요.
 3. Markdown은 확장자가 `.md`인지 확인하고 텍스트 편집기나 옮겨 갈 앱에서 엽니다. 제목과 목록이 예상한 순서로 들어갔는지, 자주 다시 누를 링크 하나가 실제로 열리는지 확인합니다. PDF라면 미리보기에서 첫 화면과 마지막 화면을 보고 표나 긴 링크가 페이지 밖으로 잘리지 않았는지 봅니다.
 4. Mac의 **편집 → Markdown으로 복사하기** 메뉴를 지원하는 버전이라면 문단만 선택해 복사할 수 있습니다. 이 경로는 필요한 부분만 다른 앱에 옮길 때 쓰고, 전체 메모의 파일 사본이 필요할 때는 내보내기를 사용합니다.
+
+<img src="/blog/images/mac-notes-export-markdown-and-original-attachments/original-attachments-check.webp" alt="사진과 여러 장 스캔을 따로 저장하고 다시 열어 페이지 수를 확인하는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 사진과 여러 쪽 스캔은 원본을 따로 저장하기
 

@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-17-ai-news-briefing/thumbnail.webp"
+  alt: "AI 에이전트의 판단, 코드 리뷰, 권한을 상징하는 도형을 비교하는 브리핑 일러스트"
+  width: 1200
+  height: 1200
 title: "12월 17일 AI 뉴스 심층 브리핑 — 네이버 버드 참전, 결정 모델의 가격표, 리뷰를 스스로 고치는 Copilot"
 description: "12월 17일 AI 뉴스 심층 브리핑. 네이버 개인 에이전트 버드 출시와 피클 일간 이용자 150만 돌파, Gemini Decision 2와 Nemotron 3.5 Decision이 연 판단 레이어 시장, GitHub Agent Merge의 리뷰 자동 수정, macOS 27.3의 에이전트 권한 방화벽, 미국 주정부의 고위험 AI 소송을 다룬다."
 pubDate: 2026-12-16T23:10:00Z
@@ -20,6 +25,8 @@ draft: false
 **개발자 관점 시사점.** 승인 게이트 위치가 제품 설계의 핵심으로 굳어지고 있다. 조회·비교는 자동, 결제·확정은 승인이라는 경계는 개인 에이전트든 코딩 에이전트든 같다. 자체 속도 주장(8배)은 측정 조건이 없을 때 마케팅 수치로만 읽어야 한다.
 
 **앞으로 볼 포인트.** 초대·인증 제한이 풀리는 속도, 버드 이용자 수치가 피클·뮤즈와 같은 패널로 공개되는지, 외부 서비스 연결이 실제로 어디까지 넓어지는지다.
+
+<img src="/blog/images/2026-12-17-ai-news-briefing/decision-vs-writing.webp" alt="같은 입력을 받아 선택지를 분류하는 단계와 문장을 작성하는 단계가 다름을 보여주는 도식" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. Gemini Decision 2와 Nemotron 3.5 Decision — 판단 레이어에 가격표가 붙었다
 
@@ -44,6 +51,8 @@ draft: false
 **개발자 관점 시사점 — 하네스 관점.** 리뷰 코멘트를 에이전트가 실행하게 되면, 코멘트의 품질이 곧 지시문의 품질이 된다. 검수 규칙(AGENTS.md·REVIEW.md)에 "지적은 수정 가능한 형태로, 근거와 함께" 같은 형식을 강제하는 이유가 커진다. 자동 수정이 만든 변경을 다시 누가 검수하는지, 즉 수정-검수 루프의 종료 조건을 정해 두지 않으면 왕복만 빨라진다.
 
 **앞으로 볼 포인트.** 자동 수정 PR의 재리뷰 통과율, 조직 일괄 적용 시 비용이 작성자에게 몰리는 문제, Kimi K3 종료에 따른 워크플로 교체가 제때 이뤄지는지다.
+
+<img src="/blog/images/2026-12-17-ai-news-briefing/scope-and-approval.webp" alt="작업에 필요한 폴더만 허용하고 다른 자료는 보호하는 접근 권한의 일반 원칙" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 4. macOS 27.3의 에이전트 방화벽 — 전체 디스크 접근에 제동을 걸다
 

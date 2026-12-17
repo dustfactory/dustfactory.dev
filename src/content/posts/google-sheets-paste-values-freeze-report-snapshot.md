@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-sheets-paste-values-freeze-report-snapshot/thumbnail.webp"
+  alt: "계속 계산되는 스프레드시트의 수식에서 마감 결과를 숫자로 따로 고정하는 그림"
+  width: 1200
+  height: 1200
 title: "구글 스프레드시트 값만 붙여넣기: 마감 숫자 고정하는 법"
 description: "구글 스프레드시트에서 계산 수식 대신 결과만 고정해 마감 보고본을 만드는 법과 날짜·통화 표시를 확인하는 순서입니다."
 category: it
@@ -24,12 +29,16 @@ draft: false
 | 색·금액 표시만 맞추기 | 서식만 붙여넣기 | 대상 값이나 수식은 그대로인지 |
 | 다른 파일에 제출 | 같은 파일에서 먼저 값으로 고정 후 필요한 표만 복사 | 제출할 파일의 데이터와 권한이 맞는지 |
 
+<img src="/blog/images/google-sheets-paste-values-freeze-report-snapshot/formula-to-value.webp" alt="원본 수식은 남겨두고 마감본에는 계산을 끝낸 숫자만 붙여넣는 예시" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 원본 파일에서 마감본을 만들기
 
 1. 원본과 같은 스프레드시트 파일 안에서 빈 시트를 추가합니다. 이름은 `12월 17일 10시 마감본`처럼 숫자를 고정한 시점이 보이게 붙이면, 나중에 갱신해야 할 때 원본과 구분하기 쉽습니다. 작업용 탭을 원본 파일에 만들면 그 파일의 기존 공동작업자가 접근할 수 있다는 점은 기억해 두세요.
 2. 원본에서 내보낼 범위만 선택합니다. 제목이 1행, 세부 금액이 2~4행, 합계가 5행에 있다면 `A1:B5`처럼 필요한 범위가 어디서 끝나는지 먼저 확인하세요. 파일 전부나 원본 전체 열을 복사할 필요는 없습니다.
 3. 복사한 뒤 새 시트의 왼쪽 위 칸에 커서를 둡니다. **수정 → 선택하여 붙여넣기 → 값만 붙여넣기**를 고르세요. 단축키는 Windows·ChromeOS에서 `Ctrl + Shift + V`, Mac에서 `⌘ + Shift + V`입니다. 평소 붙여넣는 키와 달리 Shift가 하나 더 들어갑니다.
 4. 마감본에서 합계 셀을 누릅니다. 수식 입력줄에 `=SUM(...)`이 아니라 숫자 90000이 나오는지 확인하세요. 이어 원본의 같은 셀을 눌러 수식이 그대로 있는지 봅니다. 두 파일을 비교하기 어렵다면 합계와 행 수를 보고서 상단에 따로 적어 두는 것도 방법입니다.
+
+<img src="/blog/images/google-sheets-paste-values-freeze-report-snapshot/value-and-format.webp" alt="숫자 값은 그대로 두고 마감본의 날짜와 통화 표시 형식을 확인하는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 날짜나 원화 기호가 달라졌을 때
 

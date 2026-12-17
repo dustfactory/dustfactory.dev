@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/android-photo-picker-vs-selected-photo-permission/thumbnail.webp"
+  alt: "휴대전화의 사진 네 장 가운데 첨부할 한 장만 선택 표시가 붙어 있는 그림"
+  width: 1200
+  height: 1200
 title: "안드로이드에서 새 사진만 첨부 안 될 때: 권한과 선택 도구 구분"
 description: "Android 14 이후 일부 사진 권한, 시스템 사진 선택 도구, Google 포토 백업이 첨부 목록에 미치는 차이를 확인하는 법입니다."
 category: it
@@ -24,6 +29,8 @@ Android 14는 지원하는 앱에 사진과 동영상을 일부만 내어줄 수
 | 기기에서 찍은 사진은 보이고 예전 백업만 안 보임 | 선택 도구의 클라우드 사진 제공자와 계정 | 백업된 계정 확인. 지원하는 경우 Google 포토 표시 설정 확인 |
 | 사진은 보이는데 동영상 탭이 없거나 비어 있음 | 앱이 요청한 미디어 종류 | 동영상 첨부를 지원하는 메뉴인지 확인 |
 
+<img src="/blog/images/android-photo-picker-vs-selected-photo-permission/app-gallery-selected-access.webp" alt="앱의 사진 권한에서 첨부에 필요한 사진 한 장만 더 허용하고 나머지는 건드리지 않는 예시" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 앱의 자체 앨범에 사진이 빠졌다면
 
 1. **설정 → 앱 → 문제가 생긴 앱 → 권한**으로 들어갑니다. 앱 목록이 짧으면 전체 앱을 표시하고, 갤럭시처럼 **애플리케이션**이라는 이름을 쓰는 기기에서는 해당 메뉴를 찾으세요.
@@ -32,6 +39,8 @@ Android 14는 지원하는 앱에 사진과 동영상을 일부만 내어줄 수
 4. 사진 항목이 없거나 선택을 늘리는 버튼이 없다면, 앱의 첨부 메뉴에서 시스템 선택 도구가 열리는 다른 경로가 있는지 봅니다. 앱별로 지원 여부가 다르기 때문에 ‘모두 허용’으로 바꾸는 일을 첫 단계로 삼을 필요는 없습니다.
 
 Android 공식 개발자 문서는 일부 사진 권한을 받은 앱이 새 대상을 고르는 화면을 제공하도록 설명합니다. 앱이 그 동작을 어떻게 구현했는지에 따라, 같은 휴대전화에서도 메신저 두 개의 첨부 화면은 다를 수 있습니다. 예전에 한 번 골랐다는 이유로 모든 앱이 계속 그 선택을 유지한다고 볼 수도 없습니다.
+
+<img src="/blog/images/android-photo-picker-vs-selected-photo-permission/picker-select-and-attach.webp" alt="시스템 사진 선택 도구에서 필요한 썸네일을 고르고 첨부 미리보기를 확인하는 흐름" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 시스템 사진 선택 도구가 열린다면
 

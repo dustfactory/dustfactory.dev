@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-sheets-date-locale-text-vs-value/thumbnail.webp"
+  alt: "03/07/2026이라는 한 표기가 3월 7일과 7월 3일 두 날짜로 읽힐 수 있음을 보여주는 그림"
+  width: 1200
+  height: 1200
 title: "구글 시트 날짜가 뒤바뀔 때: 지역 설정과 셀 서식 구분"
 description: "03/07/2026이 3월 7일인지 7월 3일인지 확인하고, 구글 시트에서 표시만 바꿀 때와 날짜 값을 다시 만들 때를 구분합니다."
 category: it
@@ -10,6 +15,8 @@ draft: false
 - 날짜가 달라 보이면 수정 전 빈 칸에 <strong>ISNUMBER</strong>를 써서 날짜로 계산되는 값인지, 문자열인지부터 구분하세요.
 - 날짜 값은 맞고 모양만 바꾸려면 <strong>셀 서식</strong>을, 문서 전체의 기본 날짜·숫자 표시를 바꾸려면 <strong>지역 설정</strong>을 확인하세요.
 - 원본이 7월 3일인데 시트가 3월 7일로 읽었다면 모양만 바꿔서는 해결되지 않아요. 원본의 날짜 순서를 확인한 뒤 새 열에서 날짜 값을 다시 만들고 비교하세요.
+
+<img src="/blog/images/google-sheets-date-locale-text-vs-value/same-string-two-dates.webp" alt="03/07/2026을 월·일·년으로 읽으면 2026-03-07, 일·월·년으로 읽으면 2026-07-03이 되는 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 03/07/2026만 보고는 날짜를 결정할 수 없어요
 
@@ -29,6 +36,8 @@ draft: false
 1. 원본 열을 A열에 그대로 둡니다. 파일 가져오기 단계에서 자동 변환을 끌 수 있다면 새로 비교할 사본에서는 원본 문자열이 남도록 설정하세요. 원래 입력이 이미 날짜값으로 바뀌었다면 현재 셀만 봐서는 어느 자리부터 읽어야 했는지 복구할 수 없습니다. 그럴 때는 원본 CSV나 내려받기 전 화면을 다시 확인하세요.
 2. 빈 셀에 `=ISNUMBER(A2)`를 넣습니다. 입력이 있는 행에서 TRUE면 숫자 기반 값이고, FALSE면 문자열 등입니다. Google Sheets의 날짜는 계산에 쓰이는 숫자로 저장되므로 TRUE라고 해서 그 숫자가 의도한 날짜라는 뜻은 아닙니다. 옆 열에 `=YEAR(A2)`, `=MONTH(A2)`, `=DAY(A2)`를 나눠 놓거나 날짜 형식으로 열어 실제 연·월·일이 무엇인지 비교하세요. 이 수식은 숫자 기반 날짜로 확인된 셀에 먼저 사용합니다.
 3. 의도한 날짜가 이미 맞다면 데이터를 다시 입력할 필요가 없어요. <strong>서식 → 숫자 → 맞춤 날짜 및 시간</strong>에서 연·월·일을 함께 보이도록 바꿉니다. 예를 들어 `2026-07-03`처럼 연도를 먼저 쓰면 월·일의 순서가 헷갈리지 않습니다. 새 형식으로 놓았는데도 셀 표시가 그대로라면 테두리나 숫자 모양을 다시 만지기보다 원본이 문자열인지부터 확인하세요.
+
+<img src="/blog/images/google-sheets-date-locale-text-vs-value/display-versus-stored-date.webp" alt="저장된 날짜 값이 맞으면 셀 서식만 바꾸고 값이 틀리면 원본의 연·월·일을 확인해 보조 열에서 날짜를 다시 만드는 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 월과 일이 이미 잘못 읽혔다면
 

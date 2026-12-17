@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/word-one-landscape-page-keep-page-numbers/thumbnail.webp"
+  alt: "세로 보고서에서 넓은 표가 있는 한 장만 가로로 놓은 그림"
+  width: 1200
+  height: 1200
 title: "워드 한 페이지만 가로로: 앞뒤 페이지와 쪽 번호 유지하기"
 description: "보고서의 넓은 표 한 부분만 가로로 바꾸고 다음 페이지부터 세로로 돌아오는 방법. Windows와 Mac의 구역 나누기, 빈 페이지와 쪽 번호를 함께 점검합니다."
 category: it
@@ -24,6 +29,8 @@ draft: false
 | 다음 쪽도 계속 가로임 | 표 뒤 두 번째 구역 나누기 확인 | 다음 구역이 세로인지 |
 | 쪽 번호가 다시 1로 시작함 | 페이지 번호 서식 확인 | 이전 구역에서 이어지는지 |
 
+<img src="/blog/images/word-one-landscape-page-keep-page-numbers/two-section-breaks.webp" alt="세로 2쪽과 가로 3쪽 사이, 가로 3쪽과 세로 4쪽 사이에 각각 구역 나누기가 있는 구조" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 표 앞뒤에 구역 나누기 두 개 넣기
 
 1. 원본 파일을 그대로 두고 문서 작업본을 엽니다. 홈 탭에서 문단 기호 표시를 켜면 나누기가 어디에 들어갔는지 눈으로 확인하기 편합니다.
@@ -33,6 +40,8 @@ draft: false
 5. 인쇄 미리보기에서 가로 표 앞의 마지막 쪽, 표가 들어간 쪽, 뒤의 첫 세로 쪽을 순서대로 봅니다. 머리글 위치, 표 오른쪽 열, 쪽 번호 세 가지를 같이 확인하세요.
 
 Windows에서 표와 표 제목을 한 번에 잡을 수 있으면 레이아웃 탭에서 페이지 설정 대화상자를 열고, 방향을 가로로 고른 다음 적용 대상을 선택한 텍스트로 지정하는 방법도 있습니다. 적용 후 문단 기호를 켜서 Word가 나눈 경계를 확인하세요. 표 밖의 설명이나 캡션을 실수로 빠뜨렸다면, 먼저 작업을 되돌리고 필요한 문단까지 포함하는 게 낫습니다. Mac에서는 Microsoft 안내대로 방향이 달라질 구역을 먼저 나누는 방식을 사용하세요.
+
+<img src="/blog/images/word-one-landscape-page-keep-page-numbers/page-number-continue.webp" alt="새 구역을 1쪽으로 다시 시작한 경우와 이전 구역을 이어 4쪽으로 매긴 경우의 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 빈 페이지와 쪽 번호가 생겼을 때
 

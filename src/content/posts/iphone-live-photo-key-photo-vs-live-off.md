@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/iphone-live-photo-key-photo-vs-live-off/thumbnail.webp"
+  alt: "표정이 다른 사진 프레임에서 눈을 뜬 장면을 대표 사진으로 고르는 그림"
+  width: 1200
+  height: 1200
 title: "아이폰 라이브 포토 대표 사진 바꾸기: 움직임은 그대로"
 description: "사진 앱에서 눈 감은 라이브 포토의 대표 프레임만 바꾸는 방법. Live 끔과 차이, 인물 사진 효과를 보존하는 복제 순서까지 정리했습니다."
 category: it
@@ -24,6 +29,8 @@ draft: false
 | 원본과 편집본 모두 보관 | 더 보기에서 복제 후 편집 | 원본과 복제본을 각각 열어 비교 |
 | 메일에 사진 한 장만 첨부 | Apple Mail로 공유 | 보내기 전 첨부 미리보기 확인 |
 
+<img src="/blog/images/iphone-live-photo-key-photo-vs-live-off/select-frame-keep-motion.webp" alt="사진의 연속 장면 중 가운데 대표 프레임을 고르되 양끝의 재생 범위 손잡이는 그대로 두는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 눈 뜬 장면을 고르고 재생은 남기는 순서
 
 1. 사진 앱에서 대상 사진을 엽니다. 일반 사진과 헷갈리면 모음의 미디어 유형에서 Live Photo를 찾아 여세요. 편집하기 전에 화면을 길게 눌러 움직임이 있는지 확인합니다.
@@ -33,6 +40,8 @@ draft: false
 5. 보관함에서 썸네일을 확인하고, 사진을 다시 열어 길게 눌러 보세요. 고른 장면이 처음에 보이고 긴 누름에는 여전히 재생된다면 원하는 상태입니다. 편집본과 원본을 둘 다 남겼다면 어떤 쪽을 보낼지 여기서 다시 확인하세요.
 
 흰색 틀과 막대 양끝 손잡이는 다른 도구입니다. 가운데 틀은 표지로 보일 장면을 고릅니다. 양끝을 움직이면 재생하는 범위를 다듬습니다. 눈을 뜬 장면을 표지로 쓰려던 건데 영상까지 짧아졌다면, 프레임 대신 양끝 손잡이를 옮기지 않았는지 확인하세요.
+
+<img src="/blog/images/iphone-live-photo-key-photo-vs-live-off/keep-live-versus-off.webp" alt="대표 사진만 바꾸면 움직임이 남고 Live를 끄면 정지 상태로 표시되는 차이" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## Live 끔이 더 맞을 때
 

@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/iphone-safari-reading-list-offline-vs-bookmark/thumbnail.webp"
+  alt: "비행기에서 아이폰 사파리의 읽기 목록에 저장한 글을 여는 모습"
+  width: 1200
+  height: 1200
 title: "아이폰 사파리 읽기 목록: 비행기에서도 글을 여는 법"
 description: "사파리 읽기 목록과 북마크의 차이, 아이폰 자동 오프라인 저장 설정, 비행기 모드에서 출발 전 확인하는 순서입니다."
 category: it
@@ -22,6 +27,8 @@ draft: false
 | 작업 중인 웹페이지 묶음 | 탭 그룹 | 열린 탭 묶음과 실제 본문 저장을 혼동하지 않기 |
 | 제출용 서류나 탑승 자료 | 제공처의 공식 파일 다운로드 | 파일 앱이나 공식 앱에서 정확한 문서를 직접 열어 보기 |
 
+<img src="/blog/images/iphone-safari-reading-list-offline-vs-bookmark/prepare-and-test-offline.webp" alt="읽기 목록에 글을 추가하고 자동 오프라인 저장을 켠 뒤 비행기 모드에서 본문을 여는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 아이폰에서 추가하고 출발 전에 확인하기
 
 1. 인터넷이 연결된 상태로 Safari에서 글을 엽니다. 공유 버튼이 바로 보이면 탭하고, 레이아웃상 메뉴 뒤에 있다면 메뉴에서 공유를 엽니다. 공유 목록에서 읽기 목록에 추가를 선택하세요. 링크를 길게 눌러 같은 명령을 고를 수도 있지만, 출발 준비라면 대상 글을 먼저 열어 로그인이나 열람 제한이 없는지 보는 편이 낫습니다.
@@ -30,6 +37,8 @@ draft: false
 4. 중요한 글은 연결을 끊고 확인합니다. 비행기 모드에서 Wi‑Fi가 다시 켜져 있지 않은지 살핀 뒤, 읽기 목록에서 항목을 열고 글 아래쪽까지 내려 봅니다. 제목만 보이거나 본문이 중간에 끊기면 네트워크를 복원하고 파일이나 다른 공식 열람 경로를 준비합니다. 확인을 마쳤다면 필요한 연결을 다시 켜세요.
 
 글 안에 지도, 동영상, 로그인으로 여는 부록이 있다면 본문이 보인다는 사실만으로 그 요소까지 된다고 판단하지 마세요. 예를 들어 여행지 안내 글의 영업시간은 읽을 수 있어도 지도를 움직이거나 최신 공지 버튼을 누르는 데는 연결이 필요할 수 있습니다. 현장에서 꼭 필요한 정보는 제공처가 내려받기를 지원하는 문서로 따로 받아 두고, 공식 앱에서 별도 표시를 요구하는 표라면 그 방식에 맞춰 확인하세요.
+
+<img src="/blog/images/iphone-safari-reading-list-offline-vs-bookmark/sync-list-versus-cache.webp" alt="맥과 아이폰의 읽기 목록 동기화와 별개로 실제 오프라인 열람은 사용할 아이폰에서 확인하는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 맥에서 추가한 글이 아이폰에 안 뜬다면
 

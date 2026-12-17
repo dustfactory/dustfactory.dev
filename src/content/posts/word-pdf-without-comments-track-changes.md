@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/word-pdf-without-comments-track-changes/thumbnail.webp"
+  alt: "댓글 말풍선이 있는 편집 문서와 검토 표시 없이 보낼 PDF를 비교하는 그림"
+  width: 1200
+  height: 1200
 title: "워드 PDF에 메모가 따라올 때: 검토 표시 없이 보내는 법"
 description: "Windows용 Word에서 메모와 변경 내용이 없는 PDF를 내보내고, 편집용 DOCX의 검토 기록을 별도로 확인하는 방법입니다."
 category: it
@@ -24,6 +29,8 @@ draft: false
 | 편집용 DOCX도 보내기 | 복사본에서 변경 내용 수락·거부, 메모 삭제, **문서 검사기** | 원본의 검토 이력은 그대로 보관할 수 있습니다. |
 | 검토 기록까지 전달하기 | PDF 저장에서 **태그가 표시된 문서** 선택 | 외부에 드러나면 안 되는 검토 코멘트나 이름부터 확인합니다. |
 
+<img src="/blog/images/word-pdf-without-comments-track-changes/pdf-only-no-markup.webp" alt="PDF 옵션에서 검토 표시 없이 내보내고 PDF를 별도로 열어 여백과 본문을 확인하는 흐름" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## PDF 파일만 보낼 때
 
 1. **검토** 탭에서 변경 내용을 확인합니다. 먼저 검토 표시가 보이는 상태에서 날짜나 금액처럼 결과를 바꾸는 수정이 있는지 봅니다. 검토 표시를 숨겼을 때 나오는 문장이 승인된 최종 문장인지 대조하세요. 최종본이 아니라면 원본 대신 배포용 사본을 만들어 27일 변경을 수락할지 거부할지 결정합니다.
@@ -32,6 +39,8 @@ draft: false
 4. 만든 PDF를 Word가 아닌 브라우저나 PDF 뷰어에서 엽니다. 검토 표시가 있던 페이지를 중심으로 날짜가 27일인지, 여백에 말풍선이나 검토자 이름이 없는지 봅니다. 페이지 수와 표가 넘어간 위치도 확인한 뒤 이 PDF만 첨부하세요.
 
 종이 출력이 목적이라면 저장 대신 **파일 → 인쇄**로 들어가세요. 설정에서 **모든 페이지 인쇄** 옆의 메뉴를 열고 **인쇄 마크업**이 선택되어 있다면 체크를 해제합니다. 인쇄 미리보기에서 검토 표시가 있던 페이지를 먼저 확인하세요. 편집 화면에서 점선이 사라진 것과 실제 인쇄에 안 나오는 것은 따로 확인하는 게 좋습니다.
+
+<img src="/blog/images/word-pdf-without-comments-track-changes/docx-review-record.webp" alt="PDF에서 검토 표시를 빼는 설정과 DOCX 사본에서 검토 기록을 직접 정리하는 작업의 차이" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 편집용 Word 파일도 보낸다면
 

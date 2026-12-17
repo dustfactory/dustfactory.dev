@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/mac-finder-alias-vs-duplicate/thumbnail.webp"
+  alt: "원본을 가리키는 맥 Finder 가상본과 별도로 편집할 수 있는 복제본을 나란히 비교한 그림"
+  width: 1200
+  height: 1200
 title: "맥 Finder 가상본과 복제: 원본을 고치지 않고 파일 보내기"
 description: "Finder에서 만든 가상본이 실제 파일인지 확인하고, 매일 여는 문서는 연결하고 제출·수정할 문서는 별도 복제하는 방법입니다."
 category: it
@@ -24,6 +29,8 @@ Mac에서 작업 폴더 깊숙이 있는 `회의록.pages`를 매일 열고, 그
 | 다른 폴더에 사본 배치하기 | Command-C 후 Command-V | 대상 폴더에 독립 파일 |
 | 출처가 모호한 아이콘 확인하기 | 가상본 선택 후 Command-R | Finder에서 원본 위치 표시 |
 
+<img src="/blog/images/mac-finder-alias-vs-duplicate/alias-follows-original.webp" alt="가상본의 화살표를 따라 열면 기존 원본 파일 하나로 연결된다는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 가상본을 만들고 원본을 찾는 순서
 
 1. Finder에서 파일 또는 폴더를 선택합니다. 메뉴 막대에서 `파일 > 가상본 만들기`를 고릅니다.
@@ -32,6 +39,8 @@ Mac에서 작업 폴더 깊숙이 있는 `회의록.pages`를 매일 열고, 그
 4. 불필요해진 가상본만 지우고 싶다면 휴지통에 넣기 전에 어떤 파일을 선택했는지 확인하세요. 가상본을 지워도 원본은 남지만, 원본 위치로 이동해 실제 파일을 선택한 상태라면 원본을 지우는 동작이 됩니다.
 
 Finder 사이드바의 즐겨찾기나 Dock의 접근 항목도 원본을 찾아가기 위한 경로입니다. 그곳에서 아이콘을 제거하는 것과 원본 파일을 지우는 건 다릅니다. 자주 드나드는 폴더라면 사이드바만 써도 되고, 데스크탑에서 특정 문서 한 개를 바로 열어야 할 때는 가상본이 더 직접적입니다.
+
+<img src="/blog/images/mac-finder-alias-vs-duplicate/duplicate-for-submission.webp" alt="Finder에서 Command-D로 파일을 복제한 뒤 복제본 이름을 바꾸고 제출에 첨부하는 세 단계" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 제출할 때는 복제한 파일을 먼저 확인하세요
 
