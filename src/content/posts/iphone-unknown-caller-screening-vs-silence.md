@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/iphone-unknown-caller-screening-vs-silence/thumbnail.webp"
+  alt: "아이폰에서 모르는 번호의 통화 용건을 묻거나 무음으로 넘기는 옵션을 소개하는 기사 표지."
+  width: 1200
+  height: 1200
 title: "아이폰 모르는 번호, 통화 용건 묻기와 무음 설정 차이"
 description: "아이폰 전화 앱에서 모르는 번호를 받을 때, 안 함·통화 용건 묻기·무음 설정 중 무엇을 고를지와 놓친 전화를 찾는 법."
 category: it
@@ -24,12 +29,16 @@ draft: false
 | 무음 설정 | 벨을 울리지 않고 음성 사서함으로 연결 | 꼭 받아야 할 낯선 번호가 없는 시간대 |
 | 통화 필터링: 알 수 없는 발신자 | 부재중 전화와 음성 메시지가 별도 목록으로 정리 | 기본 최근 통화 목록을 정리하고 싶을 때 |
 
+<img src="/blog/images/iphone-unknown-caller-screening-vs-silence/screening-and-silence-choices.webp" alt="낯선 전화의 용건을 벨이 울리기 전에 묻는 선택과 벨 없이 음성 사서함으로 보내는 선택을 나란히 비교한 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 설정하고 본인 전화에서 확인하는 순서
 
 1. ‘설정 → 앱 → 전화’로 갑니다. ‘알 수 없는 발신자 스크리닝’ 항목을 찾아 전화가 걸려올 때 원하는 처리를 고릅니다. 약속한 발신 번호를 알고 있다면 연락처에 저장해 두세요.
 2. 오늘 처음 써 본다면 잃어버리면 곤란한 전화로 시험하지 말고, 내 연락처에 저장돼 있지 않은 번호를 가진 지인에게 미리 동의를 받고 한 번 걸어 달라고 하세요. 화면을 잠근 상태에서 벨이 울리기 전에 어떤 안내가 나오는지, 통화가 끝난 뒤 기록이 어디에 남는지를 나눠 봅니다.
 3. ‘안 함’인데도 벨이 안 울리면 스크리닝을 반복해서 켰다 끄기보다 무음 모드, 집중 모드, 차단 목록 등 다른 조건을 확인합니다. 이 메뉴에서 ‘안 함’을 고르는 건 다른 착신 제한까지 없애는 것이 아닙니다.
 4. 기다리던 전화를 놓쳤다면 전화 앱에서 필터 버튼을 눌러 ‘알 수 없는 발신자’ 목록을 확인합니다. Apple에 따르면 기본 보기 방식에 따라 ‘최근 통화’ 또는 ‘통화’ 탭으로 보일 수 있습니다. 그 구분이 불편하면 ‘설정 → 앱 → 전화 → 통화 필터링’에서 ‘알 수 없는 발신자’를 끄고, 목록 위치가 돌아왔는지 확인하면 됩니다.
+
+<img src="/blog/images/iphone-unknown-caller-screening-vs-silence/incoming-vs-call-history.webp" alt="전화를 받을 때의 스크리닝 설정과 통화가 끝난 뒤의 별도 최근 기록 필터가 서로 다른 역할임을 보여 주는 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 착신 처리와 기록 정리를 따로 고르는 예
 

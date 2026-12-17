@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/mac-text-replacement-app-check-and-backup/thumbnail.webp"
+  alt: "맥에서 텍스트 대치가 작동하는 앱을 확인하고 목록을 백업하는 방법을 소개하는 표지."
+  width: 1200
+  height: 1200
 title: "맥 텍스트 대치 백업: 필요한 문구만 골라 다른 맥에 옮기는 법"
 description: "맥 텍스트 대치에서 필요한 문구만 .plist로 내보내고, 다른 맥에 가져온 뒤 충돌과 입력 동작을 확인하는 방법."
 category: it
@@ -11,6 +16,8 @@ draft: false
 - 새 맥에서 가져오기 전에 같은 단축 글자가 이미 등록돼 있는지 확인하세요. 기존 목록도 따로 백업해 두는 게 좋습니다.
 - 가져온 뒤에는 문구가 목록에 보이는지, 빈 문서에서 실제로 바뀌는지 두 단계로 확인하세요.
 
+<img src="/blog/images/mac-text-replacement-app-check-and-backup/plist-export-and-import.webp" alt="선택한 텍스트 대치 항목을 데스크탑으로 드래그해 plist 파일을 만들고, 다른 맥 텍스트 대치 창으로 드래그해 가져오는 흐름." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 새 기기로 가져갈 때는 두 가지 중에서 고르세요
 
 나 혼자 쓰는 맥과 아이폰이라면 Apple은 각 기기에서 iCloud Drive를 설정하고 같은 Apple 계정에 로그인하는 방식을 안내합니다. 맥의 문서에서 작동하는 문제와 다른 기기에 등록 항목이 표시되는 문제는 따로 봐야 합니다. 둘 다 안 된다는 이유로 다른 계정에 다시 로그인하거나 현재 동기화 데이터를 지우는 건 첫 진단 단계가 아닙니다.
@@ -18,6 +25,8 @@ draft: false
 계정이 다른 사람에게 문구 세 개만 보내고 싶다면, 맥의 텍스트 대치 목록에서 그 세 항목만 골라 데스크탑으로 끌어 놓으세요. Apple 안내상 이때 속성 목록.plist가 만들어집니다. 받는 맥에서는 그 파일을 텍스트 대치 창에 끌어 놓고 완료를 누른 뒤, 목록에서 단축 글자와 문장을 대조하면 됩니다. 받는 맥에 이미 같은 단축 글자가 있다면 가져오기 전에 확인하세요. 기존 항목이 어떤 상태로 남을지 가정하지 말고, 필요하면 기존 목록도 먼저 별도로 내보내 두세요.
 
 공유 전에 파일에 담은 문장도 검토하세요. 집 주소, 전화번호, 고객 정보, 비밀번호가 들어 있는 단축 항목은 공유용 문구로 고르지 않습니다. 자동으로 풀려 쓰이는 기능이라 평소에도 고객 메시지의 빈칸에서 의도치 않게 드러날 수 있어요.
+
+<img src="/blog/images/mac-text-replacement-app-check-and-backup/compare-typing-two-apps.webp" alt="같은 단축 문구를 빈 텍스트 편집기 문서와 문제가 난 앱의 전송 전 입력란에 각각 입력해 비교하는 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 등록 목록과 입력하는 앱은 따로 확인하세요
 

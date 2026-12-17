@@ -12,7 +12,7 @@ thumbnail:
   height: 1200
 ---
 
-리모컨에서 뺀 다 쓴 AA·AAA 건전지는 **폐건전지 전용 수거함**에 넣으세요. 집에 가까운 곳을 모른다면 [스마트서울맵](https://map.seoul.go.kr/smgis2/)에서 **‘폐건전지 폐형광등 분리수거함’**을 검색해 보세요. 도봉구가 위치 확인 방법으로 안내하는 검색어입니다. [도봉구 폐건전지 배출 안내](https://www.dobong.go.kr/subsite/waste/Contents.asp?code=10007368)
+리모컨에서 뺀 다 쓴 AA·AAA 건전지는 **폐건전지 전용 수거함**에 넣으세요. 집에 가까운 곳을 모른다면 [스마트서울맵](https://map.seoul.go.kr/smgis2/)에서 <strong>‘폐건전지 폐형광등 분리수거함’</strong>을 검색해 보세요. 도봉구가 위치 확인 방법으로 안내하는 검색어입니다. [도봉구 폐건전지 배출 안내](https://www.dobong.go.kr/subsite/waste/Contents.asp?code=10007368)
 
 ## 수거함을 찾았으면, 배출 칸과 출입 시간 확인
 

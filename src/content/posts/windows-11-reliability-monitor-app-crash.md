@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/windows-11-reliability-monitor-app-crash/thumbnail.webp"
+  alt: "윈도우 11에서 닫힌 앱의 신뢰성 기록을 확인하는 안내 표지."
+  width: 1200
+  height: 1200
 title: "윈도우 11 앱이 자꾸 꺼질 때: 신뢰성 기록에서 볼 세 가지"
 description: "윈도우 11에서 perfmon /rel로 앱 종료 날짜를 좁히고, 이벤트 뷰어와 업데이트 기록을 대조해 지원에 보낼 정보를 정리하는 방법."
 category: it
@@ -24,12 +29,16 @@ draft: false
 | 최근에 Windows 업데이트가 설치됐나 | 설정의 Windows Update 기록 | 설치 날짜와 KB 번호 |
 | 앱이 아직 열려 있지만 느리거나 멎었다 | 작업 관리자 | 현재 프로세스와 자원 사용량. 이미 끝난 충돌의 날짜를 찾는 용도는 아님 |
 
+<img src="/blog/images/windows-11-reliability-monitor-app-crash/reliability-monitor-first-pass.webp" alt="perfmon /rel로 신뢰성 모니터를 열고 날짜와 앱 이름을 먼저 확인하는 순서." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 날짜를 찾고 오류 하나만 대조하는 순서
 
 1. `Win + R`을 누르고 `perfmon /rel`을 입력하세요. Microsoft 문서에서 `/rel`은 신뢰성 모니터를 여는 옵션입니다. `/report`는 진단 보고서를 만드는 별도 옵션이므로 이 글에서는 필요 없습니다.
 2. 그래프에서 문제가 났던 날짜를 고릅니다. 그날 항목이 많으면 전부 열지 말고 해당 앱 이름이나 실행 파일명이 보이는 항목 하나를 먼저 여세요. 기술 세부 정보가 있으면 시각과 문제 유형을 적어 둡니다. 제목만 보고 종료와 멈춤을 같은 사건으로 합치지 않습니다.
 3. 세부 기록이 필요할 때만 `Win + R`에서 `eventvwr.msc`를 열고, 왼쪽 **Windows 로그 → 응용 프로그램**으로 이동합니다. 같은 시간대의 **Application Error, 이벤트 ID 1000**이 있으면 오류에 기록된 앱 이름을 먼저 봅니다. 번호가 같아도 다른 프로그램의 기록이면 빼세요. Microsoft는 이 로그에서 앱 이름과 버전, 오류가 난 모듈, 예외 코드 등을 확인할 수 있다고 설명합니다.
 4. 업데이트 전후가 궁금하면 **설정 → Windows Update → 업데이트 기록**에서 설치 날짜와 KB 번호를 적으세요. 이 화면은 무엇이 설치됐는지 알려주는 곳이지, 무엇 때문에 특정 앱이 종료됐는지 알려주는 곳은 아닙니다. 앱 자체가 업데이트된 날짜도 알고 있다면 Windows 업데이트와 분리해서 적는 편이 좋습니다.
+
+<img src="/blog/images/windows-11-reliability-monitor-app-crash/same-day-distinct-app-events.webp" alt="같은 날 기록이어도 PDF 저장 중 두 번 닫힌 편집기의 기록과 브라우저의 다른 기록을 구분하는 예시." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 같은 날짜의 오류 두 건, 실제로는 다를 수 있어요
 
