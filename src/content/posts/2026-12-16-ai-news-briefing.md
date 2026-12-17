@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-16-ai-news-briefing/thumbnail.webp"
+  alt: "보고서와 달력, 연결된 작업 카드로 AI 에이전트 소식을 나타내는 12월 16일 브리핑 표지"
+  width: 1200
+  height: 1200
 title: "12월 16일 AI 뉴스 심층 브리핑 — 모두의 AI 첫날 실측, Gemini 에이전트 한국 상륙, 4만 3천 에이전트의 관료제"
 description: "12월 16일 AI 뉴스 심층 브리핑. 모두의 AI 출시 첫날의 성공과 실패, 한국이 1차 출시국에 든 Google Gemini 에이전트, Anthropic 내부 4만 3천 에이전트와 busywork, Claude Code /eval-builder로 검수 규칙을 측정하는 법, AI 에이전트 개인정보 특례 법안을 다룬다."
 pubDate: 2026-12-15T23:10:00Z
@@ -21,6 +26,8 @@ draft: false
 
 **앞으로 볼 포인트.** 국민체험단 기간(12월 30일까지) 동안 지연과 맥락 단절이 얼마나 줄어드는지, 학습 동의·보관 기간 논란에 사업자가 어떻게 답하는지다.
 
+<img src="/blog/images/2026-12-16-ai-news-briefing/approval-activity-takeover.webp" alt="에이전트가 작업을 준비해도 중요한 실행 전에는 사용자 확인을 받고, 실행 기록에서 진행 상황을 확인할 수 있다는 개념도" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 2. Google Gemini 에이전트, 한국이 1차 출시 4개국에 들었다
 
 **배경.** Gemini는 질문에 답하는 챗봇에서, 메일·일정·쇼핑을 대신 처리하는 상시 에이전트로 이동 중이다. 그 전환이 한국 사용자에게도 열렸다.
@@ -32,6 +39,8 @@ draft: false
 **개발자 관점 시사점.** 승인 게이트와 활동 로그(Activity)가 제품의 전면에 있다는 점이 중요하다. 자율 실행을 팔려면 실행보다 먼저, 무엇을 했는지 보여 주고 멈출 수 있는 화면이 있어야 한다.
 
 **앞으로 볼 포인트.** 한국 계정에 실제로 탭이 뜨는 속도, 무료 사용량 한도, 결제·전화 같은 미국 한정 기능이 한국에 오는 시점이다.
+
+<img src="/blog/images/2026-12-16-ai-news-briefing/coordination-overhead.webp" alt="작업에 여러 단계의 승인과 보고가 붙으면 산출물이 나오기까지 기다리는 시간이 늘 수 있다는 개념도" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 3. Anthropic 내부 에이전트 4만 3천 개 — 그리고 스스로 만든 관료제
 

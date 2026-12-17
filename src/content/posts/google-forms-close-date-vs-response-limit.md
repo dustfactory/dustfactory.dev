@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-forms-close-date-vs-response-limit/thumbnail.webp"
+  alt: "구글 설문지의 날짜 마감과 응답 수 제한을 달력과 신청 명단으로 비교한 표지"
+  width: 1200
+  height: 1200
 title: "구글 설문지 신청 마감: 날짜와 응답 수 제한의 차이"
 description: "구글 설문지를 정해진 날짜에 닫거나 응답 수에 맞춰 닫는 법과, 동시 제출로 정원을 넘을 때 신청 명단을 확인하는 순서를 정리했습니다."
 category: it
@@ -24,6 +29,8 @@ draft: false
 | 이미 모집이 끝나 당장 닫기 | 응답받기 끄기 | 편집 화면이 아니라 답변용 링크로 닫힘 확인 |
 | 좌석 30개를 넘기면 안 됨 | 신청 접수와 참가 확정 분리 | 제출 건수와 실제 참가자 수는 다를 수 있음 |
 
+<img src="/blog/images/google-forms-close-date-vs-response-limit/close-by-date-and-check-link.webp" alt="공지와 양식에 같은 마감 시각을 설정하고 참가자에게 전달한 답변 링크에서 닫혔는지 확인하는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 마감 시각을 기준으로 닫기
 
 1. 양식 편집 화면에서 오른쪽 위 <strong>게시됨</strong>을 누르세요. 응답을 받는 상태인지 확인하고, 응답 수락 영역에서 종료일이나 응답 제한을 정하는 항목을 엽니다.
@@ -31,6 +38,8 @@ draft: false
 3. 모집을 닫았을 때 나올 문구도 정해 두세요. ‘신청이 마감됐습니다. 참가 확정은 신청 때 안내한 채널로 알려드립니다’처럼 다음에 무엇이 일어나는지 쓰면 됩니다. 이미 마감된 링크를 누른 사람에게 예전 제출 화면이 보이지 않는지도 답변용 링크에서 확인하세요.
 
 날짜를 바꿔야 하면 새 양식을 다시 만들 필요부터는 없어요. 같은 양식의 응답 수락 관리 화면에서 기존 조건을 찾아 확인하고, 수정한 날짜를 저장한 뒤 먼저 올린 공지도 함께 바꾸세요. 양식만 바꾸면 참가자는 예전 공지를 보고 움직일 수 있습니다.
+
+<img src="/blog/images/google-forms-close-date-vs-response-limit/response-limit-not-seat-guarantee.webp" alt="여러 사람이 동시에 제출하면 응답 수 제한을 넘을 수 있어서 실제 참가자 확정은 따로 해야 한다는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 응답 수를 기준으로 닫기
 

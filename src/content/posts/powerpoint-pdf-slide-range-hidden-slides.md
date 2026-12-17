@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/powerpoint-pdf-slide-range-hidden-slides/thumbnail.webp"
+  alt: "발표 슬라이드 중 일부만 골라 PDF로 내보내는 장면"
+  width: 1200
+  height: 1200
 title: "파워포인트 PDF 일부만 저장: 슬라이드 범위와 숨김 확인"
 description: "Windows PowerPoint에서 일부 슬라이드만 PDF로 내보내고, 번호가 띄엄띄엄이거나 숨긴 장이 있을 때 배포본을 확인하는 순서입니다."
 category: it
@@ -24,12 +29,16 @@ draft: false
 | 1·3·5~7장처럼 떨어진 장 | 인쇄의 사용자 지정 범위 | 미리보기와 링크 동작 |
 | 골라낸 장의 배치·링크를 보존 | 배포용 사본에서 PDF 내보내기 | 최종 쪽의 링크와 배치 |
 
+<img src="/blog/images/powerpoint-pdf-slide-range-hidden-slides/pdf-continuous-range.webp" alt="3~7장 중 숨긴 5번을 제외하면 PDF에 3·4·6·7번 네 장이 남는 예시" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## Windows에서 연속 범위로 PDF 만들기
 
 1. 원본을 열고 왼쪽 축소판 목록에서 보낼 장을 확인합니다. 슬라이드 화면에 디자이너가 직접 적어 둔 숫자 말고, PowerPoint가 축소판 옆에 붙인 번호를 기준으로 적어두세요. 현재 장 한 장만 저장할 때는 해당 축소판이 선택됐는지 먼저 봅니다.
 2. <strong>파일 → 내보내기 → PDF/XPS 문서 만들기</strong>에서 저장 창을 열고 <strong>옵션</strong>으로 들어갑니다. 한 장이면 현재 슬라이드, 연속 범위면 시작과 끝에 번호를 넣으세요. 예시의 경우 시작 3, 끝 7입니다.
 3. 배포 내용이 화면 그림과 글뿐이라면 게시 대상이 <strong>슬라이드</strong>인지 확인하세요. <strong>숨겨진 슬라이드</strong>를 포함하는 옵션은 의도에 맞춰 확인하고, 제외할 거라면 켜지 않은 상태로 저장합니다. 유인물이나 설명이 섞인 파일을 원한 게 아니라면 한 장당 슬라이드 하나가 보이는 결과를 기준으로 삼으세요.
 4. 배포본임을 알 수 있는 새 이름으로 게시한 뒤 PDF 뷰어로 엽니다. 예시라면 네 쪽의 제목을 메모한 3·4·6·7장과 차례대로 맞춰 보세요. 맨 앞과 끝이 맞더라도 중간에 제외할 장이 들어가면 다시 내보내야 합니다.
+
+<img src="/blog/images/powerpoint-pdf-slide-range-hidden-slides/pdf-discontinuous-selection.webp" alt="떨어진 슬라이드는 인쇄 범위에서 고르고, 링크가 중요하면 필요한 장만 담은 사본을 내보내는 두 가지 방법 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 떨어진 장만 골라야 할 때
 

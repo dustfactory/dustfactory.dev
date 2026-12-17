@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/edge-outlook-teams-links-wrong-profile/thumbnail.webp"
+  alt: "같은 링크가 개인용 브라우저 창과 업무용 창 중 어디로 열리는지 비교하는 표지"
+  width: 1200
+  height: 1200
 title: "Outlook·Teams 링크가 엣지 개인 창에 열릴 때"
 description: "Outlook과 Teams에서 누른 링크가 Edge 개인 계정으로 열릴 때, 외부 링크 기본값·사이트별 전환·회사 정책을 구분해 확인하는 방법입니다."
 category: it
@@ -24,6 +29,8 @@ Outlook에서 팀 자료 링크를 눌렀더니 Edge가 뜨고, 열어 보니 �
 | 창은 업무용인데 사이트에서 접근 거부 | 사이트 로그인 계정과 문서 공유 대상 | 공유받은 주소와 로그인 주소를 비교 |
 | 설정이 잠겼거나 바꿔도 Outlook과 Teams만 다르게 열림 | 앱에서 지정한 프로필이나 조직 정책 | 두 앱의 결과를 구분해 사내 IT에 전달 |
 
+<img src="/blog/images/edge-outlook-teams-links-wrong-profile/same-link-two-ways.webp" alt="앱에서 링크를 클릭했을 때와 업무 창 주소 막대에 같은 링크를 붙여 넣었을 때를 비교하는 두 가지 경로" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 같은 링크로 두 번 확인하세요
 
 1. Outlook 또는 Teams에서 평소처럼 링크를 눌러요. 브라우저 오른쪽 위 프로필 아이콘을 눌러 지금 열린 창이 업무인지 개인인지 확인합니다. 웹페이지에 보이는 계정과 브라우저 프로필은 따로 확인하세요. 업무 창에서도 사이트에 다른 계정이 로그인돼 있을 수 있어요.
@@ -31,6 +38,8 @@ Outlook에서 팀 자료 링크를 눌렀더니 Edge가 뜨고, 열어 보니 �
 3. 두 결과를 비교하세요. 창이 그대로 업무용이고 문서도 열리면 링크가 어느 창으로 들어갔는지가 문제에 가까워요. 붙여 넣고 나서 다른 창이 열렸다면 사이트별 전환을 먼저 봅니다. 창은 그대로인데 권한 요청이 뜨면 프로필 설정 대신 문서를 공유한 사람에게 대상 계정을 확인하세요.
 
 예를 들어 Outlook에서만 개인 창이 열리고, 업무 창에 붙여 넣거나 Teams에서 누를 때는 모두 문서가 열렸다고 해볼게요. 이때는 두 앱을 같은 문제로 묶지 않아도 됩니다. 사내 IT에 ‘Outlook 클릭은 개인 / Teams 클릭은 업무 / 업무 창에 주소 붙여 넣기는 열림’이라고 세 결과를 적으면, 앱에 따라 달라지는 부분부터 확인할 수 있어요.
+
+<img src="/blog/images/edge-outlook-teams-links-wrong-profile/default-vs-site-switch.webp" alt="여러 외부 링크에 적용되는 기본 프로필과 특정 사이트에서만 적용될 수 있는 프로필 전환을 분리한 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 외부 링크 기본값과 사이트 전환을 따로 확인해요
 

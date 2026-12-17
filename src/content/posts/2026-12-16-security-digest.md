@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-16-security-digest/thumbnail.webp"
+  alt: "방패와 알림 문서로 12월 16일 보안 소식을 나타낸 브리핑 표지"
+  width: 1200
+  height: 1200
 title: "2026-12-16 보안 뉴스 다이제스트 — Redis CI/CD 비밀 탈취, VMware·ONLYOFFICE KEV, 인천공항 자회사·더존비즈온 확산"
 description: "12월 16일 보안 뉴스 다이제스트. Redis 엔지니어 계정 2개가 탈취돼 CI/CD 비밀이 덤프됐고, VMware vCenter·ONLYOFFICE 실제 악용 취약점이 CISA KEV에 올랐으며, 인천공항 자회사 2곳과 더존비즈온 고객사 50여 곳으로 침해 우려가 번졌습니다. 본그룹·스마일게이트·부산디자인진흥원 유출, Redsys 카드 50만 장, Oracle24Shell, KISA IIS 점검 권고까지 정리."
 pubDate: 2026-12-16T11:09:00Z
@@ -15,6 +20,8 @@ draft: false
 
 출처: Aikido, 12/16
 
+<img src="/blog/images/2026-12-16-security-digest/verify-and-prioritize-updates.webp" alt="공식 권고를 확인하고 우리 자산이 영향을 받는지 점검한 뒤 업데이트 우선순위를 정하는 방어적 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 2. VMware vCenter·ONLYOFFICE 실제 악용 — CISA KEV 등재, 조치 기한 12월 18일
 
 CISA가 12월 15일 VMware vCenter Directory Service 인증 우회 CVE-2026-123903(CVSS 9.8)과 ONLYOFFICE Workspace(Mono) ViewState 검증 결함 원격 코드 실행 CVE-2026-142119(CVSS 9.8)를 실제 악용 목록(KEV)에 올리고 연방 기관 조치 기한을 12월 18일로 정했습니다. vCenter는 11월 패치(9.1.2·9.0.2.0300·8.0 U3m)가 있고, ONLYOFFICE는 12.9.0으로 올려야 합니다.
@@ -22,6 +29,8 @@ CISA가 12월 15일 VMware vCenter Directory Service 인증 우회 CVE-2026-1239
 개발자 관점: 인증 우회와 비인증 RCE 모두 인터넷 노출 관리 인터페이스가 표적입니다. 패치 여부와 별개로 관리 포트의 외부 노출부터 제거해야 합니다.
 
 출처: CISA·The Hacker News, 12/15~16
+
+<img src="/blog/images/2026-12-16-security-digest/supplier-incident-notice.webp" alt="외부 위탁업체에서 발생한 사고의 공식 통지와 영향을 확인하고 필요한 연락 창구를 파악하는 개념도" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 3. 인천공항 자회사 2곳·더존비즈온 고객사 50여 곳 — 위탁업체 경유 확산
 

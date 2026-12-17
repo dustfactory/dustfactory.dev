@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/powerpoint-live-subtitles-vs-video-captions/thumbnail.webp"
+  alt: "파워포인트 발표자의 마이크 자막과 영상에 넣은 CC 자막을 나란히 비교한 표지"
+  width: 1200
+  height: 1200
 title: "파워포인트 자막, 발표자 목소리와 삽입 영상은 따로 설정하세요"
 description: "발표자의 말을 실시간으로 자막에 띄울 때와 슬라이드에 넣은 영상에 자막을 붙일 때 필요한 설정을 구분합니다."
 category: it
@@ -23,12 +28,16 @@ draft: false
 | 삽입한 영상 속 대사 | 영상 선택 → 재생 → 자막 삽입 | 대사와 시간이 들어 있는 자막 파일 |
 | 발표와 영상 모두 | 위 두 설정을 각각 사용 | 발표 기기에서 영상 전환 구간 확인 |
 
+<img src="/blog/images/powerpoint-live-subtitles-vs-video-captions/microphone-live-subtitles.webp" alt="실시간 발표 자막에서는 마이크 입력의 말하는 언어와 화면에 보여줄 자막 언어를 따로 설정한다는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 실시간 자막: 말하는 언어와 보여줄 언어부터 확인하세요
 
 1. 발표 파일을 열고 슬라이드 쇼 탭의 <strong>자막 설정</strong>으로 들어가세요. 여기서는 Microsoft 365용 Windows 데스크톱을 기준으로 설명합니다. Mac과 웹도 Microsoft가 별도 탭으로 안내하며 화면 위치나 메뉴가 조금씩 달라요.
 2. <strong>말하는 언어</strong>에는 마이크로 들어갈 언어를, <strong>자막 언어</strong>에는 화면에 보여줄 언어를 고르세요. 한국어 발표에 한국어 글자를 띄우면 받아쓰기이고, 영어 자막을 고르면 번역입니다. Microsoft 공식 지원표에서는 확인 시점 기준 한국어 음성 입력을 미리 보기로 분류합니다. 자막으로 한국어를 표시할 수 있다는 것과 한국어 음성 인식이 정식 지원 단계라는 말은 달라요.
 3. 노트북 내장 마이크와 USB 마이크가 둘 다 붙어 있으면 실제로 사용할 입력을 고르세요. 하단에 표나 출처가 있는 슬라이드는 데스크톱의 <strong>슬라이드 아래</strong> 배치로 가리지 않는지 먼저 보세요. 웹 버전은 슬라이드 위 또는 아래 영역에 겹쳐 표시하는 방식이어서 같은 파일이라도 화면이 다르게 보일 수 있습니다.
 4. 처음부터 계속 켜고 싶으면 <strong>항상 자막 사용</strong>을 고르고 슬라이드 쇼를 시작하세요. 한 구간에서만 쓸 때는 쇼 화면의 자막 버튼으로 전환하면 됩니다. 발표할 곳에서 인터넷을 연결한 채 “접수는 12월 22일 오후 3시까지입니다”처럼 숫자와 고유명사가 들어간 문장을 한 번 말해 보세요. 중요한 수치는 자막에만 맡기지 말고 슬라이드에도 써두는 편이 안전해요.
+
+<img src="/blog/images/powerpoint-live-subtitles-vs-video-captions/video-captions-follow-time.webp" alt="자막 파일의 시간 정보에 맞춰 동영상 재생 위치에 해당하는 대사를 CC로 보여주는 설명 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 동영상 자막: 글자뿐 아니라 타이밍도 정해 둡니다
 

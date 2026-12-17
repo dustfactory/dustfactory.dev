@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-16-market-kospi-kosdaq-close/thumbnail.webp"
+  alt: "12월 16일 마감 시황에서 코스피와 코스닥의 마감 방향이 엇갈렸음을 보여주는 표지"
+  width: 1200
+  height: 1200
 title: "코스피 +0.59% 마감·5,039.69로 5,000선 회복 — 장중 -2.95% 급락 딛고 V자 반등, 코스닥은 -1.08%"
 description: "2026년 12월 16일 코스피가 전일 대비 0.59% 오른 5,039.69로 마감했습니다. 장 초반 4,862.12(-2.95%)까지 밀려 4,900선도 내줬으나 반도체 대형주 반등과 기관 매수에 상승 전환했습니다. 코스닥은 1.08% 내린 732.52로 마쳤습니다."
 pubDate: "2026-12-16T06:41:00Z"
@@ -8,6 +13,8 @@ draft: false
 ---
 
 2026년 12월 16일 국내 증시는 코스피가 장중 급락을 딛고 상승 마감한 반면, 코스닥은 하락했습니다. 아침에 4,800선까지 밀렸던 코스피는 오후 들어 반도체 대형주가 반등하면서 5,000선을 되찾았습니다.
+
+<img src="/blog/images/2026-12-16-market-kospi-kosdaq-close/indices-opposite-close.webp" alt="12월 16일 코스피는 장중 하락 뒤 상승 마감했고 코스닥은 하락 마감했음을 방향 화살표로 비교한 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 마감 수치
 
@@ -29,6 +36,8 @@ draft: false
 - **코스닥:** 외국인과 기관이 각각 3,696억 원, 573억 원을 순매도했고, 개인이 4,172억 원을 순매수했습니다.
 
 외국인은 이날로 9거래일 연속 유가증권시장 순매도를 이어가는 흐름이었습니다.
+
+<img src="/blog/images/2026-12-16-market-kospi-kosdaq-close/semiconductor-and-institution-context.webp" alt="코스피 반등 배경으로 기사에서 살펴본 반도체 대형주 반등과 기관 매수 전환을 구분해 보여주는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 왜 뒤집혔나
 

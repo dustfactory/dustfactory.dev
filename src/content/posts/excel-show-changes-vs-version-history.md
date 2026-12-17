@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/excel-show-changes-vs-version-history/thumbnail.webp"
+  alt: "엑셀의 개별 셀 변경 기록과 통합 문서 전체의 버전 기록을 비교한 표지"
+  width: 1200
+  height: 1200
 title: "엑셀 공유 파일 숫자가 바뀌었을 때: 변경 내용과 버전 기록의 차이"
 description: "공유 Excel에서 바뀐 셀의 이전 값과 편집자를 찾고, 파일 전체를 되돌리지 않고 필요한 숫자만 복구하는 순서를 정리합니다."
 category: it
@@ -23,6 +28,8 @@ draft: false
 | 삭제 전 시트나 어제의 전체 표 | 버전 기록에서 이전 버전 열기 | 과거 파일을 열어 비교 |
 | 통합 문서 전체를 과거 상태로 되돌리기 | 버전 기록의 복원 | 공유 파일의 현재 버전 |
 
+<img src="/blog/images/excel-show-changes-vs-version-history/single-cell-change-record.webp" alt="공유 통합 문서에서 변경 내용 표시의 선택 셀 기록을 열고 이전 값과 바뀐 값을 확인하는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 한 셀의 이전 값은 변경 내용 표시에서 찾으세요
 
 1. 예를 들어 단가가 들어 있는 `D12`를 클릭한 뒤 오른쪽 버튼을 눌러 <strong>변경 내용 표시</strong>를 여세요. 어느 항목이 달라졌는지 모른다면 `D8:D20`처럼 입력 범위부터 선택합니다. 문서 전체 이력이 필요하면 검토 탭의 변경 내용 표시를 사용하세요.
@@ -31,6 +38,8 @@ draft: false
 4. 수정한 뒤 금액, 합계, 옆의 참조 수식이 맞는지 다시 보세요. 같은 줄에 다른 사용자가 오늘 넣은 내용이 있다면 그대로 남겨야 합니다. 수식 셀을 복구할 때는 계산 결과 숫자를 붙여넣지 말고 수식 입력줄에서 수식 자체를 확인하세요.
 
 Microsoft 영문 도움말은 2026년 12월 16일 확인 기준 변경 내용을 최근 <strong>365일</strong>까지 볼 수 있다고 안내해요. 새 필터가 점진적으로 제공된다는 안내도 있어요. 편집자나 날짜 필터가 화면에 안 보이면 기능이 없다고 단정하지 말고 먼저 셀 또는 범위를 오른쪽 클릭해서 좁혀 보세요. 365일은 모든 종류의 수정이 빠짐없이 보존된다는 의미가 아닙니다.
+
+<img src="/blog/images/excel-show-changes-vs-version-history/workbook-version-restore-care.webp" alt="통합 문서 전체의 이전 버전을 먼저 열어 누락된 시트를 확인하고 현재 파일을 바로 덮어쓰지 않는 흐름" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 삭제된 시트나 이전 상태는 버전 기록으로 확인하세요
 

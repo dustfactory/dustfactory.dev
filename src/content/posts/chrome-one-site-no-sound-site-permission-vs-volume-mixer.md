@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/chrome-one-site-no-sound-site-permission-vs-volume-mixer/thumbnail.webp"
+  alt: "크롬에서 웹사이트 한 곳에만 적용되는 소리 설정과 앱 전체 볼륨을 나누어 보여주는 그림"
+  width: 1200
+  height: 1200
 title: "크롬에서 한 사이트만 소리가 안 날 때: 사이트 설정과 볼륨 믹서 구분"
 description: "같은 사이트의 영상 두 개와 다른 사이트 하나를 비교해서 Chrome 사이트 음소거, 자동재생, Windows 볼륨 믹서 중 어디를 고쳐야 할지 확인해요."
 category: it
@@ -10,6 +15,8 @@ draft: false
 - 한 영상만 조용하면 그 영상의 재생 버튼과 음량부터 보세요.
 - 같은 사이트의 영상 두 개만 조용하다면 Chrome <strong>사이트 설정의 소리</strong>를 확인하세요.
 - 여러 사이트가 다 조용하고 다른 앱은 들린다면 Windows <strong>볼륨 믹서의 Chrome</strong>부터 보세요.
+
+<img src="/blog/images/chrome-one-site-no-sound-site-permission-vs-volume-mixer/compare-three-videos.webp" alt="같은 사이트의 영상 두 개와 다른 사이트의 영상 하나를 동시에 재생하지 않고, 하나씩 틀어 소리를 비교하는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 먼저 같은 사이트 두 개, 다른 사이트 하나를 비교하세요
 
@@ -31,6 +38,8 @@ draft: false
 3. 설정 변경 후 탭으로 돌아가 <strong>재생을 직접</strong> 누르세요. 브라우저가 페이지를 다시 불러오라고 하면 작성 중인 내용이 없는지 확인하고 새로고침한 뒤 재생하세요. 같은 주소의 두 번째 영상도 다시 틀어 둘 다 돌아왔는지 확인하세요.
 
 탭을 오른쪽 클릭했을 때 사이트 음소거 해제 메뉴가 보이면 그 메뉴로도 풀 수 있어요. 다만 한 탭의 동영상만 잠깐 조용하게 하려는 거라면 사이트 전체 대신 <strong>동영상 안의 스피커 버튼</strong>을 쓰는 편이 좋아요. 한 사이트 설정을 바꿔 놓으면 나중에 같은 사이트를 다시 열었을 때도 영향을 줄 수 있으니까요. [Chrome 소리 설정 안내](https://support.google.com/chrome/answer/9692215?hl=en-2)
+
+<img src="/blog/images/chrome-one-site-no-sound-site-permission-vs-volume-mixer/site-sound-vs-app-mixer.webp" alt="한 사이트만 조용하면 크롬의 사이트 소리 설정을, 크롬 전체만 조용하면 윈도우 볼륨 믹서의 Chrome을 확인하는 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 여러 사이트가 모두 조용하다면
 
