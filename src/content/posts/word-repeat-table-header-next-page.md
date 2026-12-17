@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/word-repeat-table-header-next-page/thumbnail.webp"
+  alt: "워드 표의 열 제목을 다음 페이지에도 반복하는 방법을 설명하는 표지."
+  width: 1200
+  height: 1200
 title: "워드 표 머리글 반복: 두 번째 페이지부터 제목이 없을 때"
 description: "Windows용 Word에서 표 머리글 행을 다음 페이지에 반복하고, 수동 페이지 나누기나 표 분리 때문에 표시되지 않을 때 확인하는 순서."
 category: it
@@ -25,12 +30,16 @@ draft: false
 | 한 행의 위아래가 서로 다른 페이지에 걸침 | 표 속성 → 행 → 행 나누기 옵션 |
 | 다음 페이지부터 실제로 다른 표임 | 표마다 별도로 머리글 지정 |
 
+<img src="/blog/images/word-repeat-table-header-next-page/select-top-header-rows.webp" alt="표의 첫 행을 포함해 맨 위 제목 행을 선택하고 다음 페이지에서 같은 제목 행이 반복되는 개념도." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 첫 행 또는 첫 두 행을 지정하는 방법
 
 1. 문서를 열고 긴 표의 첫 페이지로 이동합니다. 열 이름이 한 줄이면 첫 행 하나만, ‘반기’ 아래에 ‘1월·2월’이 이어지는 식으로 위쪽 두 줄이 모두 제목이면 첫 두 행을 함께 선택합니다. 선택에 표의 첫 행이 들어 있어야 합니다.
 2. 표를 선택했을 때 나타나는 ‘표 레이아웃’ 탭을 열고 ‘머리글 행 반복’을 선택합니다. 리본 메뉴에서 찾기 어렵다면 선택한 줄을 오른쪽 클릭해 표 속성을 엽니다. 행 탭에서 각 페이지 위에 머리글로 반복하는 확인란을 켜도 됩니다.
 3. 보기에서 인쇄 레이아웃으로 전환한 뒤 둘째 쪽과 마지막 쪽을 봅니다. PDF로 낼 자료라면 내보내기 전에 인쇄 미리보기에서도 두 번째 쪽을 확인하세요. 한 쪽 표는 반복 결과가 드러나지 않으니, 설정을 연습할 때는 두 쪽 이상인 복사본으로 확인하는 게 편합니다.
 4. ‘대여일’을 ‘대여 시작일’로 바꾸는 등 제목을 수정할 때는 첫 페이지의 원본 행을 고칩니다. 이후 페이지에 표시된 반복 머리글은 따로 고치는 복제 행이 아닙니다. 첫머리를 바꾼 후 둘째 쪽에도 새 이름이 보이면 제대로 연결된 것입니다.
+
+<img src="/blog/images/word-repeat-table-header-next-page/automatic-vs-manual-break.webp" alt="표가 자동으로 다음 페이지에 이어질 때에는 제목 행이 반복되지만 표 안에 수동 페이지 나누기를 넣으면 반복되지 않는 차이." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 반복을 켰는데도 다음 장이 비어 있다면
 

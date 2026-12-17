@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/word-embed-fonts-or-pdf-sharing/thumbnail.webp"
+  alt: "편집할 워드 문서는 DOCX, 제출하거나 인쇄할 문서는 검수한 PDF로 나누는 안내 표지."
+  width: 1200
+  height: 1200
 title: "워드 글꼴 깨짐: 글꼴 포함 DOCX와 PDF 중 무엇을 보낼까"
 description: "다른 컴퓨터에서 워드 문서 글꼴이나 줄바꿈이 바뀔 때, 편집용 DOCX의 글꼴 포함과 제출용 PDF를 고르고 확인하는 방법."
 category: it
@@ -24,6 +29,8 @@ draft: false
 | 편집도 하고 인쇄 기준도 알아야 함 | DOCX와 PDF | 같은 버전에서 저장하고 파일명으로 편집본과 확인본 구분 |
 | 제출처에서 DOCX만 받음 | 해당 양식의 DOCX | 지정 글꼴·서식 유지, 받은 쪽 환경과 비슷한 곳에서 열기 |
 
+<img src="/blog/images/word-embed-fonts-or-pdf-sharing/docx-fonts-edit-check.webp" alt="DOCX에 글꼴을 포함한 뒤 다른 환경에서 새 글자를 입력해 기존 글자와 같은 모양인지 확인하는 개념도." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 편집용 DOCX: 글꼴 포함과 사용된 문자만 포함을 구분
 
 Windows 데스크톱 Word에서는 문서 복사본을 연 뒤 파일 → 옵션 → 저장에서 파일에 글꼴을 포함하는 항목을 찾습니다. 여러 문서를 열어 둔 경우에는 옵션이 적용되는 문서 이름을 확인하세요. 파일에 글꼴 포함을 선택하고 DOCX로 저장합니다. 메뉴 글자나 배치는 빌드와 표시 언어에 따라 다를 수 있습니다. Microsoft는 Mac용 Microsoft 365 Word도 지원 대상으로 안내하지만, 다른 Mac 버전이나 웹용에서도 같은 메뉴가 있다고 가정하지 않는 편이 좋습니다.
@@ -31,6 +38,8 @@ Windows 데스크톱 Word에서는 문서 복사본을 연 뒤 파일 → 옵션
 상대가 새 글자를 써야 한다면 사용된 문자만 포함하는 옵션은 피하세요. 예를 들어 제목을 ‘10월 회의’에서 ‘12월 안전점검 회의’로 바꾼다고 해 보겠습니다. 기존 문서에서 한 번도 쓰지 않은 글자가 들어갑니다. 기존 글자가 정상으로 보인다는 사실만으로 새 글자도 같은 글꼴로 편집된다고 판단할 수 없어요. 포함 권한이 편집까지 허용되는 글꼴을 선택하고, 복사본에서 한글과 숫자를 더해 실제 모양을 비교하세요.
 
 문서 크기가 걱정이라면 저장 전후 파일을 따로 두고 크기를 비교할 수 있습니다. 글꼴마다 용량과 포함 범위가 달라 일정한 증가량을 보장할 수는 없습니다. 제출 제한을 넘기기 전에, 제목과 본문에 서로 다른 특수 글꼴이 모두 필요한지 먼저 봅니다. 문서 글꼴을 줄이는 쪽이 받는 사람의 편집과 파일 용량을 동시에 해결할 때가 있습니다.
+
+<img src="/blog/images/word-embed-fonts-or-pdf-sharing/pdf-reopen-layout-check.webp" alt="내보낸 PDF를 다른 뷰어로 다시 열어 페이지 수와 표, 서명 칸 잘림 여부를 확인하는 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 제출용 PDF: 내보낸 파일을 다시 열기
 

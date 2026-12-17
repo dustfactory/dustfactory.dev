@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/excel-formula-shows-as-text/thumbnail.webp"
+  alt: "엑셀 합계 칸에 수식이 그대로 보일 때 표시 설정과 텍스트 서식을 구분하는 안내 표지."
+  width: 1200
+  height: 1200
 title: "엑셀 수식이 결과 대신 그대로 보일 때: 수식 표시와 텍스트 서식 확인"
 description: "엑셀 셀에 계산값 대신 =SUM(...)이 보일 때 수식 표시, 텍스트 서식, 수동 계산을 구분하고 원본 수식을 살리는 방법."
 category: it
@@ -24,11 +29,15 @@ draft: false
 | 계산 칸은 숫자인데 원본 값을 바꿔도 그대로 | 수식 입력줄과 계산 옵션 | 수식이 있으면 계산 설정 확인, 없으면 복사본이나 이전 버전에서 복원 |
 | `#REF!`처럼 오류 코드가 나옴 | 참조 셀이나 인수 | 표시 설정 대신 오류가 난 참조를 확인 |
 
+<img src="/blog/images/excel-formula-shows-as-text/formula-view-many-cells.webp" alt="여러 계산 칸에 수식이 한꺼번에 보이는 화면과 수식 표시를 끈 뒤 같은 칸에 계산 결과가 보이는 화면 비교." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 여러 칸이 바뀌었다면 수식 표시부터
 
 상단의 수식 탭에서 수식 분석 그룹의 수식 표시를 찾으세요. 켜져 있다면 한 번 눌러 결과 보기로 돌아옵니다. Windows에서는 Ctrl과 백틱 키로 같은 전환을 할 수 있지만, 키가 헷갈리면 메뉴로 찾는 것이 빠릅니다.
 
 이를 구분하는 단서는 수식을 입력하지 않은 숫자와 글은 그대로인데, 다른 곳의 계산 칸까지 갑자기 등호가 붙은 식으로 보인다는 점입니다. 수식 내용 자체는 바꾸지 않았으니 화면을 되돌린 뒤 셀 하나를 눌러 보세요. 셀에는 계산값이 나오고 상단 수식 입력줄에는 기존 식이 남아 있으면 정상입니다. 인쇄하려던 파일이라면 미리보기에서도 합계가 식이 아닌 결과로 보이는지 확인하세요.
+
+<img src="/blog/images/excel-formula-shows-as-text/text-cell-format-reenter.webp" alt="한 셀에 글자로 적힌 식을 일반 서식으로 바꾸고 편집 후 확정하면 5가 되는 순서를 보여주는 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 몇 칸만 그대로라면 일반 서식과 재입력
 

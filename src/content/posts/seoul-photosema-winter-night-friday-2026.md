@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/seoul-photosema-winter-night-friday-2026/thumbnail.webp"
+  alt: "겨울 저녁 창동 사진미술관의 금요일 윈터 나잇을 주제로 한 상상 삽화."
+  width: 1200
+  height: 1200
 title: "창동 사진미술관 윈터 나잇: 12월 18일 금요일 일정과 관람 순서"
 description: "서울시립 사진미술관 윈터 나잇 1은 2026년 12월 18일 금요일 열립니다. 예약 여부, 오후 5시 해설 동선과 퇴근 후 도착 시간별 관람 순서를 정리했습니다."
 category: life
@@ -10,6 +15,8 @@ draft: false
 - 12월 18일 금요일 오후 4~8시, 창동 서울시립 사진미술관 전층에서 열립니다. 사전 신청 없이 누구나 참여할 수 있습니다.
 - 전시 기획자의 해설이 목적이라면 오후 5시 전에 도착하세요. 해설은 오후 5~6시, 2층 → 3층 → 1층 순으로 진행됩니다.
 - 사진 출력과 럭키드로우, 커피와 차 등 상설 프로그램은 오후 7시 30분까지입니다. 건물 운영 종료인 오후 8시와 구분해서 보세요.
+
+<img src="/blog/images/seoul-photosema-winter-night-friday-2026/friday-evening-end-times.webp" alt="금요일 행사에서 오후 7시 30분 상설 프로그램 종료와 오후 8시 행사 종료를 구분한 시간 안내. 입장 마감 시각은 아닙니다." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 금요일 퇴근 후 갈 때 먼저 정할 것
 
@@ -25,6 +32,8 @@ draft: false
 | 17:00–18:00 | 전시 기획자 해설 | 2층 → 3층 → 1층 |
 | 18:00–19:30 | 재즈가 함께하는 리셉션 | 1층 라운지 |
 | 20:00 | 행사 종료 | 일반 관람의 입장 마감과 구분 |
+
+<img src="/blog/images/seoul-photosema-winter-night-friday-2026/friday-curator-tour-floors.webp" alt="오후 5시 전시 해설이 2층에서 3층을 거쳐 1층으로 이어짐을 보여 주는 개념 동선. 실제 평면도나 해설 집결 위치는 아닙니다." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 도착 시간에 맞춰 움직이는 순서
 

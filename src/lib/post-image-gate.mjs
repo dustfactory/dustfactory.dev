@@ -119,6 +119,9 @@ export function postImageStatus({ id, body, thumbnail, draft = false, root = pro
   const hashes = new Set([cover.hash]);
   for (const img of bodyFigures(body)) {
     if (!described(img.alt) || altTexts.has(cleanAlt(img.alt))) continue;
+    // Body HTML/Markdown routes are rendered verbatim. /images is valid for
+    // thumbnail metadata, but it would bypass the physical /blog public prefix here.
+    if (typeof img.src !== 'string' || !img.src.startsWith('/blog/images/' + id + '/')) continue;
     const source = identifyImage(root, id, img.src);
     if (!source || hashes.has(source.hash)) continue;
     hashes.add(source.hash);
