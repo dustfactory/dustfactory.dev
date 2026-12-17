@@ -40,3 +40,5 @@ USD1은 BitGo가 발행·수탁하는 스테이블코인으로, 준비금은 단
 - 거래소가 저스틴 선의 상장폐지 요구에 어떤 반응을 보이는지.
 
 출처: CryptoSlate·CoinDesk·CoinGape·Coinotag·TradingView/Coinpedia·Finnhub(2026-11-28), Yahoo Finance. 본 글은 정보 제공 목적이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/gmail-plus-address-vs-dots/thumbnail.webp"
+  alt: "편지함에 붙은 플러스 기호와 점 기호를 비교하는 개인 Gmail 주소 안내 그림."
+  width: 1200
+  height: 1200
 title: "Gmail 플러스 주소: 같은 받은편지함에서 구독 메일 골라 받기"
 description: "Gmail 플러스 주소와 점 주소의 차이, 구독용 주소 만드는 법, 받은편지함을 건드리지 않고 라벨로 분류하는 순서와 주의점입니다."
 category: "it"
@@ -27,6 +32,8 @@ draft: false
 | 개인 Gmail 주소에 점이 생겨도 받을 수 있는지 확인 | `first.last`와 `firstlast` 비교 | 개인 Gmail에서는 같은 주소예요. 받은편지함이 분리되지 않아요. |
 | 기본 주소를 드러내지 않거나 받은편지함 자체를 분리 | 별도 계정 또는 목적에 맞는 메일 가리기 기능 | 플러스 주소만으로는 기본 주소를 숨기거나 저장 공간을 나눌 수 없어요. |
 
+<img src="/blog/images/gmail-plus-address-vs-dots/plus-tag-vs-dot.webp" alt="개인용 Gmail에서 플러스 뒤 글자는 메일을 분류하는 데 쓸 수 있고, 사용자 이름에 점을 찍어도 같은 받은편지함으로 도착한다는 비교." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 플러스 주소 하나를 만들어 메일 한 통부터 확인하기
 
 1. 평소 쓰는 Gmail 주소의 `@` 바로 앞에 `+news`를 붙이세요. 아래는 설명용이므로 실제 작업에서는 내 아이디로 바꾸세요. `+`는 반각 기호를 쓰고, 사이에 공백을 넣지 않아요. Gmail 안에서 새 계정이나 메일함을 만들 필요는 없어요.
@@ -43,6 +50,8 @@ draft: false
 
 - [Gmail 뉴스레터 필터: 받은편지함만 비우는 법](/blog/posts/gmail-filter-archive-newsletters-label/)
 - [Google 공식 도움말: 이메일 필터링 규칙 만들기](https://support.google.com/mail/answer/6579?hl=ko)
+
+<img src="/blog/images/gmail-plus-address-vs-dots/filter-then-label.webp" alt="받는사람에 플러스 주소를 입력하고 검색 결과가 맞는지 확인한 뒤 필요한 라벨을 적용하는 순서." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 계정 복구 주소에는 서두르지 마세요
 

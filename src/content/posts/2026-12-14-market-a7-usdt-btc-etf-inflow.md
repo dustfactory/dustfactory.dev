@@ -36,3 +36,5 @@ draft: false
 출처: [The Block — A7 USDT 보도](https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059), [CoinDesk — A7 USDT 보도](https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports), [Cointelegraph — 비트코인 ETF 주간 자금 흐름](https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks)
 
 본 글은 시황·규제 소식 정리이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

@@ -34,3 +34,5 @@ draft: false
 출처: [OCC 보도자료 2026-115](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html), [OCC Bulletin 2026-65](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html)
 
 본 글은 시황·규제 소식 정리이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

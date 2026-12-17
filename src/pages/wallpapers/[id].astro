@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import pilot from '../../data/noindex-pilot-20261215.json';
+import editorial from '../../data/gallery-editorial-20261217.json';
 import Icon from '../../components/Icon.astro';
 import WallGrid from '../../components/WallGrid.astro';
 import { url } from '../../lib/url';
@@ -8,6 +9,7 @@ import { webpWidth, walls, type Wall, wallUrl, catUrl, galleryUrl, groupOf, page
 import '../../styles/gallery.css';
 export function getStaticPaths() { return walls.map(w => ({ params: { id: w.id }, props: { w } })); }
 const { w } = Astro.props as { w: Wall };
+const notes = (editorial.wallpapers as Record<string, Array<{ label: string; text: string }>> )[w.id];
 const site = 'https://dustfactory.dev';
 const g = groupOf(w);
 const name = isAppUi(w) ? appUiName(w) : displayTitle(w);
@@ -55,6 +57,11 @@ const ld = { '@context': 'https://schema.org', '@graph': [
         {w.variants.map((v, i) => { const f = fileUrl(v); return f ? <a class={i === 0 ? 'btn-primary' : 'btn-secondary'} href={f} download><Icon name="download" size={17} />{v.label} {f.endsWith('.png') ? 'PNG' : 'WebP'} 원본</a> : <span class="item-note">{v.label} 원본 비공개</span>; })}
       </div>
       <p class="item-note">{isAppUi(w) ? '한 화면에 담은 창작 앱 UI 시안이에요. 실제로 동작하는 앱은 아니에요.' : (w.variants.length > 1 ? '데스크톱과 휴대폰 구도를 따로 준비했어요.' : v0Label(w) + ' 구도 한 가지예요.')}</p>
+      {notes?.length > 0 && <section class="gallery-editorial" aria-labelledby="detail-notes">
+        <h2 id="detail-notes">작품을 자세히 보기</h2>
+        {notes.map(({ label, text }) => <div><h3>{label}</h3><p>{text}</p></div>)}
+        <p class="item-note">다운로드와 별도로, 상업적 이용이나 재배포 조건은 <a href={url('/terms/')}>이용약관</a>에서 확인해 주세요.</p>
+      </section>}
     </div>
   </article>
   <nav class="item-steps" aria-label="이전·다음 작품">
@@ -68,3 +75,11 @@ const ld = { '@context': 'https://schema.org', '@graph': [
   </section>}
 </section>
 </Base>
+
+<style>
+  .gallery-editorial{display:grid;gap:12px;border-top:1px solid var(--line);margin-top:20px;padding-top:18px;overflow-wrap:anywhere}
+  .gallery-editorial h2{font-size:17px;margin:0;color:var(--ink)}
+  .gallery-editorial h3{font-size:14px;margin:0 0 3px;color:var(--ink)}
+  .gallery-editorial p{font-size:14px;line-height:1.65;margin:0;color:var(--ink-2)}
+  .gallery-editorial p.item-note{font-size:12px;color:var(--muted)}
+</style>

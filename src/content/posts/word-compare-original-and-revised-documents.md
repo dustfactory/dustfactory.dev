@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/word-compare-original-and-revised-documents/thumbnail.webp"
+  alt: "워드 문서 비교에서 원본과 수정본을 나란히 확인하는 편집 일러스트"
+  width: 1200
+  height: 1200
 title: "워드 문서 비교: 원본·수정본은 두고 바뀐 부분만 보는 법"
 description: "Windows Word에서 원본과 수정본을 비교해 새 검토 파일을 만드는 방법입니다. 변경 내용 추적과 결합의 차이, 서식 잡음과 비교본 공유 시 주의점을 알려드립니다."
 category: "it"
@@ -25,6 +30,8 @@ draft: false
 | 같은 원본을 받은 여러 검토자의 수정 제안 모으기 | 결합 | 검토자 A와 B가 각자 표시한 변경을 검토용 파일에 모으기 |
 | 이제부터 생기는 편집을 기록하기 | 변경 내용 추적 | 같은 파일을 열고 앞으로 바꿀 문장과 삭제할 문장 표시 |
 
+<img src="/blog/images/word-compare-original-and-revised-documents/two-inputs-one-result.webp" alt="원본 문서와 수정본을 검토 탭에서 비교하고 변경 표시를 별도의 새 문서로 저장하는 흐름도" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 원본과 수정본을 새 문서에서 비교하는 순서
 
 1. 원본과 수정본을 둘 다 열어요. 다운로드 폴더에 이름이 비슷한 파일이 여럿이면, 문서 제목이나 첫 문단뿐 아니라 내가 알고 있는 기준 날짜를 한 번 확인하세요. 저장 위치가 서로 달라도 괜찮지만 같은 파일을 두 칸에 고르지 않도록 주의하세요.
@@ -33,6 +40,8 @@ draft: false
 4. 변경 내용 표시 위치가 새 문서인지 확인한 다음 실행해요. 비교 결과를 원본이나 수정본에 표시하는 선택지도 있지만, 그 경우 선택한 파일이 바뀔 수 있어요. 새 문서에 결과가 나오면 입력 두 개와 구별되는 이름으로 따로 저장하세요.
 
 [Microsoft의 Windows용 문서 비교 안내](https://support.microsoft.com/ko-kr/word/compare-document-differences-using-the-legal-blackline-option)에서 결과 위치 및 단어·문자 단위 옵션을 확인할 수 있어요. 기존 추적 변경이 있으면 비교 전에 Word가 수락 여부를 묻기도 해요. 비교 결과에 표시된 수정자 이름만 보고 실제 누가 언제 고쳤는지 단정하지 마세요. 기존 제안과 댓글을 검토 자료로 남겨야 한다면 입력 파일을 따로 보존하고, 검토자들의 제안을 모을 목적에는 [수정 버전 결합 안내](https://support.microsoft.com/ko-kr/word/combine-document-revisions)를 따르는 편이 맞아요.
+
+<img src="/blog/images/word-compare-original-and-revised-documents/date-change-vs-formatting.webp" alt="12월 18일에서 12월 21일로 바뀐 날짜는 확인하고 문서 글꼴 변경은 비교에서 제외하는 예시" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 비교 결과가 너무 시끄러우면
 

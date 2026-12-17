@@ -40,3 +40,5 @@ draft: false
 출처: [CertiK Hack3D 2026 Report](https://www.certik.com/certik-report/hack3d/certik-hack3d-2026-report), [Cointelegraph](https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik), [CoinMarketCap](https://coinmarketcap.com/academy/article/crypto-news-today-dec-15-2026)
 
 본 글은 시장·보안 소식 정리이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

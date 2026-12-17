@@ -7,10 +7,18 @@ const year = new Date().getFullYear();
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <p class="muted">© {year} {AUTHOR}</p>
-    <div class="footer-links">
+    <nav class="footer-links" aria-label="푸터">
       <a href={url('/rss.xml')} aria-label="RSS"><Icon name="rss" size={18} /><span>RSS</span></a>
       <a href={GITHUB} aria-label="GitHub" rel="noopener"><Icon name="code" size={18} /><span>GitHub</span></a>
+      <a href={url('/about/')}>소개</a>
+      <a href={url('/contact/')}>문의</a>
+      <a href={url('/terms/')}>이용약관</a>
       <a href={url('/privacy/')}><span>개인정보처리방침</span></a>
-    </div>
+    </nav>
   </div>
 </footer>
+
+<style>
+  .footer-inner { min-height: 84px; height: auto; gap: 12px 24px; flex-wrap: wrap; padding-block: 18px; }
+  .footer-links { flex-wrap: wrap; gap: 12px 18px; }
+</style>

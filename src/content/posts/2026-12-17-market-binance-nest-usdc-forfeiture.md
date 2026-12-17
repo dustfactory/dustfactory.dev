@@ -40,3 +40,5 @@ draft: false
 출처: [crypto.news](https://crypto.news/binance-custody-firm-seeks-return-of-1-17b-in-frozen-usdc/), [crypto.news](https://crypto.news/bitcoin-price-45000-etf-outflows-40000-risk/)
 
 본 글은 시장 소식 정리이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

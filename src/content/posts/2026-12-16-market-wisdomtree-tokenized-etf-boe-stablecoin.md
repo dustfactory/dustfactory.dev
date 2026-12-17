@@ -33,3 +33,5 @@ draft: false
 출처: [위즈덤트리 발표(Business Wire)](https://www.businesswire.com/news/home/20261216674740/en/WisdomTree-Receives-First-of-Its-Kind-SEC-Staff-No-Action-Letter-Paving-the-Way-for-Tokenized-ETF-Shares), [Cointelegraph](https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares), [The Block](https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499)
 
 본 글은 시장 소식 정리이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-14-security-digest/thumbnail.webp"
+  alt: "2026년 12월 14일 보안 공지들을 검토하는 편집 일러스트"
+  width: 1200
+  height: 1200
 title: "2026-12-14 보안 뉴스 다이제스트 — 법무부 K-ETA·언론중재위 해킹, 본그룹 랜섬웨어, NHN클라우드 침해 경로"
 description: "12월 14일 보안 뉴스 다이제스트. 법무부 전자여행허가(K-ETA) 외국인 약 1만2천 명 정보 유출과 언론중재위원회 전자신청시스템 해킹, 본그룹·본아이에프 랜섬웨어, LG CNS 유출 가능성 후속, NHN클라우드 GPU 드라이버 경유 침해 경로, 텔레그램 미니앱 피싱, CircleCI MCP·Convex Auth 인증 결함까지 정리."
 pubDate: 2026-12-14T11:09:00Z
@@ -14,6 +19,8 @@ draft: false
 개발자 관점: 같은 취약점이 자매 서비스(비자 포털·하이코리아)까지 번졌는지가 핵심입니다. 공통 컴포넌트·공통 인증을 쓰는 공공 포털은 한 곳의 취약점이 전체로 확산되는 구조라, 패치와 함께 형제 서비스 전수 점검이 필요합니다.
 
 출처: 조선일보, 12/14
+
+<img src="/blog/images/2026-12-14-security-digest/confirmed-vs-under-review.webp" alt="사고 공지에서 확인된 사실과 조사 중인 피해 가능성을 구분해 읽는 도식" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 언론중재위원회 전자신청시스템 해킹 — 신분증 사본까지 유출 가능성
 
@@ -46,6 +53,8 @@ LG CNS는 12월 6일 클라우드PC 침해 조사 과정에서 외부 비인가 
 개발자 관점: 클라우드PC·VDI 환경은 임직원 계정 정보와 접속 메타데이터가 한곳에 모이는 고가치 표적입니다. 접속 로그와 VM 메타데이터의 보관·접근 통제도 개인정보 보호 범위에 넣어야 합니다.
 
 출처: 디일렉·디지털데일리·뉴스핌, 12/14
+
+<img src="/blog/images/2026-12-14-security-digest/protect-login-code.webp" alt="의심스러운 링크에 로그인 코드를 넣지 말고 공식 앱의 연결 기기와 2단계 인증을 확인하는 안내" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 6. 텔레그램 '채팅방 이전' 미니앱 피싱 — KISA 주의권고
 

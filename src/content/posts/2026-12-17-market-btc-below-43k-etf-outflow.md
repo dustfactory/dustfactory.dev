@@ -32,3 +32,5 @@ draft: false
 출처: [Coinpaper](https://coinpaper.com/40545/bitcoin-falls-below-43-000-as-et-fs-erase-96-of-last-week-s-809-million-inflows), [CryptoTimes](https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/), [CoinCentral](https://coincentral.com/bitcoin-btc-price-falls-below-43k-as-ethereum-approaches-1300/), [Decenter](https://en.decenter.kr/markets/2026/12/16/bitcoin-hovers-near-45000-on-us-inflation-tightening-fears)
 
 본 글은 시장 소식 정리이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

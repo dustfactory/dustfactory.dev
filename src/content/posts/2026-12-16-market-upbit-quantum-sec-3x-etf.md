@@ -34,3 +34,5 @@ draft: false
 출처: [두나무](https://dunamu.com/news/2065), [crypto.news](https://crypto.news/nasdaq-graniteshares-3x-bitcoin-ethereum-etps/), [토큰포스트](https://www.tokenpost.kr/news/insights/456287)
 
 본 글은 시장 소식 정리이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

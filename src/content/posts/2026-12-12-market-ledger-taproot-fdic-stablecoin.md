@@ -36,3 +36,5 @@ draft: false
 출처: [The Block — Ledger 결함 공지 보도](https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711), [The Block — FDIC 최종규칙 보도](https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693)
 
 본 글은 시황·보안 소식 정리이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

@@ -46,3 +46,5 @@ draft: false
 - **비트코인 5만8,525달러 선:** 갤럭시 리서치 등은 6월 30일 종가인 약 5만8,525달러 아래에서 마감할 경우 더 깊은 조정 신호가 될 수 있다고 보고 있습니다.
 
 출처: Farside Investors(via crypto.news·BitcoinInsider), The Korea Herald, CoinDesk(via Cryptoweek), Yahoo Finance(2026-11-28~29). 본 글은 정보 제공 목적이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

@@ -1,5 +1,6 @@
 ---
 import { categoryFor } from '../../lib/categories';
+import { AUTHOR } from '../../consts';
 import { url } from '../../lib/url';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -31,6 +32,7 @@ const toc = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
       <h1 class="article-title">{post.data.title}</h1>
       <p class="article-desc">{post.data.description}</p>
       <p class="article-meta">
+        <span class="article-byline">글 <a href={url('/about/')} aria-label={`${AUTHOR} 소개`}>{AUTHOR}</a></span>
         <span><Icon name="calendar" size={16} /><time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time></span>
         <span><Icon name="clock" size={16} />{readingMinutes(post.body)}분 읽기</span>
         <ViewCount post={post.id} />
@@ -101,3 +103,7 @@ const toc = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
     document.querySelectorAll('.prose h2[id], .prose h3[id]').forEach((h) => obs.observe(h));
   </script>
 </Base>
+
+<style>
+  .article-byline a { text-decoration: underline; text-underline-offset: .18em; }
+</style>

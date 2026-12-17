@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/seoul-7-speed-ttareungi-pilot-stations/thumbnail.webp"
+  alt: "시범 배치된 7단 따릉이를 찾는 과정을 소개하는 자전거 일러스트"
+  width: 1200
+  height: 1200
 title: "7단 따릉이 어디서 타나: 첫 배치 대여소와 현장 구별법"
 description: "12월 15일부터 시범 운영하는 7단 따릉이. 잠실·목동 등 첫 배치 대여소를 찾는 법, 앱의 전체 대수와 7단 재고를 구분하는 법, 현장 표지를 정리했어요."
 category: "life"
@@ -25,6 +30,8 @@ draft: false
 
 서울시 [공공자전거 실시간 대여정보](https://data.seoul.go.kr/dataList/OA-15493/A/1/datasetView.do)의 공개 항목에는 자전거 주차 총건수와 거치율, 대여소 위치 등이 있지만 기어별 대수는 없어요. 공개 데이터의 한계와 따릉이 앱 기능은 별개예요. 앱에 7단 전용 필터가 있는지는 이번에 확인하지 못했으니, 전체 잔여 대수나 지도 표시만으로 특정 기종을 확보했다고 보지 않는 게 좋아요.
 
+<img src="/blog/images/seoul-7-speed-ttareungi-pilot-stations/initial-station-examples.webp" alt="서울시 첫 배치표의 예시: 잠실역 2번 출구 쪽 롯데월드타워는 1210번, 목동아파트 2단지 222동 앞은 4526번" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 잠실과 목동은 같은 이름의 대여소를 피하세요
 
 시범 배치 장소 전체는 [서울시 공식 기사 맨 아래의 첫 배치표](https://mediahub.seoul.go.kr/archives/2020355)에서 확인할 수 있어요. 역 이름으로만 찾으면 출구가 다른 대여소가 여럿 나올 수 있으니, 공지에 적힌 번호와 역 출구를 함께 보는 편이 정확해요.
@@ -34,6 +41,8 @@ draft: false
 - 강남구 3624번은 대모산입구역 7번 출구 앞이고, 강남구 2384번은 자곡사거리예요. 같은 구라도 생활권이 다르니 이동 방향에 맞는 대여소를 고르세요.
 
 서울시 공지가 제시한 날짜는 12월 15일이지만, 대여소별 정확한 투입 시각은 확인하지 못했어요. 첫날 꼭 타야 한다면 특정 시각을 기대하고 일정을 짜기보다, 일반 따릉이나 다른 이동수단도 같이 염두에 두세요. 새 기종을 한번 타보려는 목적이라면 먼 대여소 하나만 찍어 가기보다, 평소 동선 근처의 첫 배치 지점을 보는 게 낫겠어요.
+
+<img src="/blog/images/seoul-7-speed-ttareungi-pilot-stations/identify-seven-speed-on-site.webp" alt="현장에서 시범 7단 자전거를 찾을 때 손잡이 안내표지와 바구니 안내판을 각각 살피는 위치도" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 실제로 찾아서 빌리는 순서
 

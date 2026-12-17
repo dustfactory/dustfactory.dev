@@ -35,3 +35,5 @@ draft: false
 출처: [Etherscan 보안 사고 공지](https://status.etherscan.io/incidents/q6ybsk24b2rw), [The Hacker News](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html), [Trezor 공지](https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon), [The Block](https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151)
 
 본 글은 보안 사고 소식 정리이며 투자 권유가 아닙니다.
+
+특정 종목의 매수·매도를 권유하지 않습니다.

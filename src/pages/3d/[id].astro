@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import pilot from '../../data/noindex-pilot-20261215.json';
+import editorial from '../../data/gallery-editorial-20261217.json';
 import Icon from '../../components/Icon.astro';
 import ModelGrid from '../../components/ModelGrid.astro';
 import { url } from '../../lib/url';
@@ -8,6 +9,7 @@ import { models, type Model, modelUrl, modelListUrl, modelNeighbors, modelRelate
 import '../../styles/gallery.css';
 export function getStaticPaths() { return models.map(m => ({ params: { id: m.id }, props: { m } })); }
 const { m } = Astro.props as { m: Model };
+const notes = (editorial.models as Record<string, Array<{ label: string; text: string }>> )[m.id];
 const site = 'https://dustfactory.dev';
 const abs = (u: string) => new URL(u, site).href;
 const { prev, next } = modelNeighbors(m);
@@ -41,6 +43,11 @@ const ld = { '@context': 'https://schema.org', '@graph': [
       </dl>
       <div class="item-dl"><a class="btn-primary" href={m.glb} download={m.id + '.glb'}><Icon name="download" size={17} />GLB 다운로드</a><a class="btn-secondary" href={m.preview}>미리보기 PNG</a></div>
       <p class="item-note">드래그로 회전하고, 스크롤이나 두 손가락으로 확대·축소할 수 있어요.</p>
+      {notes?.length > 0 && <section class="gallery-editorial" aria-labelledby="detail-notes">
+        <h2 id="detail-notes">작품을 자세히 보기</h2>
+        {notes.map(({ label, text }) => <div><h3>{label}</h3><p>{text}</p></div>)}
+        <p class="item-note">다운로드와 별도로, 상업적 이용이나 재배포 조건은 <a href={url('/terms/')}>이용약관</a>에서 확인해 주세요.</p>
+      </section>}
     </div>
   </article>
   <nav class="item-steps" aria-label="이전·다음 모델">
@@ -60,3 +67,11 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     viewer?.toggleAttribute('auto-rotate', on);
   });
 </script>
+
+<style>
+  .gallery-editorial{display:grid;gap:12px;border-top:1px solid var(--line);margin-top:20px;padding-top:18px;overflow-wrap:anywhere}
+  .gallery-editorial h2{font-size:17px;margin:0;color:var(--ink)}
+  .gallery-editorial h3{font-size:14px;margin:0 0 3px;color:var(--ink)}
+  .gallery-editorial p{font-size:14px;line-height:1.65;margin:0;color:var(--ink-2)}
+  .gallery-editorial p.item-note{font-size:12px;color:var(--muted)}
+</style>
