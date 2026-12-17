@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/mac-finder-quick-look-index-sheet/thumbnail.webp"
+  alt: "맥 Finder에서 파일을 열지 않고 훑어보는 빠른 보기와 여러 사진의 격자 보기를 그린 안내 표지."
+  width: 1200
+  height: 1200
 title: "맥 Finder에서 파일 여러 개 미리보기: 스페이스바와 인덱스 시트"
 description: "Mac Finder에서 스페이스바로 사진과 PDF를 열지 않고 확인하는 법, Command + Return으로 여러 파일을 격자에 띄우는 법, 미리보기 패널과 미리보기 앱의 차이를 정리했습니다."
 category: it
@@ -22,11 +27,15 @@ draft: false
 | 목록을 훑으며 선택한 파일의 세부 정보 확인 | Finder 미리보기 패널 | Finder에서 Shift + Command + P |
 | PDF 양식을 작성하거나 페이지를 제대로 편집 | 미리보기 앱 | 파일 우클릭 → 다음으로 열기 → 미리보기 |
 
+<img src="/blog/images/mac-finder-quick-look-index-sheet/finder-quick-look-one-file.webp" alt="Finder에서 파일 하나를 선택하고 스페이스바를 눌러 새 편집 앱 없이 파일 내용을 빠르게 확인하는 흐름." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 파일을 열지 않고 내용만 확인하기
 
 Finder에서 파일 이름을 한 번 클릭하고 스페이스바를 누릅니다. 두 번 누르는 대신 한 번만 클릭하는 게 핵심입니다. 큰 훑어보기 창이 열려 이미지나 문서의 내용을 볼 수 있고, 다시 스페이스바를 누르면 닫힙니다. 스페이스바 대신 Command + Y를 써도 됩니다.
 
 비슷한 PDF를 빠르게 구별하려면 파일 이름보다 문서 안의 정보를 보세요. 예를 들어 제출용 PDF가 여러 개라면 표지의 제목, 수정 날짜, 첨부 여부처럼 파일 이름으로는 구별하기 어려운 항목을 정해 놓고 같은 순서로 읽습니다. 첫 페이지가 맞더라도 페이지 수와 마지막 첨부가 중요한 제출물은 아래 단계에서 편집 앱으로 다시 확인하세요.
+
+<img src="/blog/images/mac-finder-quick-look-index-sheet/quick-look-index-sheet-grid.webp" alt="여러 사진을 함께 선택해 빠른 보기를 연 뒤 인덱스 시트에서 사진들을 격자로 비교하는 개념 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 사진 여러 장을 격자로 펼치기
 

@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-calendar-default-vs-event-notifications/thumbnail.webp"
+  alt: "달력 하나의 기본 알림과 특정 일정 하나의 알림을 구분해서 확인하는 구글 캘린더 안내 표지."
+  width: 1200
+  height: 1200
 title: "구글 캘린더 알림 안 올 때: 일정 하나와 기본 설정부터 구분하세요"
 description: "구글 캘린더에서 일정 하나만 알림을 바꾸는 법과 캘린더별 기본 알림, 종일 일정, PC 브라우저와 휴대폰 권한을 확인하는 순서를 정리했습니다."
 category: it
@@ -25,12 +30,16 @@ draft: false
 | 휴대폰만 울리고 PC는 조용하다 | 브라우저와 운영체제 알림 | 사이트 권한, 탭 열림, 방해 금지 |
 | PC만 울리고 휴대폰은 조용하다 | 휴대폰의 앱 알림 권한 | 사용하는 캘린더 앱과 해당 계정 |
 
+<img src="/blog/images/google-calendar-default-vs-event-notifications/one-event-notification.webp" alt="알림이 안 온 일정 한 건에서 일정 상세와 그 일정에 설정된 알림을 먼저 확인한다는 개념 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 일정 하나만 먼저 확인하는 법
 
 1. [Google Calendar](https://calendar.google.com/)에서 누락된 회의를 열고 편집으로 들어갑니다. 일정의 시간과 날짜, 연결된 캘린더 이름을 확인하세요. 해외 주최자의 일정이라면 화면에 표시된 현지 시각과 내가 알림을 기대한 시각도 비교합니다.
 2. 일정에 표시된 알림을 확인합니다. 예를 들어 ‘팝업 10분 전’을 예상했는데 알림 항목이 없거나 이메일만 있다면 전달 방식이 달랐던 것입니다. 해당 일정만 바꿀 때는 알림을 편집하고 원래 필요한 시점을 넣습니다. 변경 뒤에는 저장합니다.
 3. 반복 일정에서는 편집 범위를 묻는 화면이 나오면 이번 한 회만 바꿀지, 반복되는 일정에도 적용할지 확인합니다. 일회성 회의 시간을 조정한 상황에서 다음 주 일정까지 뜻하지 않게 함께 바꿀 필요는 없습니다.
 4. 공유 캘린더를 열 때도 상대방의 알림과 내 알림을 구분합니다. Google은 다른 사람이 내 알림 설정을 바꿀 수 없다고 안내합니다. 내 캘린더에서 10분 전으로 바꿨다고 해서 참석자 모두가 같은 알림을 받는 것은 아닙니다.
+
+<img src="/blog/images/google-calendar-default-vs-event-notifications/calendar-wide-notification-default.webp" alt="캘린더 설정에서 일정이 속한 캘린더를 고르고 해당 캘린더의 기본 알림을 확인하는 흐름." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 새 일정의 기본값만 정리하는 법
 

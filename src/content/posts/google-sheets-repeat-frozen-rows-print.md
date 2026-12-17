@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-sheets-repeat-frozen-rows-print/thumbnail.webp"
+  alt: "구글 스프레드시트에서 표 제목 행을 인쇄한 여러 장에 반복하는 방법을 설명하는 표지."
+  width: 1200
+  height: 1200
 title: "구글 스프레드시트 인쇄: 두 번째 페이지에도 표 제목 반복하기"
 description: "구글 스프레드시트에서 고정된 행과 열을 여러 인쇄 페이지에 반복하는 설정과, 표 제목이 빠지거나 보고서 제목까지 따라 나올 때 해결하는 순서를 정리했습니다."
 category: it
@@ -24,6 +29,8 @@ draft: false
 | 오른쪽 페이지에도 왼쪽의 항목명이 나왔으면 | 항목명이 있는 열까지 고정 | 고정된 열 반복 |
 | 페이지 번호나 문서 이름을 넣고 싶으면 | 시트 행을 고정할 필요 없음 | 머리글 및 바닥글의 해당 표시 항목 |
 
+<img src="/blog/images/google-sheets-repeat-frozen-rows-print/print-frozen-header-rows.webp" alt="표의 맨 위 제목 행을 고정한 후 반복 인쇄를 켜면 출력 두 번째 장 위에도 같은 제목 행이 들어가는 개념 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 제목 행을 고정하고 반복 인쇄 켜기
 
 1. 컴퓨터에서 Google Sheets로 문서를 열고, 실제로 출력할 탭을 선택합니다. 제목이 1행 하나라면 상단의 보기 → 고정 → 1행을 선택하세요. 1~2행을 모두 쓰는 표라면 2행까지 고정합니다.
@@ -32,6 +39,8 @@ draft: false
 4. 미리보기에서 두 번째 페이지로 넘어갑니다. 1행 제목이 위쪽에 붙고 그 아래에 다음 순번의 데이터가 이어지는지 확인하세요. 여백이 충분하고 마지막 열까지 읽힌다면 다음을 눌러 인쇄하거나 PDF로 저장합니다.
 
 행 반복을 켰는데도 미리보기가 한 장이라면, 그 출력에는 적용 효과를 확인할 두 번째 장이 없는 상태입니다. 굳이 인쇄를 두 장으로 바꿀 필요는 없어요. 원래 여러 장이어야 하는 표라면 현재 시트 전체가 맞는지, 이전에 선택한 일부 셀만 인쇄하도록 되어 있지 않은지 먼저 확인하세요. 범위 자체를 지정하는 방법은 [구글 스프레드시트에서 선택한 셀만 PDF로 저장하는 방법](/blog/posts/google-sheets-print-selected-cells-pdf/)에 정리했습니다.
+
+<img src="/blog/images/google-sheets-repeat-frozen-rows-print/print-frozen-left-columns.webp" alt="표가 오른쪽 페이지로 넘어가도 고정한 왼쪽 항목 열을 반복해 오른쪽 페이지에서 항목을 찾을 수 있다는 안내." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 오른쪽으로 이어지는 표에는 왼쪽 열을 반복
 

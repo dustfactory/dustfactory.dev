@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-15-ai-news-briefing/thumbnail.webp"
+  alt: "12월 15일 AI 브리핑의 편집 그림. 이용 채널, 화면을 보는 AI, 검수 방식을 다룬다."
+  width: 1200
+  height: 1200
 title: "12월 15일 AI 뉴스 심층 브리핑 — 모두의 AI 오늘 10시 개시, 화면을 보는 에이전트, 하네스를 덜어내라는 Anthropic"
 description: "12월 15일 AI 뉴스 심층 브리핑. 오늘 오전 10시 개시되는 모두의 AI 3종의 실제 입구와 체험단, OpenAI Skydive와 DeepSeek V4.1-Flash-1214로 갈라진 컴퓨터 사용 경쟁, Anthropic의 하네스 감사 수치, WhatsApp에서 밀려나는 외부 개인 에이전트를 다룬다."
 pubDate: 2026-12-14T23:10:00Z
@@ -8,6 +13,8 @@ draft: false
 ---
 
 12월 15일 화요일 아침의 AI 뉴스는 '에이전트가 어디에 살고, 무엇을 보고, 얼마나 간섭받아야 하는가'로 모인다. 국내에서는 모두의 AI가 오늘 오전 10시 실제로 문을 열고, 해외에서는 OpenAI와 DeepSeek가 같은 날 컴퓨터 사용을 각기 다른 방식으로 밀어붙였으며, Anthropic은 오히려 하네스를 덜어내라는 수치를 내놨다. 한편 WhatsApp에서는 외부 개인 에이전트가 플랫폼 밖으로 밀려나기 시작했다.
+
+<img src="/blog/images/2026-12-15-ai-news-briefing/ai-access-channels.webp" alt="다양한 이용자가 전화, 메시지, TV처럼 서로 다른 방식으로 AI 서비스를 접할 수 있다는 개념 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 1. 모두의 AI, 오늘 오전 10시 개시 — 예고가 아니라 입구가 확정됐다
 
@@ -44,6 +51,8 @@ draft: false
 **개발자 관점 시사점 — 하네스 관점.** 병렬 도구 호출은 읽기 전용 호출에만 안전하다. 같은 파일을 건드리는 패치를 병렬로 실행하면 서로 덮어쓰므로, 하네스에서 읽기/쓰기를 구분해 쓰기는 직렬화하고, 실패한 호출 하나가 배치 전체를 버리지 않게 결과 봉투를 설계해야 한다. 자동 전환되는 모델을 쓴다면 버전 고정과 회귀 테스트가 필수다.
 
 **앞으로 볼 포인트.** 병렬 호출의 실제 시간 절감 폭(DeepSeek는 수치를 공개하지 않았다), 컴퓨터 사용 승인을 끄는 설정이 실무에서 어떻게 쓰이는지다.
+
+<img src="/blog/images/2026-12-15-ai-news-briefing/measure-review-cost-and-benefit.webp" alt="검수가 추가하는 절차와 실제로 개선되는 결과를 각각 살펴보자는 개념 그림. 개별 조사 수치나 성능을 표시하지 않는다." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 4. Anthropic 'Unhobbling agent harnesses' — 검수 규칙이 비용만 늘릴 때
 

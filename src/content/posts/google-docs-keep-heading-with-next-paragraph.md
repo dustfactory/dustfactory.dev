@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-docs-keep-heading-with-next-paragraph/thumbnail.webp"
+  alt: "구글 문서의 페이지 끝에서 제목만 떨어지지 않게 바로 다음 단락과 함께 표시하는 안내 표지."
+  width: 1200
+  height: 1200
 title: "구글 문서 제목이 페이지 끝에 혼자 남을 때: 다음 단락과 함께 표시"
 description: "Google Docs에서 제목과 첫 문단을 같은 페이지에 두는 법, 줄 함께 표시 및 한 줄 누락 방지의 차이, 커다란 빈칸을 고치는 순서를 정리했습니다."
 category: it
@@ -22,6 +27,8 @@ draft: false
 | 다섯 줄 문단의 첫 줄 또는 마지막 줄만 따로 남음 | 한 줄 누락 방지 | 나머지는 나뉠 수 있지만 한 줄만 고립되지 않도록 조정 |
 | 장 제목은 언제나 새 쪽에서 시작해야 함 | 앞에 페이지 나누기 추가 | 해당 문단 자체를 새 페이지에서 시작 |
 
+<img src="/blog/images/google-docs-keep-heading-with-next-paragraph/keep-heading-next-paragraph.webp" alt="페이지 아래에 제목만 남기는 대신 제목과 바로 다음 단락을 다음 페이지에 함께 배치하는 개념 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 1. 제목에만 다음 단락과 함께 표시 적용
 
 1. 제목이 있는 줄을 클릭해 그 문단에 커서를 둡니다. 제목과 본문 전체를 함께 드래그할 필요는 없습니다.
@@ -30,6 +37,8 @@ draft: false
 4. 인쇄 미리보기에서 문제가 있던 쪽과 그다음 쪽을 확인합니다. 앞 페이지 끝에 제목 하나만 남지 않고, 다음 페이지에 제목과 설명의 시작이 같이 보여야 합니다.
 
 예를 들어 소제목 아래에 네 줄짜리 설명이 있고 앞 페이지에 한 줄 정도만 남았다면 제목과 설명을 함께 다음 페이지에서 시작하도록 맡기는 게 자연스럽습니다. 반면 모든 장을 새 쪽에서 시작하는 보고서라면 이 옵션만으로는 부족합니다. 제목과 설명이 앞 페이지에 함께 들어갈 공간이 있으면 그대로 남을 수 있기 때문에, 이 경우는 앞에 페이지 나누기 추가가 더 정확합니다.
+
+<img src="/blog/images/google-docs-keep-heading-with-next-paragraph/keep-next-versus-line-options.webp" alt="서로 다른 두 단락을 붙이는 설정과 한 단락 내부의 줄을 함께 두는 설정의 범위를 구분하는 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 2. 줄 함께 표시와 한 줄 누락 방지 고르기
 
