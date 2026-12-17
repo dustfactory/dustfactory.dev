@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-sheets-dropdown-range-multiple-selection/thumbnail.webp"
+  alt: "구글 시트에서 목록 원본과 드롭다운 입력 칸을 나눠 보는 편집 그림"
+  width: 1200
+  height: 1200
 title: "구글 시트 드롭다운 만들기: 범위·복수 선택·경고 표시"
 description: "Google Sheets에서 입력 칸과 드롭다운 원본 범위를 나눠 관리하는 법. 복수 선택이 안 될 때와 삭제한 색상 항목이 남을 때 확인할 순서까지 정리했습니다."
 category: it
@@ -24,6 +29,8 @@ draft: false
 
 이 글은 **컴퓨터 브라우저의 Google Sheets** 기준입니다. 공유 파일에서는 규칙이나 원본 목록을 편집할 수 있는 권한이 필요합니다. Android 화면에서는 메뉴 이름과 위치가 다를 수 있으므로 [Google의 Android 안내](https://support.google.com/docs/answer/186103?co=GENIE.Platform%3DAndroid&hl=ko-KR)를 따르세요.
 
+<img src="/blog/images/google-sheets-dropdown-range-multiple-selection/dropdown-source-and-input.webp" alt="상태 선택지 원본 E2:E5를 입력 범위 C2:C100에 드롭다운으로 연결하는 예시" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 예시: 상태 칸 99개를 한 목록으로 연결하기
 
 업무표의 C열에 상태를 넣고, 같은 탭 E열에 상태 이름을 보관한다고 할게요. C2:C100은 **사람이 고르는 칸**, E2:E5는 **선택지 원본**입니다. 같은 C열을 원본으로 지정하면 의도와 달리 앞으로 입력할 칸 자체를 목록으로 보는 셈입니다.
@@ -34,6 +41,8 @@ draft: false
 4. 이후 E4를 '검토 요청'으로 고치면 선택지 목록에 반영됩니다. 새 항목을 E6에 추가했다면 기존 목록 범위 밖이므로 원본 범위를 E2:E6까지 늘려야 합니다.
 
 범위를 바꾼다고 이미 입력된 상태 이름까지 한꺼번에 바뀌는 것으로 생각하지 마세요. 공유 문서라면 먼저 복사본에서 대표 행 몇 개를 보고, 옛 값이 남은 행은 왜 남겨야 하는지 판단하세요. 과거 이력의 이름은 보존하되 새 입력에만 새 이름을 쓰는 편이 나을 수도 있습니다. 새 규칙을 시험할 때는 범위 한가운데뿐 아니라 마지막 행도 확인해야 실제 입력 칸을 빼먹지 않습니다.
+
+<img src="/blog/images/google-sheets-dropdown-range-multiple-selection/chip-desktop-vs-mobile.webp" alt="컴퓨터에서 칩 형식 드롭다운의 복수 선택을 켜도 모바일에서는 여러 항목 선택이 지원되지 않는 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 복수 선택을 켜도 두 번째 항목을 못 고른다면
 

@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/gmail-external-mail-pop-send-as-2027/thumbnail.webp"
+  alt: "2027년 1월 Gmail의 외부 메일 가져오기와 다른 주소 발신 변경을 설명하는 일러스트"
+  width: 1200
+  height: 1200
 title: "2027년 1월 Gmail 외부 메일 변경: POP와 다른 주소 발신 확인법"
 description: "2027년 1월부터 종료되는 Gmail의 외부 POP 수집, Gmailify, 다른 주소로 보내기를 구분합니다. 내 설정 확인 위치와 자동 전달·모바일 계정 추가 대안을 정리했어요."
 category: "it"
@@ -12,6 +17,8 @@ draft: false
 - Google은 2027년 1월에 외부 메일의 Gmailify와 웹 Gmail의 POP 가져오기, Gmail 계정에서 외부 주소로 발신하는 기능을 종료한다고 안내해요.
 - 이미 Gmail로 가져온 메일, 외부 메일 서비스에서 설정한 자동 전달, 별도 계정으로 추가한 모바일 Gmail 앱은 이번 변경과 구분해야 해요.
 - 컴퓨터 Gmail의 계정 설정을 보고, 내가 쓰고 있는 게 외부 메일 수신인지 다른 주소 발신인지부터 확인하세요. 둘 다 쓰면 대안도 두 가지가 필요해요.
+
+<img src="/blog/images/gmail-external-mail-pop-send-as-2027/two-external-mail-directions.webp" alt="외부 받은편지함에서 Gmail로 가져오는 POP 수신과 Gmail에서 외부 주소 이름으로 보내는 발신이 서로 다른 설정임을 보여주는 그림" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 같은 Gmail 화면인데 왜 한쪽만 달라질까요?
 
@@ -32,6 +39,8 @@ Google의 공식 일정은 2027년 1월이에요. 도움말에 정확한 적용 
 1. 컴퓨터에서 Gmail을 열고 톱니바퀴에서 모든 설정 보기를 연 다음 계정 및 가져오기 탭을 확인해요. 계정 종류나 언어에 따라 계정 탭처럼 표시될 수도 있어요. 먼저 다른 계정의 메일 확인하기에 등록한 외부 주소가 있는지 살펴봐요. 외부 주소가 보이면 Gmail이 직접 가져오는 설정인지 확인할 단서예요.
 2. 같은 화면의 다른 주소에서 메일 보내기 영역도 확인하세요. 외부 제공업체가 운영하는 주소를 Gmail 발신자로 등록했다면 이번 변경 대상이 될 수 있어요. 회사 도메인이라고 모두 외부 계정인 것은 아니에요. Google Workspace가 호스팅하는 주소나 별칭이면 다른 기준이 적용될 수 있으니 운영 주체부터 보세요.
 3. 모바일에서 평소 쓰는 주소를 확인할 때는 작성 화면과 계정 목록을 구분해요. Gmail 본계정에서 작성하면서 보내는 사람만 바꾸는 방식과, 프로필에서 외부 계정 자체로 전환해 보내는 방식은 달라요. 미리 확인하더라도 업무 메일을 시험 삼아 거래처에 보내지 말고, 내가 관리하는 주소로만 주고받아 보세요.
+
+<img src="/blog/images/gmail-external-mail-pop-send-as-2027/forward-or-switch-account.webp" alt="외부 메일을 받으려면 자동 전달을 확인하고, 외부 주소로 보내려면 외부 계정에서 발신하는 대안 비교" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 웹에서 계속 한 받은편지함에 모으고 싶다면
 

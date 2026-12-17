@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/seoul-subway-single-ride-deposit-refund/thumbnail.webp"
+  alt: "서울 지하철 1회용 교통카드와 500원 보증금 환급기를 다룬 일러스트"
+  width: 1200
+  height: 1200
 title: "서울 지하철 1회용 교통카드: 2,150원 예시와 500원 돌려받는 법"
 description: "서울 지하철 1회권 발매기에서 목적지를 선택하는 법, 500원 보증금 환급, 신형 기기의 카드 결제와 버스 환승 예외를 정리했습니다."
 category: life
@@ -10,6 +15,8 @@ draft: false
 - 성인 기본구간에서 1회권을 사면 운임 1,650원과 **보증금 500원**을 합쳐 처음에 2,150원을 냅니다. 거리가 늘거나 별도 운임이 붙는 구간은 달라요.
 - 목적지에서 개찰구를 나올 때까지 카드를 가지고 있다가, 개찰구 바깥의 보증금 환급기에 넣으면 500원을 돌려받습니다.
 - 1회권은 지하철만 한 번 탈 때 쓰는 카드입니다. 버스까지 이어 탈 계획이거나 자주 승하차한다면 일반 선불·후불 교통카드가 편합니다.
+
+<img src="/blog/images/seoul-subway-single-ride-deposit-refund/adult-single-ride-cost.webp" alt="성인 기본구간 1회권 결제 예시: 운임 1,650원과 보증금 500원을 더해 2,150원을 결제" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 딱 한 번 탈 때, 무엇을 사야 할까
 
@@ -31,6 +38,8 @@ draft: false
 3. 일반·어린이·우대 등 해당 항목을 고른 뒤, 화면에서 운임·보증금과 결제 수단을 확인합니다. 친구나 아이와 함께라면 각자 사용할 카드 한 장씩을 챙깁니다.
 4. 탈 때와 내릴 때 모두 같은 카드를 개찰구에 대세요. 지하철 안에서 노선을 갈아탈 땐 출구 표지보다 환승 표지를 먼저 따라갑니다. 낯선 환승역에서 게이트가 보여도 밖으로 나가기 전에 맞는 환승 통로인지 확인하는 게 좋습니다.
 5. 최종역 개찰구를 나와 **보증금 환급기**에 카드를 넣고 500원을 받으세요. 열차에서 내렸다고 카드가 바뀌거나 요금이 자동 환급되지는 않습니다.
+
+<img src="/blog/images/seoul-subway-single-ride-deposit-refund/refund-after-exit.webp" alt="목적지 개찰구를 나온 뒤 바깥쪽 보증금 환급기에 1회용 카드를 넣어 500원을 돌려받는 순서" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 현금이 없을 때와 환급기가 안 보일 때
 

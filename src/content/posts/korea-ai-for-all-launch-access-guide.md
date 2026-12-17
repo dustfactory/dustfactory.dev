@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/korea-ai-for-all-launch-access-guide/thumbnail.webp"
+  alt: "전화·메신저·TV로 접속하는 모두의 AI 세 서비스를 소개하는 편집 그림"
+  width: 1200
+  height: 1200
 title: "모두의 AI 12월 15일 시작: 에이닷올·톡톡박사·이음큐브 이용법"
 description: "12월 15일 오전 10시 시작하는 모두의 AI. SKT 1532-1000, 카카오톡의 톡톡박사, KT 이음큐브의 차이와 무료 이용 전 확인할 사항을 정리했습니다."
 category: ai-news
@@ -10,6 +15,8 @@ draft: false
 - 정부 발표에 따르면 한국 시간 **12월 15일 오전 10시**부터 모두의 AI 3종을 이용할 수 있습니다.
 - 앱 없이 전화나 문자를 쓰려면 **에이닷올 1532-1000**, 평소 카톡을 쓰면 **톡톡박사**, KT 쪽 전화·TV·앱으로 접근하려면 **이음큐브**를 확인하세요.
 - AI 이용 무료와 기차표·예약 자체의 비용은 별개입니다. 화면에 실제 승인이나 발권 결과가 나왔는지 확인하세요.
+
+<img src="/blog/images/korea-ai-for-all-launch-access-guide/service-entry-points.webp" alt="에이닷올은 전화와 문자, 톡톡박사는 카카오톡, 이음큐브는 안내된 전화와 TV 등 각 서비스의 대표 접점 예시" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 모두의 AI는 한 개의 앱이 아닙니다
 
@@ -40,6 +47,8 @@ SKT가 공지한 특별번호는 **1532-1000**입니다. 앱 설치·가입 없�
 ### 3. KT의 전화나 TV가 편하다면 이음큐브
 
 정부 발표는 이음큐브가 전화 100번, TV, 모바일 앱 등을 접점으로 삼고 부동산·금융·교육·복지·공공행정 등을 포함한 7개 생활 분야를 연결한다고 설명합니다. 시작은 [모두의 AI 공식 서비스 안내](https://ai4all.go.kr/page/service/all)에서 사업자 링크를 확인하거나 평소 이용하는 KT 기기에서 이음큐브 공식 안내를 확인하는 순서가 안전합니다. 100번을 타사 회선에서도 같은 방식으로 이용할 수 있는지, 모든 TV 모델에 언제 표시되는지는 확인되지 않았습니다. 해당 메뉴가 없다면 공지된 앱·웹 경로를 확인하거나 지금 접근 가능한 다른 사업자 서비스를 쓰는 편이 낫습니다.
+
+<img src="/blog/images/korea-ai-for-all-launch-access-guide/check-before-confirming.webp" alt="AI 답변에서 조회 결과와 확정을 구분하고, 원래 서비스에서 예약번호와 비용을 확인하는 원칙" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 예약·증명서에서 멈춰서 볼 항목 세 가지
 
