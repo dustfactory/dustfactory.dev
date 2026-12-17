@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-17-security-digest/thumbnail.webp"
+  alt: "12월 17일 보안 뉴스의 패치·접속 기록·백업 점검을 소개하는 편집 그림"
+  width: 1200
+  height: 1200
 title: "2026-12-17 보안 뉴스 다이제스트 — Cisco ASA·FortiWeb·SAP 실제 악용, 우리·SC제일은행 유출, LG전자 백업 감염"
 description: "12월 17일 보안 뉴스 다이제스트. Cisco ASA/FTD CVE-2026-131524와 FortiWeb CVE-2026-142383, SAP NetWeaver CVE-2026-120017 실제 악용이 확인되고 CISA KEV에 22건이 한꺼번에 올랐습니다. 우리은행 14,175건·SC제일은행 236명 유출로 4대 시중은행 모두 피해를 봤고, LG전자 복구용 백업 감염 정황과 미국 법무부 NemesIIS 침해, GitLab/ExifTool 코드 실행 취약점까지 정리."
 pubDate: 2026-12-17T11:09:00Z
@@ -31,6 +36,8 @@ SAP NetWeaver AS ABAP의 SAML 2.0 서명 검증 누락 CVE-2026-120017(CVSS 10.0
 
 출처: Onapsis·The Hacker News, 12/15~16
 
+<img src="/blog/images/2026-12-17-security-digest/patch-and-audit.webp" alt="보안 공지에 따른 패치 적용과 기존 계정 및 접속 흔적 확인을 별도로 진행하는 방어 흐름" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 4. CISA KEV 22건 일괄 등재 — Next.js 인증 우회 포함
 
 CISA가 12월 16일 실제 악용 취약점 22건을 한꺼번에 KEV에 올렸습니다. Cisco·FortiWeb·SAP 외에 Next.js 미들웨어 인증 우회 CVE-2025-29927(CVSS 9.1, 수정 15.2.3·14.2.25·13.5.9·12.3.5), F5 BIG-IP CVE-2026-41225, Claris FileMaker CVE-2026-86934, ADOdb CVE-2025-46337(CVSS 10.0) 등 신규 항목과 Apple·Chromium·Tomcat·Grafana 등 과거 항목 백필이 섞여 있습니다. 연방 기관 조치 기한은 대부분 12월 19일입니다. VMware vCenter CVE-2026-123903·ONLYOFFICE CVE-2026-142119의 기한은 12월 18일입니다.
@@ -46,6 +53,8 @@ CISA가 12월 16일 실제 악용 취약점 22건을 한꺼번에 KEV에 올렸�
 개발자 관점: 핵심 거래망이 아니라 외부 연계·부가 시스템이 반복해서 뚫리고 있습니다. 주변부 시스템의 자산 목록과 모니터링이 본체만큼 중요합니다.
 
 출처: 연합뉴스·이투데이·뉴시스, 12/17
+
+<img src="/blog/images/2026-12-17-security-digest/backup-restore-check.webp" alt="운영 환경과 분리한 백업을 준비하고 격리된 시험 환경에서 실제 복구 가능 여부를 확인하는 도식" style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 6. LG전자 복구용 백업까지 감염 정황 — 클라우드PC 경유 확산
 

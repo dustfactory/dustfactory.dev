@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/powerpoint-reduce-size-picture-vs-media/thumbnail.webp"
+  alt: "파일이 무거워진 파워포인트에서 사진은 그림 압축, 영상과 오디오는 미디어 압축으로 따로 확인하는 안내 표지."
+  width: 1200
+  height: 1200
 title: "PPT 용량 줄이기: 그림 압축과 미디어 압축을 고르는 법"
 description: "파워포인트 업로드가 안 될 때 사진과 동영상을 구분해 줄이는 법, Windows·Mac 차이와 자막 확인 순서를 안내합니다."
 category: it
@@ -24,12 +29,16 @@ draft: false
 | Mac 또는 웹으로 편집 중인 영상 포함 PPTX | 작은 영상 사본을 만든 뒤 복제본에서 교체 삽입 | 재생 시작 방식, 음량, 영상이 포함됐는지 |
 | 편집·영상 재생이 필요 없는 열람본 | 제출 규칙이 허용하면 PDF로 저장 | 누락 페이지, 줄바꿈, 표와 링크 |
 
+<img src="/blog/images/powerpoint-reduce-size-picture-vs-media/picture-check-small-text.webp" alt="사진 압축 사본에서 작은 글씨가 들어간 그림을 확대해 읽을 수 있는지 확인하는 안내. 원본 그림은 따로 보관한다." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 사진이 많다면 그림 압축
 
 1. 파일을 다른 이름으로 저장하고 사진 하나를 선택해 **그림 서식**을 엽니다. Microsoft의 Windows 안내에서는 조정 그룹에서 그림 압축을 선택합니다. Mac 데스크톱에서도 그림을 선택한 후 그림 서식에서 압축 기능을 찾습니다. 메뉴가 보이지 않으면 슬라이드 배경이나 도형이 아니라 그림 자체를 선택했는지 확인해 보세요.
 2. 일단 큰 사진 한두 장에만 적용합니다. Windows에서 선택한 그림에만 적용하는 옵션을 끄면 범위를 전체 그림으로 넓힐 수 있어요. 배경에 깔리는 장식 사진과 전화번호나 날짜를 읽어야 하는 캡처는 같은 품질로 줄일 필요가 없습니다.
 3. 잘라낸 영역을 지우는 옵션은 원본을 남긴 경우에만 쓰세요. 사진에서 안 보이는 여백을 제거하면 용량을 줄이는 데 도움이 되지만, 나중에 같은 파일에서 자르기를 되돌려 전체 장면을 다시 쓰기는 어렵습니다.
 4. 압축 사본을 저장하고 탐색기나 Finder에서 파일 크기를 비교합니다. 가장 작은 글씨가 들어간 한 장을 먼저 전체 화면으로 띄우세요. 파일이 작아도 표의 숫자나 지도 이름을 못 읽으면 그 그림만 원본으로 되돌리는 편이 낫습니다.
+
+<img src="/blog/images/powerpoint-reduce-size-picture-vs-media/media-review-captions-and-audio.webp" alt="동영상을 압축하기 전 원본, 압축한 영상의 재생과 소리, 내장 자막이나 대체 오디오가 필요한지 확인하는 세 가지 항목." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 영상이 크다면 Windows의 미디어 압축
 

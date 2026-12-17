@@ -1,5 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { parse as parseYaml } from 'yaml';
+import { isPublishableStatus, postImageStatus } from './src/lib/post-image-gate.mjs';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
@@ -14,8 +16,19 @@ const postsDir = fileURLToPath(new URL('./src/content/posts/', import.meta.url))
 const posts = [];
 for (const f of readdirSync(postsDir)) {
   if (!/\.mdx?$/.test(f)) continue;
-  const fm = (readFileSync(postsDir + f, 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/) || [])[1] || '';
-  if (/^draft:\s*true\s*$/m.test(fm)) continue;
+  const raw = readFileSync(postsDir + f, 'utf8');
+  const meta = raw.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
+  if (!meta) continue;
+  const fm = meta[1];
+  const attrs = parseYaml(fm);
+  if (!attrs || typeof attrs !== 'object' || attrs.draft === true) continue;
+  const slug = f.replace(/\.mdx?$/, '');
+  const status = postImageStatus({ id: slug, body: raw.slice(meta[0].length),
+                                  thumbnail: attrs.thumbnail || null });
+  if (!isPublishableStatus(status)) {
+    if (process.argv.includes('build')) console.warn('[post-image-gate] Held ' + slug + ': ' + status);
+    continue;
+  }
   const get = (k) => (fm.match(new RegExp('^' + k + ':\\s*"?([^"\\r\\n]+?)"?\\s*$', 'm')) || [])[1];
   const date = new Date(get('updatedDate') || get('pubDate') || 0);
   const t = (fm.match(/^tags:\s*\[(.*)\]\s*$/m) || [])[1] || '';

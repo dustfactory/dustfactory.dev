@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/2026-12-14-market-kospi-kosdaq-close/thumbnail.webp"
+  alt: "12월 14일 국내 증시 브리핑에 함께 쓰는 편집 그림. 수치나 실제 시계열은 표시하지 않음."
+  width: 1200
+  height: 1200
 title: "코스피 +1.45%·코스닥 +3.67% 마감 — '검은 금요일' 딛고 5,100선 회복, 유가 급락·美 반도체 반등"
 description: "2026년 12월 14일 코스피가 전일 대비 1.45% 오른 5,137.63으로, 코스닥이 3.67% 오른 733.85로 마감했습니다. 지난 거래일 5%대 급락 뒤 국제유가 급락과 미국 기술주·반도체주 반등에 저가 매수세가 유입됐고, 코스닥은 외국인·기관 동반 매수에 3%대 강세를 보였습니다."
 pubDate: "2026-12-14T06:47:00Z"
@@ -8,6 +13,8 @@ draft: false
 ---
 
 2026년 12월 14일 국내 증시는 지난 거래일(11일)의 5%대 급락을 딛고 반등 마감했습니다. 국제유가 급락과 미국 기술주 반등에 투자심리가 회복됐고, 코스닥은 3%대 강세로 마감했습니다. 아래 마감 수치는 Yahoo Finance 15:45 스냅샷 기준입니다.
+
+<img src="/blog/images/2026-12-14-market-kospi-kosdaq-close/snapshot-vs-official-close.webp" alt="시세 서비스의 특정 시점 스냅샷과 거래소의 최종 집계를 구분해 읽는 안내. 실제 지수나 등락률의 그래프는 아님." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 마감 수치
 
@@ -34,6 +41,8 @@ draft: false
 ## 코인
 
 비트코인은 약 47,479달러(24시간 -2.36%), 이더리움은 약 1,484달러(24시간 -0.55%) 선에서 거래되고 있습니다(Yahoo Finance 15:45 스냅샷). 국내 증시가 반등한 것과 달리 코인 시장은 약세 흐름을 이어갔습니다.
+
+<img src="/blog/images/2026-12-14-market-kospi-kosdaq-close/different-market-observation-times.webp" alt="지수와 외국인·기관 수급, 국제유가와 해외 증시를 비교할 때 각각의 집계 기준 시각을 확인한다는 안내." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 참고
 

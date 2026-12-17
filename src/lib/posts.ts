@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { isPublishableStatus, postImageStatus } from './post-image-gate.mjs';
 
 export type Post = CollectionEntry<'posts'>;
 
@@ -7,7 +8,9 @@ export const THIN_TAG_MAX = 2;
 
 export async function getPosts(): Promise<Post[]> {
   const all = await getCollection('posts', ({ data }) => !data.draft);
-  return all.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  return all.filter((post) => isPublishableStatus(postImageStatus({
+    id: post.id, body: post.body, thumbnail: post.data.thumbnail || null,
+  }))).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 
 export function readingMinutes(body = ''): number {

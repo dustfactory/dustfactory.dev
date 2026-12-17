@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/google-forms-edit-response-vs-receipt/thumbnail.webp"
+  alt: "구글 폼을 제출한 뒤 사본과 응답 수정 링크를 구분하는 그림."
+  width: 1200
+  height: 1200
 title: "구글 설문지 제출 후 수정: 응답 수정 링크와 이메일 사본의 차이"
 description: "제출한 구글 폼을 확인하거나 고칠 때 필요한 링크와, 작성자가 켤 응답 수정·사본·1회 제한 설정을 구분했습니다."
 category: it
@@ -24,12 +29,16 @@ draft: false
 | 설문에 처음 참여하기 | 공지에 있는 일반 응답 링크 | 기존 답을 수정하는 링크가 아님 |
 | 계정당 한 번만 받기 | 작성자가 응답 횟수 1회 제한 설정 | Google 로그인이 필요하며 이메일 수집과 별개 |
 
+<img src="/blog/images/google-forms-edit-response-vs-receipt/receipt-vs-edit-link.webp" alt="제출 확인과 응답 사본은 내용 확인용이고, 기존 응답을 수정하려면 작성자가 허용한 응답 수정 링크가 필요하다는 비교." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 응답자: 수정 링크를 찾는 순서
 
 1. **완료 화면이 열려 있나요?** 수정 링크로 들어가 본인의 원래 답변이 맞는지 먼저 봅니다. 시간만 바꾸려다가 참가 유형이나 연락처가 비어 있다면 곧바로 제출하지 말고 화면을 확인하세요.
 2. **화면을 이미 닫았나요?** 받은편지함에서 설문 제목을 검색합니다. 받은 사본에 수정 링크가 실제로 들어 있는 경우에만 그 링크로 열어보세요. 사본 메일이 없으면 스팸함을 한 번 확인하되, 메일이 없다는 것만으로 제출 실패라고 단정하지 않습니다.
 3. **수정 링크가 없거나 접근이 막혔나요?** 공지 링크에 답을 하나 더 넣기 전에 운영자에게 정정 방법을 문의합니다. 양식 제목, 처음 제출한 대략적인 시각, 어떤 항목을 바꿀지 알려주면 됩니다. 주민번호나 연락처 전체를 공개 댓글에 적을 필요는 없습니다.
 4. **수정했나요?** 완료 화면을 다시 확인합니다. 마감 직전이라면 운영자가 이미 명단을 내려받았을 수도 있으니, 새 답변이 실무 명단에도 반영되는지 안내를 따르세요.
+
+<img src="/blog/images/google-forms-edit-response-vs-receipt/three-form-settings.webp" alt="작성자가 응답 수정 허용, 응답 사본 발송, 응답 횟수 제한을 각각 따로 점검하는 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 작성자: 세 설정을 따로 정하고 시험하기
 

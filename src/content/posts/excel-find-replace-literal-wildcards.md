@@ -1,4 +1,9 @@
 ---
+thumbnail:
+  src: "/images/excel-find-replace-literal-wildcards/thumbnail.webp"
+  alt: "엑셀 셀의 별표 자체를 찾을 때 별표 앞에 물결표를 붙이는 방법을 소개하는 표지."
+  width: 1200
+  height: 1200
 title: "엑셀 찾기·바꾸기에서 별표만 지우기: 물결표를 붙이는 이유"
 description: "엑셀에서 별표와 물음표만 찾아 바꾸는 입력법, 와일드카드 검색과 실제 문자 검색의 차이, 모두 바꾸기 전 확인 순서를 설명합니다."
 category: it
@@ -25,6 +30,8 @@ Windows와 Mac에서 엑셀로 거래처 목록, 강의 명단, 물품 코드처
 | 임의의 한 문자 | ? | 전체 셀 일치 기준 `B?`는 B1, B2에 일치 |
 | 길이가 정해지지 않은 문자열 | \* | 전체 셀 일치 기준 `B*`는 B, B12, BOX에 일치 |
 
+<img src="/blog/images/excel-find-replace-literal-wildcards/literal-asterisk-search.webp" alt="셀의 별표를 글자 그대로 찾으려면 찾을 내용에 물결표와 별표를 순서대로 입력한다는 개념 그림." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
+
 ## 상품명은 남기고 별표만 없애기
 
 1. 통합 문서를 복제하거나 다른 이름으로 저장해 원본을 남깁니다. 상품명만 바꿀 거라면 제목 행과 날짜, 금액이 있는 옆 열을 포함하지 말고 해당 열의 데이터 범위만 선택하세요.
@@ -32,6 +39,8 @@ Windows와 Mac에서 엑셀로 거래처 목록, 강의 명단, 물품 코드처
 3. ‘모두 찾기’로 대상 목록을 확인합니다. 필요하면 찾기 탭으로 전환해 같은 검색어와 범위 설정을 확인하세요. 예시의 세 이름을 그대로 넣었다면 별표가 붙은 앞의 두 셀이 후보이고 ‘가방’은 후보가 아닙니다.
 4. 처음에는 ‘바꾸기’로 한 건만 처리합니다. 상품명이 남고 별표만 사라졌는지 확인하세요. 목록에 메모나 수식이 포함된다면 몇 건을 더 확인한 뒤 결정합니다. 반복 변경이 확실할 때만 ‘모두 바꾸기’를 써도 늦지 않습니다.
 5. 마지막으로 같은 조건으로 다시 찾습니다. 일부 별표를 의도적으로 남겨뒀다면 그만큼만 나오는지, 표의 앞·중간·끝에서 샘플을 보고 저장하세요. 교체 횟수 안내가 뜨더라도 그 숫자만으로 성공이라 보지 않습니다. 문자가 여러 번 들어 있는 셀과 바뀐 행 수는 다른 개념이에요.
+
+<img src="/blog/images/excel-find-replace-literal-wildcards/whole-cell-option-scope.webp" alt="같은 검색어라도 셀 전체 일치 옵션으로 셀 안에 들어 있는 별표와 별표 하나뿐인 셀을 구분해 찾는다는 안내." style="width:100%;max-width:100%;height:auto;" loading="lazy" decoding="async">
 
 ## 같은 검색어로 ‘별표만 있는 셀’ 고르기
 

@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Build the blog. Funnel serves /home/doyou/blog/dist at "/blog" (landing page is at "/").
+# Compatibility entrypoint for scheduled and manual Astro publishers.
+# Never rebuild directly into the live dist or reset the tunnel.
 set -euo pipefail
 cd "$(dirname "$0")"
+[[ "$(pwd -P)" == "$(realpath -- "$HOME/blog")" ]]
+test -d node_modules || { echo "Node dependencies missing; no deployment performed." >&2; exit 1; }
 export PATH="/usr/local/bin:$PATH"
-[ -d node_modules ] || npm ci --no-audit --no-fund
-npm run build
-sudo tailscale funnel --bg --yes --set-path /blog "$(pwd)/dist" >/dev/null
-sudo tailscale funnel status
+exec "$HOME/bin/site-release" legacy-astro-publish --take-lock --no-prune
