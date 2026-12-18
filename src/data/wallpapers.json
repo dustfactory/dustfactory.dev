@@ -1,5 +1,92 @@
 [
   {
+    "id": "wallpaper-bootstrap-1469",
+    "title": "겨울 창턱의 유리 프리즘",
+    "category": "정물",
+    "style": "실사풍",
+    "alt": "성에가 낀 창 앞 밝은 돌 창턱에 구리판과 삼각 유리 프리즘이 놓여 있고, 약한 무지갯빛이 옆으로 번지는 실사풍 생성 이미지",
+    "tags": [
+      "정물",
+      "실사풍",
+      "겨울",
+      "창턱의",
+      "유리",
+      "프리즘"
+    ],
+    "date": "2026-12-19",
+    "description": "성에가 낀 창 앞 밝은 돌 창턱에 구리판과 삼각 유리 프리즘이 놓여 있고, 약한 무지갯빛이 옆으로 번지는 실사풍 생성 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1469-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1469-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1469-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1469-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1468",
+    "title": "서리 내린 과수원의 테라코타 비둘기집",
+    "category": "풍경",
+    "style": "실사풍",
+    "alt": "서리가 내려앉은 겨울 과수원 가운데 둥근 벽돌 비둘기집이 서 있고, 옅은 아침 햇빛이 기와 오른쪽을 비추는 실사풍 생성 이미지",
+    "tags": [
+      "풍경",
+      "실사풍",
+      "서리",
+      "내린",
+      "과수원의",
+      "테라코타",
+      "비둘기집"
+    ],
+    "date": "2026-12-19",
+    "description": "서리가 내려앉은 겨울 과수원 가운데 둥근 벽돌 비둘기집이 서 있고, 옅은 아침 햇빛이 기와 오른쪽을 비추는 실사풍 생성 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1468-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1468-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1468-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1468-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1467",
     "title": "옅은 겨울빛을 받은 버터넛 호박 단면",
     "category": "푸드",
