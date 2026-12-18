@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1477",
+    "title": "종이배가 편지를 나르는 강의 우체국",
+    "category": "판타지",
+    "style": "픽셀 아트",
+    "alt": "밤의 남색 강 가운데 따뜻한 창 불빛을 밝힌 집 한 채가 바위섬에 서 있고, 나무계단 아래 종이배 세 척이 흐르는 픽셀 아트",
+    "tags": [
+      "판타지",
+      "픽셀 아트",
+      "종이배가",
+      "편지를",
+      "나르는",
+      "강의",
+      "우체국"
+    ],
+    "date": "2026-12-19",
+    "description": "밤의 남색 강 가운데 따뜻한 창 불빛을 밝힌 집 한 채가 바위섬에 서 있고, 나무계단 아래 종이배 세 척이 흐르는 픽셀 아트. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1477-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1477-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1477-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1477-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1476",
+    "title": "비 그친 온실의 금귤 접시",
+    "category": "정물",
+    "style": "실사풍",
+    "alt": "빗물 자국이 남은 온실 창 아래 녹색 선반과 짙은 접시에 놓인 금귤, 금귤 단면, 잎을 담은 실사풍 정물",
+    "tags": [
+      "정물",
+      "실사풍",
+      "비",
+      "그친",
+      "온실의",
+      "금귤",
+      "접시"
+    ],
+    "date": "2026-12-19",
+    "description": "빗물 자국이 남은 온실 창 아래 녹색 선반과 짙은 접시에 놓인 금귤, 금귤 단면, 잎을 담은 실사풍 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1476-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1476-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1476-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1476-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1475",
+    "title": "푸른 얼음 위 향나무 청사진",
+    "category": "자연",
+    "style": "청사진풍",
+    "alt": "짙은 파란 얼음 위에 흰 향나무 가지와 둥근 열매가 비스듬히 놓인 청사진풍 배경화면",
+    "tags": [
+      "자연",
+      "청사진풍",
+      "푸른",
+      "얼음",
+      "위",
+      "향나무",
+      "청사진"
+    ],
+    "date": "2026-12-19",
+    "description": "짙은 파란 얼음 위에 흰 향나무 가지와 둥근 열매가 비스듬히 놓인 청사진풍 배경화면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1475-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1475-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1475-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1475-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1474",
     "title": "첫눈 내린 전차길의 황동 시계",
     "category": "도시",
