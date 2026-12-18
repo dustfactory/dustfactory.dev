@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1480",
+    "title": "겨울 등고선 위의 황동 디바이더",
+    "category": "정물",
+    "style": "실사풍",
+    "alt": "연한 회색 등고선 지도 위 두 갈래 황동 디바이더를 놓고, 윗변을 작은 검은 돌로 누른 실사풍 정물",
+    "tags": [
+      "정물",
+      "실사풍",
+      "겨울",
+      "등고선",
+      "위의",
+      "황동",
+      "디바이더"
+    ],
+    "date": "2026-12-19",
+    "description": "연한 회색 등고선 지도 위 두 갈래 황동 디바이더를 놓고, 윗변을 작은 검은 돌로 누른 실사풍 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1480-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1480-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1480-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1480-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1479",
+    "title": "초승달 접시를 그리는 고양이",
+    "category": "캐릭터",
+    "style": "스톱모션풍",
+    "alt": "어두운 작업실에서 앞치마를 두른 갈색 펠트 고양이가 초승달 모양 접시에 파란 잎무늬를 그리는 장면",
+    "tags": [
+      "캐릭터",
+      "스톱모션풍",
+      "초승달",
+      "접시를",
+      "그리는",
+      "고양이"
+    ],
+    "date": "2026-12-19",
+    "description": "어두운 작업실에서 앞치마를 두른 갈색 펠트 고양이가 초승달 모양 접시에 파란 잎무늬를 그리는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1479-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1479-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1479-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1479-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1478",
+    "title": "안개 속에 멈춰 선 초록 객차",
+    "category": "풍경",
+    "style": "실사풍",
+    "alt": "안개가 짙은 산비탈의 젖은 두 선로 중 하나에 크림색 창틀이 달린 초록 객차가 서 있는 실사풍 이미지",
+    "tags": [
+      "풍경",
+      "실사풍",
+      "안개",
+      "속에",
+      "멈춰",
+      "선",
+      "초록",
+      "객차"
+    ],
+    "date": "2026-12-19",
+    "description": "안개가 짙은 산비탈의 젖은 두 선로 중 하나에 크림색 창틀이 달린 초록 객차가 서 있는 실사풍 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1478-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1478-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1478-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1478-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1477",
     "title": "종이배가 편지를 나르는 강의 우체국",
     "category": "판타지",
