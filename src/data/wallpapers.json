@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1474",
+    "title": "첫눈 내린 전차길의 황동 시계",
+    "category": "도시",
+    "style": "실사풍",
+    "alt": "낮은 창고 사이에 눈 섞인 전차 선로가 뻗어 있고, 짙은 초록 기둥 위의 황동 시계에 눈이 얹힌 실사풍 생성 이미지",
+    "tags": [
+      "도시",
+      "실사풍",
+      "첫눈",
+      "내린",
+      "전차길의",
+      "황동",
+      "시계"
+    ],
+    "date": "2026-12-19",
+    "description": "낮은 창고 사이에 눈 섞인 전차 선로가 뻗어 있고, 짙은 초록 기둥 위의 황동 시계에 눈이 얹힌 실사풍 생성 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1474-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1474-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1474-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1474-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1473",
+    "title": "새벽 제빵사의 앞치마 매듭",
+    "category": "일상",
+    "style": "과슈풍",
+    "alt": "눈 내린 창가의 제빵 작업실에서 제빵사가 달아오르는 화덕 옆에 서서 청록색 앞치마를 묶는 과슈풍 일러스트",
+    "tags": [
+      "일상",
+      "과슈풍",
+      "새벽",
+      "제빵사의",
+      "앞치마",
+      "매듭"
+    ],
+    "date": "2026-12-19",
+    "description": "눈 내린 창가의 제빵 작업실에서 제빵사가 달아오르는 화덕 옆에 서서 청록색 앞치마를 묶는 과슈풍 일러스트. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1473-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1473-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1473-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1473-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1472",
+    "title": "마른 해안 풀 위에 앉은 겨울 새",
+    "category": "동물",
+    "style": "실사풍",
+    "alt": "흐린 겨울 바다를 배경으로, 옅은 주황색 부리와 흰 배를 가진 작은 새가 마른 해안 풀더미에 앉은 실사풍 생성 이미지",
+    "tags": [
+      "동물",
+      "실사풍",
+      "마른",
+      "해안",
+      "풀",
+      "위에",
+      "앉은",
+      "겨울",
+      "새"
+    ],
+    "date": "2026-12-19",
+    "description": "흐린 겨울 바다를 배경으로, 옅은 주황색 부리와 흰 배를 가진 작은 새가 마른 해안 풀더미에 앉은 실사풍 생성 이미지. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1472-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1472-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1472-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1472-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1471",
     "title": "빗물받이에 걸린 황금빛 은행잎",
     "category": "자연",
