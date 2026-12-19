@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1491",
+    "title": "겨울빛 작업대의 붓 네 자루",
+    "category": "정물",
+    "style": "실사풍",
+    "alt": "푸른 벽 앞 오래된 나무 작업대에 붓 네 자루가 꽂힌 도자기 병과 붉은 물감 자국이 있는 천이 놓인 모습",
+    "tags": [
+      "정물",
+      "실사풍",
+      "겨울빛",
+      "작업대의",
+      "붓",
+      "네",
+      "자루"
+    ],
+    "date": "2026-12-20",
+    "description": "푸른 벽 앞 오래된 나무 작업대에 붓 네 자루가 꽂힌 도자기 병과 붉은 물감 자국이 있는 천이 놓인 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1491-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1491-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1491-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1491-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1490",
+    "title": "새벽 강가의 서리 낀 자전거 벨",
+    "category": "정물",
+    "style": "실사풍",
+    "alt": "안개 속 다리가 흐리게 보이는 새벽 강가에서 검은 자전거 핸들과 둥근 황동 벨에 하얀 서리가 맺힌 모습",
+    "tags": [
+      "정물",
+      "실사풍",
+      "새벽",
+      "강가의",
+      "서리",
+      "낀",
+      "자전거",
+      "벨"
+    ],
+    "date": "2026-12-20",
+    "description": "안개 속 다리가 흐리게 보이는 새벽 강가에서 검은 자전거 핸들과 둥근 황동 벨에 하얀 서리가 맺힌 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1490-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1490-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1490-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1490-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1489",
+    "title": "서리 과수원의 여우와 마지막 사과",
+    "category": "자연",
+    "style": "수채화",
+    "alt": "청록색 새벽 하늘 아래 서리 낀 풀밭에 앉은 주황빛 여우가 가지에 남은 붉은 사과 한 알을 올려다보는 모습",
+    "tags": [
+      "자연",
+      "수채화",
+      "서리",
+      "과수원의",
+      "여우와",
+      "마지막",
+      "사과"
+    ],
+    "date": "2026-12-20",
+    "description": "청록색 새벽 하늘 아래 서리 낀 풀밭에 앉은 주황빛 여우가 가지에 남은 붉은 사과 한 알을 올려다보는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1489-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1489-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1489-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1489-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1488",
     "title": "비가 갠 장터의 배 세 알",
     "category": "음식",
