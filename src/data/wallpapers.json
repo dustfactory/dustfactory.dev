@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1488",
+    "title": "비가 갠 장터의 배 세 알",
+    "category": "음식",
+    "style": "실사풍",
+    "alt": "젖은 나무 진열대의 푸른 포장지 위에 갈색 배 세 알이 놓여 있고 물방울이 조용히 반짝이는 모습",
+    "tags": [
+      "음식",
+      "실사풍",
+      "비가",
+      "갠",
+      "장터의",
+      "배",
+      "세",
+      "알"
+    ],
+    "date": "2026-12-20",
+    "description": "젖은 나무 진열대의 푸른 포장지 위에 갈색 배 세 알이 놓여 있고 물방울이 조용히 반짝이는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1488-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1488-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1488-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1488-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1487",
+    "title": "콘크리트 중정의 꺾인 빛",
+    "category": "건축",
+    "style": "실사풍",
+    "alt": "거친 회색 콘크리트 벽의 사각 입구 속 꺾인 계단과 삼각형 그림자, 계단 아래 놓인 붉은 양동이",
+    "tags": [
+      "건축",
+      "실사풍",
+      "콘크리트",
+      "중정의",
+      "꺾인",
+      "빛"
+    ],
+    "date": "2026-12-20",
+    "description": "거친 회색 콘크리트 벽의 사각 입구 속 꺾인 계단과 삼각형 그림자, 계단 아래 놓인 붉은 양동이. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1487-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1487-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1487-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1487-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1486",
+    "title": "저녁 여객선 창가에 남은 노란 장갑",
+    "category": "정물",
+    "style": "실사풍",
+    "alt": "물방울이 맺힌 푸른 여객선 창 아래 금속 선반 위에 노란 벙어리장갑이 놓여 있고 맞은편 강기슭 불빛이 흐리게 번지는 모습",
+    "tags": [
+      "정물",
+      "실사풍",
+      "저녁",
+      "여객선",
+      "창가에",
+      "남은",
+      "노란",
+      "장갑"
+    ],
+    "date": "2026-12-20",
+    "description": "물방울이 맺힌 푸른 여객선 창 아래 금속 선반 위에 노란 벙어리장갑이 놓여 있고 맞은편 강기슭 불빛이 흐리게 번지는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1486-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1486-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1486-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1486-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1485",
     "title": "도서관 구석의 종이 천문관",
     "category": "캐릭터",
