@@ -1,5 +1,50 @@
 [
   {
+    "id": "wallpaper-bootstrap-1482",
+    "title": "썰물에 멈춘 붉은 배와 흰 새",
+    "category": "풍경",
+    "style": "실사풍",
+    "alt": "안개로 흐려진 갯벌의 얕은 물에 붉은 배가 비치고, 옆 진흙섬의 흰 새가 물가에 선 실사풍 풍경",
+    "tags": [
+      "풍경",
+      "실사풍",
+      "썰물에",
+      "멈춘",
+      "붉은",
+      "배와",
+      "흰",
+      "새"
+    ],
+    "date": "2026-12-20",
+    "description": "안개로 흐려진 갯벌의 얕은 물에 붉은 배가 비치고, 옆 진흙섬의 흰 새가 물가에 선 실사풍 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1482-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1482-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1482-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1482-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1481",
     "title": "막차 뒤 스노글로브 분실물 보관소",
     "category": "판타지",
