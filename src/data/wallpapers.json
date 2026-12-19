@@ -1,5 +1,93 @@
 [
   {
+    "id": "wallpaper-bootstrap-1496",
+    "title": "인쇄 작업대에 놓인 주홍 롤러",
+    "category": "정물",
+    "style": "사진풍",
+    "alt": "짙은 초록 작업대에 주홍색 잉크 롤러와 푸른 잉크가 묻은 종이가 놓인 정물",
+    "tags": [
+      "정물",
+      "사진풍",
+      "인쇄",
+      "작업대에",
+      "놓인",
+      "주홍",
+      "롤러"
+    ],
+    "date": "2026-12-20",
+    "description": "짙은 초록 작업대에 주홍색 잉크 롤러와 푸른 잉크가 묻은 종이가 놓인 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1496-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1496-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1496-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1496-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1495",
+    "title": "서리 낀 창 옆의 만돌린",
+    "category": "정물",
+    "style": "실사풍",
+    "alt": "서리 낀 창에서 들어온 찬 빛이 푸른 벽 앞 나무 의자 위의 만돌린과 접힌 목도리에 닿는 모습",
+    "tags": [
+      "정물",
+      "실사풍",
+      "서리",
+      "낀",
+      "창",
+      "옆의",
+      "만돌린"
+    ],
+    "date": "2026-12-20",
+    "description": "서리 낀 창에서 들어온 찬 빛이 푸른 벽 앞 나무 의자 위의 만돌린과 접힌 목도리에 닿는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1495-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1495-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1495-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1495-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1494",
     "title": "둥근 찻집 창과 유자 한 접시",
     "category": "정물",
