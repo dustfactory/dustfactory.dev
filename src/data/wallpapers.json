@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1494",
+    "title": "둥근 찻집 창과 유자 한 접시",
+    "category": "정물",
+    "style": "종이공예",
+    "alt": "짙은 남색 종이벽의 둥근 창으로 눈 덮인 지붕 세 채가 보이고, 바로 아래 파란 접시에 유자 단면과 잎이 놓인 모습",
+    "tags": [
+      "정물",
+      "종이공예",
+      "둥근",
+      "찻집",
+      "창과",
+      "유자",
+      "한",
+      "접시"
+    ],
+    "date": "2026-12-20",
+    "description": "짙은 남색 종이벽의 둥근 창으로 눈 덮인 지붕 세 채가 보이고, 바로 아래 파란 접시에 유자 단면과 잎이 놓인 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1494-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1494-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1494-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1494-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1493",
+    "title": "눈 남은 해안 전망대로 내려가는 계단",
+    "category": "풍경",
+    "style": "실사풍",
+    "alt": "눈 덮인 계단과 초록 난간이 구명환을 단 바닷가 전망대로 이어지고, 살구색 새벽빛이 수평선 위에 퍼지는 모습",
+    "tags": [
+      "풍경",
+      "실사풍",
+      "눈",
+      "남은",
+      "해안",
+      "전망대로",
+      "내려가는",
+      "계단"
+    ],
+    "date": "2026-12-20",
+    "description": "눈 덮인 계단과 초록 난간이 구명환을 단 바닷가 전망대로 이어지고, 살구색 새벽빛이 수평선 위에 퍼지는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1493-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1493-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1493-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1493-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1492",
+    "title": "저녁 방파제의 낡은 주황 부표",
+    "category": "정물",
+    "style": "실사풍",
+    "alt": "녹색 잔물결을 등지고 젖은 검은 바위에 놓인 낡은 주황 부표와 감긴 굵은 밧줄",
+    "tags": [
+      "정물",
+      "실사풍",
+      "저녁",
+      "방파제의",
+      "낡은",
+      "주황",
+      "부표"
+    ],
+    "date": "2026-12-20",
+    "description": "녹색 잔물결을 등지고 젖은 검은 바위에 놓인 낡은 주황 부표와 감긴 굵은 밧줄. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1492-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1492-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1492-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1492-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1491",
     "title": "겨울빛 작업대의 붓 네 자루",
     "category": "정물",
