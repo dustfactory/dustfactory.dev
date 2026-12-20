@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1537",
+    "title": "푸른 접시에 담긴 붉은 파프리카",
+    "category": "음식",
+    "style": "포토리얼",
+    "alt": "짙은 청회색 천 위 타원형 푸른 접시에 안과 밖이 드러나게 놓인 붉은 파프리카 반쪽 두 개",
+    "tags": [
+      "음식",
+      "포토리얼",
+      "푸른",
+      "접시에",
+      "담긴",
+      "붉은",
+      "파프리카"
+    ],
+    "date": "2026-12-20",
+    "description": "짙은 청회색 천 위 타원형 푸른 접시에 안과 밖이 드러나게 놓인 붉은 파프리카 반쪽 두 개. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1537-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1537-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1537-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1537-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1536",
+    "title": "상영실로 필름 릴을 나르는 작은 로봇",
+    "category": "게임",
+    "style": "픽셀 아트",
+    "alt": "주황 벽과 열린 상영실 문 앞에서 은빛 필름 릴을 실은 노란 수레를 미는 작은 파란 로봇",
+    "tags": [
+      "게임",
+      "픽셀 아트",
+      "상영실로",
+      "필름",
+      "릴을",
+      "나르는",
+      "작은",
+      "로봇"
+    ],
+    "date": "2026-12-20",
+    "description": "주황 벽과 열린 상영실 문 앞에서 은빛 필름 릴을 실은 노란 수레를 미는 작은 파란 로봇. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1536-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1536-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1536-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1536-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1535",
+    "title": "파란 차양 아래 노란 미모사",
+    "category": "일상",
+    "style": "포토리얼",
+    "alt": "파란 줄무늬 차양 아래 돌계단 위 나무 상자에 노란 미모사 꽃이 모여 있는 아침의 정물",
+    "tags": [
+      "일상",
+      "포토리얼",
+      "파란",
+      "차양",
+      "아래",
+      "노란",
+      "미모사"
+    ],
+    "date": "2026-12-20",
+    "description": "파란 줄무늬 차양 아래 돌계단 위 나무 상자에 노란 미모사 꽃이 모여 있는 아침의 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1535-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1535-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1535-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1535-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1534",
     "title": "아치와 보라색 원이 올라간 종이 시소",
     "category": "추상",
