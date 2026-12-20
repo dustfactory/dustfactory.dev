@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1525",
+    "title": "햇볕에 거꾸로 말리는 민트색 장화",
+    "category": "일상",
+    "style": "포토리얼",
+    "alt": "크림색 벽 앞 나무 받침에 두 짝의 연한 민트색 장화를 거꾸로 꽂아 말리는 햇빛 속 정물",
+    "tags": [
+      "일상",
+      "포토리얼",
+      "햇볕에",
+      "거꾸로",
+      "말리는",
+      "민트색",
+      "장화"
+    ],
+    "date": "2026-12-20",
+    "description": "크림색 벽 앞 나무 받침에 두 짝의 연한 민트색 장화를 거꾸로 꽂아 말리는 햇빛 속 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1525-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1525-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1525-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1525-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1524",
+    "title": "비 오는 정자의 빈 의자와 바둑판",
+    "category": "일상",
+    "style": "과슈 일러스트",
+    "alt": "비 내리는 정자에서 녹색 가림막과 빈 의자 사이에 놓인 나무 바둑판을 그린 과슈풍 장면",
+    "tags": [
+      "일상",
+      "과슈 일러스트",
+      "비",
+      "오는",
+      "정자의",
+      "빈",
+      "의자와",
+      "바둑판"
+    ],
+    "date": "2026-12-20",
+    "description": "비 내리는 정자에서 녹색 가림막과 빈 의자 사이에 놓인 나무 바둑판을 그린 과슈풍 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1524-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1524-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1524-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1524-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1523",
+    "title": "저녁빛이 드는 격납고의 흰 글라이더",
+    "category": "건축",
+    "style": "포토리얼",
+    "alt": "열린 격납고 문으로 들어온 저녁빛과 긴 날개를 양옆으로 펼친 흰 글라이더",
+    "tags": [
+      "건축",
+      "포토리얼",
+      "저녁빛이",
+      "드는",
+      "격납고의",
+      "흰",
+      "글라이더"
+    ],
+    "date": "2026-12-20",
+    "description": "열린 격납고 문으로 들어온 저녁빛과 긴 날개를 양옆으로 펼친 흰 글라이더. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1523-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1523-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1523-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1523-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1522",
     "title": "보랏빛 구름 위의 모자 보관함",
     "category": "게임",
