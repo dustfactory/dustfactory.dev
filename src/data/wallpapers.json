@@ -1,5 +1,141 @@
 [
   {
+    "id": "wallpaper-bootstrap-1516",
+    "title": "눈 덮인 겨울 밭 위의 풍력 터빈",
+    "category": "풍경",
+    "style": "포토리얼",
+    "alt": "분홍빛 지평선 아래, 눈이 남은 고랑 끝에 세 날개의 흰 풍력 터빈이 서 있는 겨울 밭",
+    "tags": [
+      "풍경",
+      "포토리얼",
+      "눈",
+      "덮인",
+      "겨울",
+      "밭",
+      "위의",
+      "풍력",
+      "터빈"
+    ],
+    "date": "2026-12-20",
+    "description": "분홍빛 지평선 아래, 눈이 남은 고랑 끝에 세 날개의 흰 풍력 터빈이 서 있는 겨울 밭. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1516-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1516-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1516-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1516-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1515",
+    "title": "피아노 속에 가지런히 선 펠트 해머",
+    "category": "정물",
+    "style": "포토리얼",
+    "alt": "어둠 속의 가는 세로 현과 낮게 줄지은 아이보리색 피아노 펠트 해머",
+    "tags": [
+      "정물",
+      "포토리얼",
+      "피아노",
+      "속에",
+      "가지런히",
+      "선",
+      "펠트",
+      "해머"
+    ],
+    "date": "2026-12-20",
+    "description": "어둠 속의 가는 세로 현과 낮게 줄지은 아이보리색 피아노 펠트 해머. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1515-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1515-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1515-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1515-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1514",
+    "title": "탁구대 밑으로 공을 주우러 간 오소리",
+    "category": "캐릭터",
+    "style": "애니메이션",
+    "alt": "초록 탁구대 아래에서 주황 탁구공을 향해 앞발을 뻗는 겨자색 바지의 작은 오소리",
+    "tags": [
+      "캐릭터",
+      "애니메이션",
+      "탁구대",
+      "밑으로",
+      "공을",
+      "주우러",
+      "간",
+      "오소리"
+    ],
+    "date": "2026-12-20",
+    "description": "초록 탁구대 아래에서 주황 탁구공을 향해 앞발을 뻗는 겨자색 바지의 작은 오소리. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1514-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1514-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1514-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1514-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1513",
     "title": "연보라 하늘 아래 살구색 옥상 아치",
     "category": "건축",
