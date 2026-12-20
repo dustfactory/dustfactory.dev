@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1540",
+    "title": "파란 배수구 둘레를 도는 단풍잎",
+    "category": "일러스트",
+    "style": "판화",
+    "alt": "보랏빛 돌바닥의 둥근 파란 배수구를 둘러싸고 붉은색, 주황색, 노란색 단풍잎이 나선을 그리는 판화풍 장면",
+    "tags": [
+      "일러스트",
+      "판화",
+      "파란",
+      "배수구",
+      "둘레를",
+      "도는",
+      "단풍잎"
+    ],
+    "date": "2026-12-20",
+    "description": "보랏빛 돌바닥의 둥근 파란 배수구를 둘러싸고 붉은색, 주황색, 노란색 단풍잎이 나선을 그리는 판화풍 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1540-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1540-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1540-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1540-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1539",
+    "title": "아침빛이 비치는 빈 횡단보도",
+    "category": "인물",
+    "style": "포토리얼",
+    "alt": "아침 햇빛이 들어온 주택가 횡단보도 앞에서 접은 노란 우산을 들고 서 있는 겨자색 외투의 인물",
+    "tags": [
+      "인물",
+      "포토리얼",
+      "아침빛이",
+      "비치는",
+      "빈",
+      "횡단보도"
+    ],
+    "date": "2026-12-20",
+    "description": "아침 햇빛이 들어온 주택가 횡단보도 앞에서 접은 노란 우산을 들고 서 있는 겨자색 외투의 인물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1539-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1539-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1539-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1539-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1538",
+    "title": "종이컵 실전화로 이야기하는 달팽이 둘",
+    "category": "캐릭터",
+    "style": "스톱모션 미니어처",
+    "alt": "연보라 배경 앞 뒤집은 화분에 올라 파란 실로 연결한 종이컵으로 이야기하는 분홍 달팽이와 연두 달팽이",
+    "tags": [
+      "캐릭터",
+      "스톱모션 미니어처",
+      "종이컵",
+      "실전화로",
+      "이야기하는",
+      "달팽이",
+      "둘"
+    ],
+    "date": "2026-12-20",
+    "description": "연보라 배경 앞 뒤집은 화분에 올라 파란 실로 연결한 종이컵으로 이야기하는 분홍 달팽이와 연두 달팽이. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1538-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1538-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1538-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1538-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1537",
     "title": "푸른 접시에 담긴 붉은 파프리카",
     "category": "음식",
