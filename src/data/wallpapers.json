@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1510",
+    "title": "서리 내린 전차대의 파란 기관차",
+    "category": "건축",
+    "style": "포토리얼",
+    "alt": "원형 벽돌 전차대 위의 파란 기관차와 서리 내린 선로, 뒤편의 안개 낀 창고",
+    "tags": [
+      "건축",
+      "포토리얼",
+      "서리",
+      "내린",
+      "전차대의",
+      "파란",
+      "기관차"
+    ],
+    "date": "2026-12-20",
+    "description": "원형 벽돌 전차대 위의 파란 기관차와 서리 내린 선로, 뒤편의 안개 낀 창고. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1510-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1510-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1510-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1510-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1509",
+    "title": "겨울 햇살을 집게로 고정하는 천산갑",
+    "category": "캐릭터",
+    "style": "스톱모션 미니어처",
+    "alt": "파란 발판의 펠트 천산갑이 보랏빛 방에서 노란 햇살 리본을 집게로 커튼에 고정하는 장면",
+    "tags": [
+      "캐릭터",
+      "스톱모션 미니어처",
+      "겨울",
+      "햇살을",
+      "집게로",
+      "고정하는",
+      "천산갑"
+    ],
+    "date": "2026-12-20",
+    "description": "파란 발판의 펠트 천산갑이 보랏빛 방에서 노란 햇살 리본을 집게로 커튼에 고정하는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1509-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1509-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1509-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1509-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1508",
+    "title": "녹색 유리잔에 담긴 자두 탄산",
+    "category": "음식",
+    "style": "포토리얼",
+    "alt": "얼음과 자두빛 탄산을 담은 초록 유리잔 옆에 반으로 가른 자두가 놓인 정물",
+    "tags": [
+      "음식",
+      "포토리얼",
+      "녹색",
+      "유리잔에",
+      "담긴",
+      "자두",
+      "탄산"
+    ],
+    "date": "2026-12-20",
+    "description": "얼음과 자두빛 탄산을 담은 초록 유리잔 옆에 반으로 가른 자두가 놓인 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1508-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1508-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1508-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1508-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1507",
     "title": "청록 만에 매어 둔 호박빛 카약",
     "category": "풍경",
