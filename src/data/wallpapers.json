@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1551",
+    "title": "민들레 솜털에 매달린 복숭아빛 편지",
+    "category": "상상",
+    "style": "과슈 일러스트",
+    "alt": "파란 하늘에 민들레 씨앗이 낙하산처럼 펼쳐지고 초록색 끈 아래 복숭아빛 봉투가 들판 위로 떠 있는 그림",
+    "tags": [
+      "상상",
+      "과슈 일러스트",
+      "민들레",
+      "솜털에",
+      "매달린",
+      "복숭아빛",
+      "편지"
+    ],
+    "date": "2026-12-21",
+    "description": "파란 하늘에 민들레 씨앗이 낙하산처럼 펼쳐지고 초록색 끈 아래 복숭아빛 봉투가 들판 위로 떠 있는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1551-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1551-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1551-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1551-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1550",
+    "title": "남색 물을 가르는 붉은 레인 로프",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "짙은 푸른 수영장 물에 붉은 레인 로프와 가운데 흰 고리가 비스듬히 떠 있고 밝은 물결 무늬가 움직이는 사진풍 장면",
+    "tags": [
+      "일상",
+      "사진풍",
+      "남색",
+      "물을",
+      "가르는",
+      "붉은",
+      "레인",
+      "로프"
+    ],
+    "date": "2026-12-21",
+    "description": "짙은 푸른 수영장 물에 붉은 레인 로프와 가운데 흰 고리가 비스듬히 떠 있고 밝은 물결 무늬가 움직이는 사진풍 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1550-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1550-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1550-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1550-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1549",
+    "title": "초승달 모양으로 양말을 꿰매는 개구리",
+    "category": "상상",
+    "style": "클레이",
+    "alt": "오렌지색 스웨터를 입은 연두색 개구리가 보라색 양말을 들고 초승달 모양의 덧댐과 실패를 바라보는 점토풍 장면",
+    "tags": [
+      "상상",
+      "클레이",
+      "초승달",
+      "모양으로",
+      "양말을",
+      "꿰매는",
+      "개구리"
+    ],
+    "date": "2026-12-21",
+    "description": "오렌지색 스웨터를 입은 연두색 개구리가 보라색 양말을 들고 초승달 모양의 덧댐과 실패를 바라보는 점토풍 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1549-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1549-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1549-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1549-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1548",
     "title": "얼음 사이 열린 물길의 큰고니 두 마리",
     "category": "자연",
