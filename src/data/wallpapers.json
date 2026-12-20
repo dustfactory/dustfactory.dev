@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1513",
+    "title": "연보라 하늘 아래 살구색 옥상 아치",
+    "category": "건축",
+    "style": "포토리얼",
+    "alt": "연보라 하늘 아래 살구색 옥상에 선 아치 세 개와 가운데 칸의 짙은 물탱크",
+    "tags": [
+      "건축",
+      "포토리얼",
+      "연보라",
+      "하늘",
+      "아래",
+      "살구색",
+      "옥상",
+      "아치"
+    ],
+    "date": "2026-12-20",
+    "description": "연보라 하늘 아래 살구색 옥상에 선 아치 세 개와 가운데 칸의 짙은 물탱크. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1513-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1513-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1513-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1513-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1512",
+    "title": "갈라진 가지에 남은 호박빛 매미 허물",
+    "category": "자연",
+    "style": "포토리얼",
+    "alt": "짙은 녹색 배경 앞, 갈라진 나뭇가지를 붙든 호박빛 매미 허물을 가까이 표현한 장면",
+    "tags": [
+      "자연",
+      "포토리얼",
+      "갈라진",
+      "가지에",
+      "남은",
+      "호박빛",
+      "매미",
+      "허물"
+    ],
+    "date": "2026-12-20",
+    "description": "짙은 녹색 배경 앞, 갈라진 나뭇가지를 붙든 호박빛 매미 허물을 가까이 표현한 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1512-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1512-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1512-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1512-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1511",
+    "title": "리허설 전 무대에 그린 푸른 원",
+    "category": "일상",
+    "style": "포토리얼",
+    "alt": "어두운 커튼 앞 조명 아래, 주황 작업복 차림의 무대 작업자가 나무 바닥에 옅은 파란 분필 원을 그리는 장면",
+    "tags": [
+      "일상",
+      "포토리얼",
+      "리허설",
+      "전",
+      "무대에",
+      "그린",
+      "푸른",
+      "원"
+    ],
+    "date": "2026-12-20",
+    "description": "어두운 커튼 앞 조명 아래, 주황 작업복 차림의 무대 작업자가 나무 바닥에 옅은 파란 분필 원을 그리는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1511-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1511-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1511-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1511-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1510",
     "title": "서리 내린 전차대의 파란 기관차",
     "category": "건축",
