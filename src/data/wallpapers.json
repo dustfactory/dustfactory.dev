@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1563",
+    "title": "청록색 줄넘기를 감아 놓는 나무 기린",
+    "category": "상상",
+    "style": "스톱모션 일러스트",
+    "alt": "연보라색 체육관에서 노란 나무 기린이 목을 낮춰 둥글게 감긴 청록색 줄넘기를 내려다보는 장면",
+    "tags": [
+      "상상",
+      "스톱모션 일러스트",
+      "청록색",
+      "줄넘기를",
+      "감아",
+      "놓는",
+      "나무",
+      "기린"
+    ],
+    "date": "2026-12-21",
+    "description": "연보라색 체육관에서 노란 나무 기린이 목을 낮춰 둥글게 감긴 청록색 줄넘기를 내려다보는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1563-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1563-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1563-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1563-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1562",
+    "title": "붉은 담요 위 닳은 가죽 안장",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "짙은 남색 판자 벽 앞 나무 받침에 붉은 모직 담요와 갈색 가죽 말안장이 놓이고 은빛 등자가 늘어진 모습",
+    "tags": [
+      "일상",
+      "사진풍",
+      "붉은",
+      "담요",
+      "위",
+      "닳은",
+      "가죽",
+      "안장"
+    ],
+    "date": "2026-12-21",
+    "description": "짙은 남색 판자 벽 앞 나무 받침에 붉은 모직 담요와 갈색 가죽 말안장이 놓이고 은빛 등자가 늘어진 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1562-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1562-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1562-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1562-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1561",
+    "title": "차밭을 건너는 등나무 바구니 케이블카",
+    "category": "상상",
+    "style": "과슈 일러스트",
+    "alt": "안개 낀 초록 차밭 위로 노란 창 두 칸과 굽은 금속 고리가 달린 둥근 바구니 케이블카가 떠 있는 그림",
+    "tags": [
+      "상상",
+      "과슈 일러스트",
+      "차밭을",
+      "건너는",
+      "등나무",
+      "바구니",
+      "케이블카"
+    ],
+    "date": "2026-12-21",
+    "description": "안개 낀 초록 차밭 위로 노란 창 두 칸과 굽은 금속 고리가 달린 둥근 바구니 케이블카가 떠 있는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1561-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1561-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1561-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1561-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1560",
     "title": "코발트색 접시에 포개 놓은 줄무늬 비트",
     "category": "음식",
