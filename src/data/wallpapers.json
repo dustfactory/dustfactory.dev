@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1522",
+    "title": "보랏빛 구름 위의 모자 보관함",
+    "category": "게임",
+    "style": "픽셀 아트",
+    "alt": "보랏빛 구름 위에 뜬 나무 발판과 두 모자, 청록 보관함, 오른쪽으로 뻗은 초록 바람자루를 그린 픽셀 장면",
+    "tags": [
+      "게임",
+      "픽셀 아트",
+      "보랏빛",
+      "구름",
+      "위의",
+      "모자",
+      "보관함"
+    ],
+    "date": "2026-12-20",
+    "description": "보랏빛 구름 위에 뜬 나무 발판과 두 모자, 청록 보관함, 오른쪽으로 뻗은 초록 바람자루를 그린 픽셀 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1522-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1522-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1522-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1522-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1521",
+    "title": "민트색 쟁반에 놓인 나비 파스타",
+    "category": "음식",
+    "style": "포토리얼",
+    "alt": "옅은 민트색 쟁반 위에 노란 나비 모양 파스타와 작은 반죽 조각을 곡선으로 놓은 정물",
+    "tags": [
+      "음식",
+      "포토리얼",
+      "민트색",
+      "쟁반에",
+      "놓인",
+      "나비",
+      "파스타"
+    ],
+    "date": "2026-12-20",
+    "description": "옅은 민트색 쟁반 위에 노란 나비 모양 파스타와 작은 반죽 조각을 곡선으로 놓은 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1521-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1521-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1521-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1521-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1520",
+    "title": "안개 낀 자작나무에 붙은 작은 딱따구리",
+    "category": "자연",
+    "style": "포토리얼",
+    "alt": "눈이 남은 회백색 자작나무 숲에서 가까운 줄기 오른편에 붙은 작은 흑백 딱따구리",
+    "tags": [
+      "자연",
+      "포토리얼",
+      "안개",
+      "낀",
+      "자작나무에",
+      "붙은",
+      "작은",
+      "딱따구리"
+    ],
+    "date": "2026-12-20",
+    "description": "눈이 남은 회백색 자작나무 숲에서 가까운 줄기 오른편에 붙은 작은 흑백 딱따구리. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1520-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1520-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1520-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1520-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1519",
     "title": "나무 막대에 걸어 식히는 밀랍 초",
     "category": "정물",
