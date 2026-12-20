@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1566",
+    "title": "달에서 청록 유리구슬을 미는 노란 로봇",
+    "category": "상상",
+    "style": "판화 일러스트",
+    "alt": "짙은 자주색 달 풍경에서 노란 바퀴 로봇이 낮은 삽을 대고 청록색 유리구슬을 밀고 있는 그림",
+    "tags": [
+      "상상",
+      "판화 일러스트",
+      "달에서",
+      "청록",
+      "유리구슬을",
+      "미는",
+      "노란",
+      "로봇"
+    ],
+    "date": "2026-12-21",
+    "description": "짙은 자주색 달 풍경에서 노란 바퀴 로봇이 낮은 삽을 대고 청록색 유리구슬을 밀고 있는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1566-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1566-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1566-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1566-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1565",
+    "title": "청록 타일 벽에 걸린 아이보리 공중전화",
+    "category": "도시",
+    "style": "사진풍",
+    "alt": "청록색 타일 벽의 아이보리 공중전화와 어두운 수화기, 위의 반원 금속 차양과 아래 작은 선반",
+    "tags": [
+      "도시",
+      "사진풍",
+      "청록",
+      "타일",
+      "벽에",
+      "걸린",
+      "아이보리",
+      "공중전화"
+    ],
+    "date": "2026-12-21",
+    "description": "청록색 타일 벽의 아이보리 공중전화와 어두운 수화기, 위의 반원 금속 차양과 아래 작은 선반. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1565-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1565-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1565-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1565-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1564",
+    "title": "말린 연잎에 모인 작은 빗방울",
+    "category": "자연",
+    "style": "사진풍",
+    "alt": "청회색 연못 위 그릇처럼 펼쳐진 마른 연잎의 황갈색 잎맥과 가장자리 가까이 모인 투명한 빗방울",
+    "tags": [
+      "자연",
+      "사진풍",
+      "말린",
+      "연잎에",
+      "모인",
+      "작은",
+      "빗방울"
+    ],
+    "date": "2026-12-21",
+    "description": "청회색 연못 위 그릇처럼 펼쳐진 마른 연잎의 황갈색 잎맥과 가장자리 가까이 모인 투명한 빗방울. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1564-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1564-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1564-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1564-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1563",
     "title": "청록색 줄넘기를 감아 놓는 나무 기린",
     "category": "상상",
