@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1528",
+    "title": "붉은 언덕에서 쉬는 작은 흰 토끼",
+    "category": "일러스트",
+    "style": "리소그래프",
+    "alt": "종이빛 하늘 아래 붉은 능선 위 작은 흰 토끼와 황토색 깃발을 놓은 판화풍 풍경",
+    "tags": [
+      "일러스트",
+      "리소그래프",
+      "붉은",
+      "언덕에서",
+      "쉬는",
+      "작은",
+      "흰",
+      "토끼"
+    ],
+    "date": "2026-12-20",
+    "description": "종이빛 하늘 아래 붉은 능선 위 작은 흰 토끼와 황토색 깃발을 놓은 판화풍 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1528-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1528-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1528-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1528-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1527",
+    "title": "푸른 유리 옆의 타원형 황동 초인종",
+    "category": "일상",
+    "style": "포토리얼",
+    "alt": "남색 문틀에 붙은 타원형 황동 초인종과 푸른 골 유리를 통과해 번지는 주황빛",
+    "tags": [
+      "일상",
+      "포토리얼",
+      "푸른",
+      "유리",
+      "옆의",
+      "타원형",
+      "황동",
+      "초인종"
+    ],
+    "date": "2026-12-20",
+    "description": "남색 문틀에 붙은 타원형 황동 초인종과 푸른 골 유리를 통과해 번지는 주황빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1527-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1527-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1527-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1527-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1526",
+    "title": "분홍 타일을 들어 올리는 카멜레온",
+    "category": "캐릭터",
+    "style": "스톱모션 미니어처",
+    "alt": "파란 발판 위 연두색 카멜레온이 청록 벽 앞에서 빈 칸을 향해 분홍빛 정사각 타일을 들어 올리는 장면",
+    "tags": [
+      "캐릭터",
+      "스톱모션 미니어처",
+      "분홍",
+      "타일을",
+      "들어",
+      "올리는",
+      "카멜레온"
+    ],
+    "date": "2026-12-20",
+    "description": "파란 발판 위 연두색 카멜레온이 청록 벽 앞에서 빈 칸을 향해 분홍빛 정사각 타일을 들어 올리는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1526-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1526-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1526-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1526-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1525",
     "title": "햇볕에 거꾸로 말리는 민트색 장화",
     "category": "일상",
