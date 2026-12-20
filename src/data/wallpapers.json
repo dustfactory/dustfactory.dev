@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1554",
+    "title": "김이 오르는 석회 온천의 얕은 물턱",
+    "category": "자연",
+    "style": "사진풍",
+    "alt": "물안개와 낮은 숲을 배경으로 흰 석회 물턱을 넘은 맑은 청록색 물이 아래 온천 웅덩이로 흐르는 장면",
+    "tags": [
+      "자연",
+      "사진풍",
+      "김이",
+      "오르는",
+      "석회",
+      "온천의",
+      "얕은",
+      "물턱"
+    ],
+    "date": "2026-12-21",
+    "description": "물안개와 낮은 숲을 배경으로 흰 석회 물턱을 넘은 맑은 청록색 물이 아래 온천 웅덩이로 흐르는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1554-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1554-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1554-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1554-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1553",
+    "title": "비눗방울 아래 초록 고리를 든 모래쥐",
+    "category": "상상",
+    "style": "색연필 일러스트",
+    "alt": "붉은 종이 바탕에서 연두 앞치마를 입은 작은 모래쥐가 초록 고리를 들고 그 위 투명한 비눗방울을 올려다보는 그림",
+    "tags": [
+      "상상",
+      "색연필 일러스트",
+      "비눗방울",
+      "아래",
+      "초록",
+      "고리를",
+      "든",
+      "모래쥐"
+    ],
+    "date": "2026-12-21",
+    "description": "붉은 종이 바탕에서 연두 앞치마를 입은 작은 모래쥐가 초록 고리를 들고 그 위 투명한 비눗방울을 올려다보는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1553-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1553-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1553-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1553-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1552",
+    "title": "현관에서 자주색 우산을 접는 사람",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "노란 불빛이 번진 콘크리트 현관에서 회색 코트를 입은 사람이 자주색 우산을 접는 사진풍 장면",
+    "tags": [
+      "일상",
+      "사진풍",
+      "현관에서",
+      "자주색",
+      "우산을",
+      "접는",
+      "사람"
+    ],
+    "date": "2026-12-21",
+    "description": "노란 불빛이 번진 콘크리트 현관에서 회색 코트를 입은 사람이 자주색 우산을 접는 사진풍 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1552-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1552-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1552-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1552-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1551",
     "title": "민들레 솜털에 매달린 복숭아빛 편지",
     "category": "상상",
