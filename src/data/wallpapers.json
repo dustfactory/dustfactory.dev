@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1531",
+    "title": "겨울 개울의 돌다리를 건너는 양 세 마리",
+    "category": "풍경",
+    "style": "포토리얼",
+    "alt": "겨울 저녁 개울 위 낮은 아치형 돌다리를 건너는 양 세 마리와 뒤따르는 갈색 외투의 인물",
+    "tags": [
+      "풍경",
+      "포토리얼",
+      "겨울",
+      "개울의",
+      "돌다리를",
+      "건너는",
+      "양",
+      "세",
+      "마리"
+    ],
+    "date": "2026-12-20",
+    "description": "겨울 저녁 개울 위 낮은 아치형 돌다리를 건너는 양 세 마리와 뒤따르는 갈색 외투의 인물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1531-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1531-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1531-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1531-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1530",
+    "title": "아이스크림에 부채질하는 작은 테이퍼",
+    "category": "캐릭터",
+    "style": "종이 콜라주",
+    "alt": "노란 배경 앞 작은 살구색 테이퍼가 콘에 담긴 큰 연두색 아이스크림에 붉은 부채질을 하는 종이 콜라주",
+    "tags": [
+      "캐릭터",
+      "종이 콜라주",
+      "아이스크림에",
+      "부채질하는",
+      "작은",
+      "테이퍼"
+    ],
+    "date": "2026-12-20",
+    "description": "노란 배경 앞 작은 살구색 테이퍼가 콘에 담긴 큰 연두색 아이스크림에 붉은 부채질을 하는 종이 콜라주. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1530-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1530-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1530-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1530-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1529",
+    "title": "초승달이 뜬 빈 스케이트장",
+    "category": "풍경",
+    "style": "포토리얼",
+    "alt": "푸른 저녁 하늘의 초승달 아래, 가로등이 빈 콘크리트 스케이트장의 굽은 경사면을 비추는 풍경",
+    "tags": [
+      "풍경",
+      "포토리얼",
+      "초승달이",
+      "뜬",
+      "빈",
+      "스케이트장"
+    ],
+    "date": "2026-12-20",
+    "description": "푸른 저녁 하늘의 초승달 아래, 가로등이 빈 콘크리트 스케이트장의 굽은 경사면을 비추는 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1529-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1529-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1529-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1529-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1528",
     "title": "붉은 언덕에서 쉬는 작은 흰 토끼",
     "category": "일러스트",
