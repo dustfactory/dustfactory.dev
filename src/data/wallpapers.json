@@ -1,5 +1,95 @@
 [
   {
+    "id": "wallpaper-bootstrap-1545",
+    "title": "아이보리 종이에 놓인 마들렌 네 개",
+    "category": "음식",
+    "style": "사진풍",
+    "alt": "아이보리 구움 종이 위 황금빛 조개 모양 마들렌 네 개와 가운데 갈라진 빵의 밝은 속결",
+    "tags": [
+      "음식",
+      "사진풍",
+      "아이보리",
+      "종이에",
+      "놓인",
+      "마들렌",
+      "네",
+      "개"
+    ],
+    "date": "2026-12-21",
+    "description": "아이보리 구움 종이 위 황금빛 조개 모양 마들렌 네 개와 가운데 갈라진 빵의 밝은 속결. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1545-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1545-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1545-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1545-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1544",
+    "title": "주황 화분에 자라난 하얀 종이 계단",
+    "category": "상상",
+    "style": "종이 콜라주",
+    "alt": "푸른 배경 앞 주황 화분에서 하얀 종이 계단이 올라오고 그 위로 초록 잎 한 장이 휘어진 종이 콜라주",
+    "tags": [
+      "상상",
+      "종이 콜라주",
+      "주황",
+      "화분에",
+      "자라난",
+      "하얀",
+      "종이",
+      "계단"
+    ],
+    "date": "2026-12-21",
+    "description": "푸른 배경 앞 주황 화분에서 하얀 종이 계단이 올라오고 그 위로 초록 잎 한 장이 휘어진 종이 콜라주. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1544-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1544-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1544-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1544-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1543",
     "title": "금속 채반에 담긴 물기 어린 체리",
     "category": "음식",
