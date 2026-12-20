@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1560",
+    "title": "코발트색 접시에 포개 놓은 줄무늬 비트",
+    "category": "음식",
+    "style": "사진풍",
+    "alt": "코발트색 도자기 접시에 붉은색과 아이보리가 번갈아 나타나는 비트 조각 세 장과 옆의 물방울이 놓인 사진풍 정물",
+    "tags": [
+      "음식",
+      "사진풍",
+      "코발트색",
+      "접시에",
+      "포개",
+      "놓은",
+      "줄무늬",
+      "비트"
+    ],
+    "date": "2026-12-21",
+    "description": "코발트색 도자기 접시에 붉은색과 아이보리가 번갈아 나타나는 비트 조각 세 장과 옆의 물방울이 놓인 사진풍 정물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1560-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1560-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1560-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1560-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1559",
+    "title": "개울 위 퍼즐 다리를 맞추는 비버",
+    "category": "상상",
+    "style": "종이 콜라주",
+    "alt": "보라 하늘 아래 하늘색 스카프를 맨 비버가 개울을 가로지르는 파란 퍼즐 다리에 마지막 노란 조각을 밀어 넣는 종이 일러스트",
+    "tags": [
+      "상상",
+      "종이 콜라주",
+      "개울",
+      "위",
+      "퍼즐",
+      "다리를",
+      "맞추는",
+      "비버"
+    ],
+    "date": "2026-12-21",
+    "description": "보라 하늘 아래 하늘색 스카프를 맨 비버가 개울을 가로지르는 파란 퍼즐 다리에 마지막 노란 조각을 밀어 넣는 종이 일러스트. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1559-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1559-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1559-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1559-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1558",
+    "title": "녹청빛 배수관 끝에 서리 내린 거미줄",
+    "category": "건축",
+    "style": "사진풍",
+    "alt": "오래된 붉은 벽돌벽의 녹청빛 구리 배수관이 아래에서 꺾이고 타원형 입구에 서리 내린 거미줄이 걸린 모습",
+    "tags": [
+      "건축",
+      "사진풍",
+      "녹청빛",
+      "배수관",
+      "끝에",
+      "서리",
+      "내린",
+      "거미줄"
+    ],
+    "date": "2026-12-21",
+    "description": "오래된 붉은 벽돌벽의 녹청빛 구리 배수관이 아래에서 꺾이고 타원형 입구에 서리 내린 거미줄이 걸린 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1558-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1558-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1558-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1558-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1557",
     "title": "브로콜리 언덕 위 작은 기상 관측소",
     "category": "상상",
