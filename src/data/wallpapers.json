@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1519",
+    "title": "나무 막대에 걸어 식히는 밀랍 초",
+    "category": "정물",
+    "style": "포토리얼",
+    "alt": "어두운 벽 앞 나무 막대에 매달린 불을 붙이지 않은 노란 밀랍 초 다섯 자루와 그 아래 금속 받침",
+    "tags": [
+      "정물",
+      "포토리얼",
+      "나무",
+      "막대에",
+      "걸어",
+      "식히는",
+      "밀랍",
+      "초"
+    ],
+    "date": "2026-12-20",
+    "description": "어두운 벽 앞 나무 막대에 매달린 불을 붙이지 않은 노란 밀랍 초 다섯 자루와 그 아래 금속 받침. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1519-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1519-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1519-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1519-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1518",
+    "title": "정원 담장으로 노란 등을 굴리는 아르마딜로",
+    "category": "캐릭터",
+    "style": "종이 콜라주",
+    "alt": "파란 하늘과 주황 바닥 사이, 보라 아르마딜로가 청록 담장 쪽으로 둥근 노란 등을 굴리는 종이 콜라주",
+    "tags": [
+      "캐릭터",
+      "종이 콜라주",
+      "정원",
+      "담장으로",
+      "노란",
+      "등을",
+      "굴리는",
+      "아르마딜로"
+    ],
+    "date": "2026-12-20",
+    "description": "파란 하늘과 주황 바닥 사이, 보라 아르마딜로가 청록 담장 쪽으로 둥근 노란 등을 굴리는 종이 콜라주. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1518-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1518-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1518-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1518-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1517",
+    "title": "노란 창빛에 들어 올린 청록 유리",
+    "category": "인물",
+    "style": "포토리얼",
+    "alt": "색유리 공방의 노란 창가에 앉아 청록색 유리를 들어 올려 살피는 가상의 인물",
+    "tags": [
+      "인물",
+      "포토리얼",
+      "노란",
+      "창빛에",
+      "들어",
+      "올린",
+      "청록",
+      "유리"
+    ],
+    "date": "2026-12-20",
+    "description": "색유리 공방의 노란 창가에 앉아 청록색 유리를 들어 올려 살피는 가상의 인물. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1517-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1517-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1517-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1517-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1516",
     "title": "눈 덮인 겨울 밭 위의 풍력 터빈",
     "category": "풍경",
