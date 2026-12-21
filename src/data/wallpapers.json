@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1615",
+    "title": "세 가지 물감을 든 종이 아홀로틀",
+    "category": "작은 이야기",
+    "style": "종이 공예",
+    "alt": "연노랑 종이 위 파란 타원 받침에 서서 보라색과 청록색, 주황색 물감 팔레트를 든 복숭앗빛 종이 아홀로틀",
+    "tags": [
+      "작은 이야기",
+      "종이 공예",
+      "세",
+      "가지",
+      "물감을",
+      "든",
+      "종이",
+      "아홀로틀"
+    ],
+    "date": "2026-12-22",
+    "description": "연노랑 종이 위 파란 타원 받침에 서서 보라색과 청록색, 주황색 물감 팔레트를 든 복숭앗빛 종이 아홀로틀. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1615-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1615-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1615-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1615-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1614",
+    "title": "비에 젖은 빈 관중석의 주황 깃발",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "빗방울이 남은 남색 관중석의 등받이에 글자 없는 주황색 삼각 천 깃발이 걸린 장면",
+    "tags": [
+      "일상",
+      "사진풍",
+      "비에",
+      "젖은",
+      "빈",
+      "관중석의",
+      "주황",
+      "깃발"
+    ],
+    "date": "2026-12-22",
+    "description": "빗방울이 남은 남색 관중석의 등받이에 글자 없는 주황색 삼각 천 깃발이 걸린 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1614-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1614-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1614-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1614-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1613",
+    "title": "노란 감개에 초록 호스를 감는 땅돼지",
+    "category": "작은 이야기",
+    "style": "파스텔",
+    "alt": "짙은 남색 바탕 위에 갈색 땅돼지가 앉아 노란 감개에 감긴 초록 정원 호스의 손잡이를 돌리는 그림",
+    "tags": [
+      "작은 이야기",
+      "파스텔",
+      "노란",
+      "감개에",
+      "초록",
+      "호스를",
+      "감는",
+      "땅돼지"
+    ],
+    "date": "2026-12-22",
+    "description": "짙은 남색 바탕 위에 갈색 땅돼지가 앉아 노란 감개에 감긴 초록 정원 호스의 손잡이를 돌리는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1613-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1613-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1613-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1613-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1612",
     "title": "푸른 금속 창턱에 누운 마른 수국",
     "category": "식물",
