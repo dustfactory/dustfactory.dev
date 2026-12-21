@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1630",
+    "title": "우박이 지나간 청록 코트의 농구공",
+    "category": "사물",
+    "style": "실사풍",
+    "alt": "우박 알갱이가 남은 젖은 청록색 코트에서 주황색 농구공과 물에 비친 모습이 흰 원호를 사이에 두고 있는 장면",
+    "tags": [
+      "사물",
+      "실사풍",
+      "우박이",
+      "지나간",
+      "청록",
+      "코트의",
+      "농구공"
+    ],
+    "date": "2026-12-22",
+    "description": "우박 알갱이가 남은 젖은 청록색 코트에서 주황색 농구공과 물에 비친 모습이 흰 원호를 사이에 두고 있는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1630-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1630-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1630-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1630-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1629",
+    "title": "산호색 풍선을 이끄는 노란 나방",
+    "category": "캐릭터",
+    "style": "색연필",
+    "alt": "짙은 보랏빛 종이 위 작은 노란 나방과 산호색 풍선이 가느다란 실로 이어진 장면",
+    "tags": [
+      "캐릭터",
+      "색연필",
+      "산호색",
+      "풍선을",
+      "이끄는",
+      "노란",
+      "나방"
+    ],
+    "date": "2026-12-22",
+    "description": "짙은 보랏빛 종이 위 작은 노란 나방과 산호색 풍선이 가느다란 실로 이어진 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1629-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1629-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1629-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1629-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1628",
+    "title": "젖은 석판 위 호두 껍데기와 초록 잎",
+    "category": "자연",
+    "style": "실사풍",
+    "alt": "짙은 석판 위 뒤집힌 갈색 호두 껍데기 옆으로 고리 모양 초록 줄기와 세 갈래 잎이 놓인 장면",
+    "tags": [
+      "자연",
+      "실사풍",
+      "젖은",
+      "석판",
+      "위",
+      "호두",
+      "껍데기와",
+      "초록",
+      "잎"
+    ],
+    "date": "2026-12-22",
+    "description": "짙은 석판 위 뒤집힌 갈색 호두 껍데기 옆으로 고리 모양 초록 줄기와 세 갈래 잎이 놓인 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1628-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1628-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1628-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1628-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1627",
     "title": "파란 유리구슬을 감싼 자수 도마뱀",
     "category": "캐릭터",
