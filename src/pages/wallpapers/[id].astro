@@ -10,6 +10,18 @@ import '../../styles/gallery.css';
 export function getStaticPaths() { return walls.map(w => ({ params: { id: w.id }, props: { w } })); }
 const { w } = Astro.props as { w: Wall };
 const notes = (editorial.wallpapers as Record<string, Array<{ label: string; text: string }>> )[w.id];
+if (isAppUi(w)) {
+  const norm = (value: string) => value.trim().replace(/\s+/g, ' ');
+  const draft = /^(TODO|TBD|placeholder|임시|작성\s*예정)/i;
+  if (!Array.isArray(notes) || notes.length < 2 || notes.some(n =>
+      !n || typeof n.label !== 'string' || typeof n.text !== 'string' ||
+      norm(n.label).length < 4 || norm(n.text).length < 60 ||
+      draft.test(norm(n.label)) || draft.test(norm(n.text))) ||
+      new Set(notes.map(n => norm(n.label).toLowerCase())).size !== notes.length ||
+      new Set(notes.map(n => norm(n.text).toLowerCase())).size !== notes.length) {
+    throw new Error(`${w.id}: two complete, distinct App UI editorial sections required`);
+  }
+}
 const site = 'https://dustfactory.dev';
 const g = groupOf(w);
 const name = isAppUi(w) ? appUiName(w) : displayTitle(w);
