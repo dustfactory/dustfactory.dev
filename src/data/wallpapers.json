@@ -1,5 +1,94 @@
 [
   {
+    "id": "wallpaper-bootstrap-1609",
+    "title": "얼음에서 연초록빛이 피어나는 작은 냉동고",
+    "category": "작은 이야기",
+    "style": "수채화",
+    "alt": "복숭앗빛 종이 바탕에 작은 연보라색 냉동고의 문이 열리고 얼음 트레이에서 연초록 띠가 솟아오르는 그림",
+    "tags": [
+      "작은 이야기",
+      "수채화",
+      "얼음에서",
+      "연초록빛이",
+      "피어나는",
+      "작은",
+      "냉동고"
+    ],
+    "date": "2026-12-21",
+    "description": "복숭앗빛 종이 바탕에 작은 연보라색 냉동고의 문이 열리고 얼음 트레이에서 연초록 띠가 솟아오르는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1609-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1609-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1609-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1609-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1608",
+    "title": "청록 철문에 날개를 펼친 주홍무늬 나비",
+    "category": "동물",
+    "style": "사진풍",
+    "alt": "청록색의 거친 철문에 검은 날개에 주홍 띠와 흰 점이 있는 나비가 날개를 펼친 장면",
+    "tags": [
+      "동물",
+      "사진풍",
+      "청록",
+      "철문에",
+      "날개를",
+      "펼친",
+      "주홍무늬",
+      "나비"
+    ],
+    "date": "2026-12-21",
+    "description": "청록색의 거친 철문에 검은 날개에 주홍 띠와 흰 점이 있는 나비가 날개를 펼친 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1608-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1608-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1608-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1608-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1607",
     "title": "남색 블라인드 끈을 잡은 분홍 지렁이",
     "category": "작은 이야기",
