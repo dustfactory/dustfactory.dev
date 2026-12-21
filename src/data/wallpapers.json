@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1627",
+    "title": "파란 유리구슬을 감싼 자수 도마뱀",
+    "category": "캐릭터",
+    "style": "자수 공예",
+    "alt": "말린 장밋빛 펠트 위에서 연두색 자수 도마뱀이 반투명 파란 구슬 주위로 꼬리를 감고 아래에는 크림색 실 점이 이어지는 장면",
+    "tags": [
+      "캐릭터",
+      "자수 공예",
+      "파란",
+      "유리구슬을",
+      "감싼",
+      "자수",
+      "도마뱀"
+    ],
+    "date": "2026-12-22",
+    "description": "말린 장밋빛 펠트 위에서 연두색 자수 도마뱀이 반투명 파란 구슬 주위로 꼬리를 감고 아래에는 크림색 실 점이 이어지는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1627-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1627-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1627-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1627-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1626",
+    "title": "남청색 선실의 황동 원형창",
+    "category": "사물",
+    "style": "실사풍",
+    "alt": "짙은 남청색 선실 벽의 황동 원형창 너머로 금빛 물결이 보이고 아래쪽에는 해진 밧줄이 들어와 있는 장면",
+    "tags": [
+      "사물",
+      "실사풍",
+      "남청색",
+      "선실의",
+      "황동",
+      "원형창"
+    ],
+    "date": "2026-12-22",
+    "description": "짙은 남청색 선실 벽의 황동 원형창 너머로 금빛 물결이 보이고 아래쪽에는 해진 밧줄이 들어와 있는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1626-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1626-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1626-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1626-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1625",
+    "title": "연보라 각도기를 받친 종이 코뿔소",
+    "category": "캐릭터",
+    "style": "종이 공예",
+    "alt": "노란 바탕 위 청록색 종이 코뿔소가 뿔 끝으로 투명한 연보라 각도기를 받치고 있는 장면",
+    "tags": [
+      "캐릭터",
+      "종이 공예",
+      "연보라",
+      "각도기를",
+      "받친",
+      "종이",
+      "코뿔소"
+    ],
+    "date": "2026-12-22",
+    "description": "노란 바탕 위 청록색 종이 코뿔소가 뿔 끝으로 투명한 연보라 각도기를 받치고 있는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1625-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1625-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1625-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1625-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1624",
     "title": "갈색 포장지 위 남색 리본을 매는 손",
     "category": "일상",
