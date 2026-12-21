@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1592",
+    "title": "돌바닥 옹기 위에 놓인 대나무 국자",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "햇빛 드는 회색 돌바닥 위의 짙은 갈색 옹기와 둥근 뚜껑에 비스듬히 놓인 대나무 국자",
+    "tags": [
+      "일상",
+      "사진풍",
+      "돌바닥",
+      "옹기",
+      "위에",
+      "놓인",
+      "대나무",
+      "국자"
+    ],
+    "date": "2026-12-21",
+    "description": "햇빛 드는 회색 돌바닥 위의 짙은 갈색 옹기와 둥근 뚜껑에 비스듬히 놓인 대나무 국자. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1592-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1592-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1592-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1592-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1591",
+    "title": "호박빛 모래시계를 미는 펠트 뿔닭",
+    "category": "캐릭터",
+    "style": "스톱모션 미니어처",
+    "alt": "연보라색 바닥 위 점박이 펠트 뿔닭이 한쪽 주황 발로 호박빛 유리 모래시계 받침을 미는 장면",
+    "tags": [
+      "캐릭터",
+      "스톱모션 미니어처",
+      "호박빛",
+      "모래시계를",
+      "미는",
+      "펠트",
+      "뿔닭"
+    ],
+    "date": "2026-12-21",
+    "description": "연보라색 바닥 위 점박이 펠트 뿔닭이 한쪽 주황 발로 호박빛 유리 모래시계 받침을 미는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1591-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1591-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1591-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1591-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1590",
+    "title": "오전 햇빛 속 은빛 도구에 말린 버터",
+    "category": "음식",
+    "style": "사진풍",
+    "alt": "크림색 접시 위에 놓인 네모난 버터와 은색 도구에 둥글게 말린 버터 한 겹",
+    "tags": [
+      "음식",
+      "사진풍",
+      "오전",
+      "햇빛",
+      "속",
+      "은빛",
+      "도구에",
+      "말린",
+      "버터"
+    ],
+    "date": "2026-12-21",
+    "description": "크림색 접시 위에 놓인 네모난 버터와 은색 도구에 둥글게 말린 버터 한 겹. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1590-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1590-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1590-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1590-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1589",
     "title": "파란 접시 아래 크림색 음표를 드는 종이 개구리",
     "category": "캐릭터",
