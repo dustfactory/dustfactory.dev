@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1612",
+    "title": "푸른 금속 창턱에 누운 마른 수국",
+    "category": "식물",
+    "style": "사진풍",
+    "alt": "푸른빛 금속 창턱에 마른 수국이 누워 있고 크림색 꽃잎의 푸른 가장자리와 굽은 갈색 줄기가 보이는 장면",
+    "tags": [
+      "식물",
+      "사진풍",
+      "푸른",
+      "금속",
+      "창턱에",
+      "누운",
+      "마른",
+      "수국"
+    ],
+    "date": "2026-12-22",
+    "description": "푸른빛 금속 창턱에 마른 수국이 누워 있고 크림색 꽃잎의 푸른 가장자리와 굽은 갈색 줄기가 보이는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1612-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1612-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1612-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1612-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1611",
+    "title": "푸른 판 위 수평계를 보는 점토 두더지",
+    "category": "캐릭터",
+    "style": "클레이 애니메이션",
+    "alt": "산호색 바탕 앞 빨간 앞치마를 입은 연녹색 점토 두더지가 푸른 판 위 노란 수평계를 보는 장면",
+    "tags": [
+      "캐릭터",
+      "클레이 애니메이션",
+      "푸른",
+      "판",
+      "위",
+      "수평계를",
+      "보는",
+      "점토",
+      "두더지"
+    ],
+    "date": "2026-12-22",
+    "description": "산호색 바탕 앞 빨간 앞치마를 입은 연녹색 점토 두더지가 푸른 판 위 노란 수평계를 보는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1611-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1611-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1611-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1611-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1610",
+    "title": "진눈깨비 내리는 붉은 채석장 호수",
+    "category": "풍경",
+    "style": "사진풍",
+    "alt": "붉은빛과 잿빛 돌층이 드러난 채석장 아래 청록색 호수로 진눈깨비가 내리고 물결에 바위 색이 비치는 풍경",
+    "tags": [
+      "풍경",
+      "사진풍",
+      "진눈깨비",
+      "내리는",
+      "붉은",
+      "채석장",
+      "호수"
+    ],
+    "date": "2026-12-21",
+    "description": "붉은빛과 잿빛 돌층이 드러난 채석장 아래 청록색 호수로 진눈깨비가 내리고 물결에 바위 색이 비치는 풍경. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1610-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1610-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1610-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1610-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1609",
     "title": "얼음에서 연초록빛이 피어나는 작은 냉동고",
     "category": "작은 이야기",
