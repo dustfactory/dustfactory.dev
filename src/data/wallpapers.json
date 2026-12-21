@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1598",
+    "title": "유리 블록 창 아래로 빛이 내린 계단",
+    "category": "건축",
+    "style": "사진풍",
+    "alt": "물결 모양 빛을 벽에 비추는 초록빛 유리 블록 창과 그 아래 어두운 테라조 계단",
+    "tags": [
+      "건축",
+      "사진풍",
+      "유리",
+      "블록",
+      "창",
+      "아래로",
+      "빛이",
+      "내린",
+      "계단"
+    ],
+    "date": "2026-12-21",
+    "description": "물결 모양 빛을 벽에 비추는 초록빛 유리 블록 창과 그 아래 어두운 테라조 계단. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1598-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1598-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1598-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1598-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1597",
+    "title": "각설탕 승강기를 올리는 픽셀 라쿤",
+    "category": "게임",
+    "style": "픽셀 아트",
+    "alt": "짙은 보라색 바탕 위 주황 모자를 쓴 라쿤이 레버를 잡고 연두색 승강기에 각설탕을 올리는 픽셀 그림",
+    "tags": [
+      "게임",
+      "픽셀 아트",
+      "각설탕",
+      "승강기를",
+      "올리는",
+      "픽셀",
+      "라쿤"
+    ],
+    "date": "2026-12-21",
+    "description": "짙은 보라색 바탕 위 주황 모자를 쓴 라쿤이 레버를 잡고 연두색 승강기에 각설탕을 올리는 픽셀 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1597-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1597-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1597-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1597-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1596",
+    "title": "녹색 타일 위 적갈색 구두와 구둣주걱",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "짙은 녹색 육각 타일 위에 놓인 적갈색 가죽 구두 한 짝과 밝은 크림색 구둣주걱",
+    "tags": [
+      "일상",
+      "사진풍",
+      "녹색",
+      "타일",
+      "위",
+      "적갈색",
+      "구두와",
+      "구둣주걱"
+    ],
+    "date": "2026-12-21",
+    "description": "짙은 녹색 육각 타일 위에 놓인 적갈색 가죽 구두 한 짝과 밝은 크림색 구둣주걱. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1596-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1596-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1596-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1596-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1595",
     "title": "줄무늬 문을 지나는 후추알 셋",
     "category": "작은 이야기",
