@@ -3328,5 +3328,35 @@
         }
       }
     ]
+  },
+  {
+    "id": "app-ui-112-glaze-ledger-iphone",
+    "title": "유약장",
+    "category": "App UI",
+    "tags": [
+      "공방·기록",
+      "견본 상세",
+      "잉크 블랙·코발트",
+      "iPhone",
+      "앱 UI 시안"
+    ],
+    "style": "잉크 블랙·코발트",
+    "alt": "유약장 — 밤물빛 도자기 견본의 유약 겹수와 표면 관찰 기록 (iPhone, 1179 × 2556)",
+    "date": "2026-12-21",
+    "description": "밤물빛 도자기 견본의 표면과 유약 겹수를 기록하는 가상의 공방 앱 시안입니다. 상세 화면에서 견본 이름과 표면 관찰을 읽고, 하단 탭으로 기록과 견본 목록을 구분하는 구성을 볼 수 있습니다. 실제로 조작하는 앱이 아니라 iPhone 크기로 만든 화면 시안입니다.",
+    "variants": [
+      {
+        "key": "phone",
+        "label": "iPhone",
+        "width": 1179,
+        "height": 2556,
+        "format": "WebP",
+        "preview": "/wallpaper-files/app-ui-112-glaze-ledger-iphone-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/app-ui-112-glaze-ledger-iphone-phone-download.webp"
+        }
+      }
+    ]
   }
 ]
