@@ -1,5 +1,142 @@
 [
   {
+    "id": "wallpaper-bootstrap-1575",
+    "title": "붉은 사암의 흰 띠를 스치는 늦은 햇빛",
+    "category": "풍경",
+    "style": "사진풍",
+    "alt": "오목하게 파인 붉은 사암벽의 밝은 퇴적층과 바닥 위로 비스듬히 내려오는 황금빛, 왼쪽의 보랏빛 그늘",
+    "tags": [
+      "풍경",
+      "사진풍",
+      "붉은",
+      "사암의",
+      "흰",
+      "띠를",
+      "스치는",
+      "늦은",
+      "햇빛"
+    ],
+    "date": "2026-12-21",
+    "description": "오목하게 파인 붉은 사암벽의 밝은 퇴적층과 바닥 위로 비스듬히 내려오는 황금빛, 왼쪽의 보랏빛 그늘. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1575-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1575-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1575-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1575-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1574",
+    "title": "구겨진 물감 튜브를 싣고 가는 기차",
+    "category": "상상",
+    "style": "종이 콜라주",
+    "alt": "파란 종이 위 얇은 선로를 따라 주황색 종이 기관차가 푸른 뚜껑 달린 옅은 노란색 물감 튜브를 싣고 가는 그림",
+    "tags": [
+      "상상",
+      "종이 콜라주",
+      "구겨진",
+      "물감",
+      "튜브를",
+      "싣고",
+      "가는",
+      "기차"
+    ],
+    "date": "2026-12-21",
+    "description": "파란 종이 위 얇은 선로를 따라 주황색 종이 기관차가 푸른 뚜껑 달린 옅은 노란색 물감 튜브를 싣고 가는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1574-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1574-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1574-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1574-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1573",
+    "title": "햇빛 든 마당에 붉은 리넨을 너는 사람",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "크림색 회벽 마당에서 낮은 햇빛을 받는 붉은 리넨을 빨랫줄에 너는 두 손과 부드러운 천 주름",
+    "tags": [
+      "일상",
+      "사진풍",
+      "햇빛",
+      "든",
+      "마당에",
+      "붉은",
+      "리넨을",
+      "너는",
+      "사람"
+    ],
+    "date": "2026-12-21",
+    "description": "크림색 회벽 마당에서 낮은 햇빛을 받는 붉은 리넨을 빨랫줄에 너는 두 손과 부드러운 천 주름. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1573-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1573-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1573-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1573-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1572",
     "title": "깊은 물속에서 바람개비를 든 문어",
     "category": "상상",
