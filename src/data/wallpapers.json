@@ -1,5 +1,142 @@
 [
   {
+    "id": "wallpaper-bootstrap-1584",
+    "title": "젖은 승강장의 노란 점형 블록과 붉은 반사",
+    "category": "도시",
+    "style": "사진풍",
+    "alt": "비에 젖은 빈 승강장의 노란 점형 블록이 멀리 이어지고 오른쪽 웅덩이 위로 붉은 빛이 비친 모습",
+    "tags": [
+      "도시",
+      "사진풍",
+      "젖은",
+      "승강장의",
+      "노란",
+      "점형",
+      "블록과",
+      "붉은",
+      "반사"
+    ],
+    "date": "2026-12-21",
+    "description": "비에 젖은 빈 승강장의 노란 점형 블록이 멀리 이어지고 오른쪽 웅덩이 위로 붉은 빛이 비친 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1584-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1584-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1584-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1584-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1583",
+    "title": "접은 종이 벽 사이의 비취색 중정",
+    "category": "건축",
+    "style": "종이 모형",
+    "alt": "따뜻한 바탕 위 삼각형 아이보리 종이 벽 세 장과 그 아래 비취색 격자 타일 바닥, 사선으로 비치는 노란 빛",
+    "tags": [
+      "건축",
+      "종이 모형",
+      "접은",
+      "종이",
+      "벽",
+      "사이의",
+      "비취색",
+      "중정"
+    ],
+    "date": "2026-12-21",
+    "description": "따뜻한 바탕 위 삼각형 아이보리 종이 벽 세 장과 그 아래 비취색 격자 타일 바닥, 사선으로 비치는 노란 빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1583-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1583-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1583-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1583-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1582",
+    "title": "푸른 옥상 유리에 비친 노란 접이식 의자",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "푸른 새벽빛이 감도는 옥상에서 노란 접이식 의자 하나가 서 있고 뒤쪽 유리 난간에 등받이가 희미하게 비친 모습",
+    "tags": [
+      "일상",
+      "사진풍",
+      "푸른",
+      "옥상",
+      "유리에",
+      "비친",
+      "노란",
+      "접이식",
+      "의자"
+    ],
+    "date": "2026-12-21",
+    "description": "푸른 새벽빛이 감도는 옥상에서 노란 접이식 의자 하나가 서 있고 뒤쪽 유리 난간에 등받이가 희미하게 비친 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1582-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1582-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1582-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1582-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1581",
     "title": "접은 종이 지붕 아래 그늘을 만드는 가재",
     "category": "상상",
