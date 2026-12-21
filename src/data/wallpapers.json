@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1607",
+    "title": "남색 블라인드 끈을 잡은 분홍 지렁이",
+    "category": "작은 이야기",
+    "style": "종이 공예",
+    "alt": "연보라색 바탕에 남색 종이 블라인드가 걸리고 노란 창 앞에서 분홍 지렁이가 크림색 끈을 감싸는 장면",
+    "tags": [
+      "작은 이야기",
+      "종이 공예",
+      "남색",
+      "블라인드",
+      "끈을",
+      "잡은",
+      "분홍",
+      "지렁이"
+    ],
+    "date": "2026-12-21",
+    "description": "연보라색 바탕에 남색 종이 블라인드가 걸리고 노란 창 앞에서 분홍 지렁이가 크림색 끈을 감싸는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1607-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1607-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1607-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1607-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1606",
+    "title": "나무 도마 위 연보라 줄무늬 통마늘",
+    "category": "음식",
+    "style": "사진풍",
+    "alt": "옅은 회색 바닥의 나무 도마 위 연보라색 줄무늬 통마늘과 옆에 놓인 얇은 마늘 껍질",
+    "tags": [
+      "음식",
+      "사진풍",
+      "나무",
+      "도마",
+      "위",
+      "연보라",
+      "줄무늬",
+      "통마늘"
+    ],
+    "date": "2026-12-21",
+    "description": "옅은 회색 바닥의 나무 도마 위 연보라색 줄무늬 통마늘과 옆에 놓인 얇은 마늘 껍질. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1606-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1606-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1606-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1606-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1605",
+    "title": "금빛 이음새를 들여다보는 작은 메추라기",
+    "category": "동물",
+    "style": "과슈 일러스트",
+    "alt": "짙은 청록색 배경 위 작은 메추라기가 금빛 선이 있는 청자색 도자기 알에 부리를 가까이 대는 과슈 그림",
+    "tags": [
+      "동물",
+      "과슈 일러스트",
+      "금빛",
+      "이음새를",
+      "들여다보는",
+      "작은",
+      "메추라기"
+    ],
+    "date": "2026-12-21",
+    "description": "짙은 청록색 배경 위 작은 메추라기가 금빛 선이 있는 청자색 도자기 알에 부리를 가까이 대는 과슈 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1605-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1605-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1605-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1605-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1604",
     "title": "김 서린 버스 창을 닦아 드러난 불빛",
     "category": "일상",
