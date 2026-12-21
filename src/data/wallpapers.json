@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1624",
+    "title": "갈색 포장지 위 남색 리본을 매는 손",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "짙은 초록 니트 소매의 두 손이 나무 탁자 위 갈색 포장 상자에 남색 리본을 묶는 장면",
+    "tags": [
+      "일상",
+      "사진풍",
+      "갈색",
+      "포장지",
+      "위",
+      "남색",
+      "리본을",
+      "매는",
+      "손"
+    ],
+    "date": "2026-12-22",
+    "description": "짙은 초록 니트 소매의 두 손이 나무 탁자 위 갈색 포장 상자에 남색 리본을 묶는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1624-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1624-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1624-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1624-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1623",
+    "title": "푸른 경사판에 붉은 자국을 남긴 바퀴",
+    "category": "일러스트",
+    "style": "과슈",
+    "alt": "노란 종이 위 푸른 경사판에 자주색 틀과 아이보리색 바퀴가 놓여 있고 그 뒤로 붉은 분필 자국이 이어지는 그림",
+    "tags": [
+      "일러스트",
+      "과슈",
+      "푸른",
+      "경사판에",
+      "붉은",
+      "자국을",
+      "남긴",
+      "바퀴"
+    ],
+    "date": "2026-12-22",
+    "description": "노란 종이 위 푸른 경사판에 자주색 틀과 아이보리색 바퀴가 놓여 있고 그 뒤로 붉은 분필 자국이 이어지는 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1623-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1623-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1623-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1623-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1622",
+    "title": "법랑 대야에 담긴 연보라색 비누",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "남색 테두리가 있는 아이보리색 법랑 대야의 얕은 물에 모서리가 둥근 연보라색 비누가 놓인 장면",
+    "tags": [
+      "일상",
+      "사진풍",
+      "법랑",
+      "대야에",
+      "담긴",
+      "연보라색",
+      "비누"
+    ],
+    "date": "2026-12-22",
+    "description": "남색 테두리가 있는 아이보리색 법랑 대야의 얕은 물에 모서리가 둥근 연보라색 비누가 놓인 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1622-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1622-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1622-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1622-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1621",
     "title": "열린 악기 케이스 안의 종이 고사리",
     "category": "작은 이야기",
