@@ -1,5 +1,94 @@
 [
   {
+    "id": "wallpaper-bootstrap-1635",
+    "title": "초승달 아래 보라 잎 네 줄기",
+    "category": "자연",
+    "style": "판화풍",
+    "alt": "짙은 녹색 종이 위 붉은 자갈에서 연보라색 잎 네 줄기가 돋고 오른쪽 위에 얇은 황토색 초승달이 뜬 장면",
+    "tags": [
+      "자연",
+      "판화풍",
+      "초승달",
+      "아래",
+      "보라",
+      "잎",
+      "네",
+      "줄기"
+    ],
+    "date": "2026-12-22",
+    "description": "짙은 녹색 종이 위 붉은 자갈에서 연보라색 잎 네 줄기가 돋고 오른쪽 위에 얇은 황토색 초승달이 뜬 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1635-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1635-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1635-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1635-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1634",
+    "title": "레몬빛 손수건 위 호박빛 빗",
+    "category": "사물",
+    "style": "실사풍",
+    "alt": "밝은 돌판 위 레몬빛 손수건에 반투명한 호박빛 빗이 놓이고 빗살 사이로 금빛이 내려앉은 장면",
+    "tags": [
+      "사물",
+      "실사풍",
+      "레몬빛",
+      "손수건",
+      "위",
+      "호박빛",
+      "빗"
+    ],
+    "date": "2026-12-22",
+    "description": "밝은 돌판 위 레몬빛 손수건에 반투명한 호박빛 빗이 놓이고 빗살 사이로 금빛이 내려앉은 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1634-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1634-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1634-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1634-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1633",
     "title": "연보라 안개 속 돌 둑길을 건너는 전차",
     "category": "풍경",
