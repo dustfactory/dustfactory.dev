@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1578",
+    "title": "자주빛 정원 그늘의 흰 백일홍",
+    "category": "자연",
+    "style": "사진풍",
+    "alt": "짙은 자주색 정원 그늘 앞에 흰 꽃잎과 노란 꽃 중심의 백일홍 한 송이가 비스듬한 꽃대에 선 장면",
+    "tags": [
+      "자연",
+      "사진풍",
+      "자주빛",
+      "정원",
+      "그늘의",
+      "흰",
+      "백일홍"
+    ],
+    "date": "2026-12-21",
+    "description": "짙은 자주색 정원 그늘 앞에 흰 꽃잎과 노란 꽃 중심의 백일홍 한 송이가 비스듬한 꽃대에 선 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1578-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1578-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1578-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1578-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1577",
+    "title": "원과 삼각형을 찍은 작업대의 나무 도장",
+    "category": "일상",
+    "style": "사진풍",
+    "alt": "아이보리 작업대 위 자주색 원과 남색 줄무늬 삼각형을 새긴 나무 도장과 두 도형이 찍힌 작은 찢은 종이",
+    "tags": [
+      "일상",
+      "사진풍",
+      "원과",
+      "삼각형을",
+      "찍은",
+      "작업대의",
+      "나무",
+      "도장"
+    ],
+    "date": "2026-12-21",
+    "description": "아이보리 작업대 위 자주색 원과 남색 줄무늬 삼각형을 새긴 나무 도장과 두 도형이 찍힌 작은 찢은 종이. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1577-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1577-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1577-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1577-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1576",
+    "title": "완두콩 꼬투리 주전자와 작은 찻잔",
+    "category": "일상",
+    "style": "스톱모션 일러스트",
+    "alt": "연보라색 벽 앞 완두콩 꼬투리 모양 초록 주전자와 세 개의 작은 잔, 뒤쪽 잔에서 가느다랗게 오르는 김",
+    "tags": [
+      "일상",
+      "스톱모션 일러스트",
+      "완두콩",
+      "꼬투리",
+      "주전자와",
+      "작은",
+      "찻잔"
+    ],
+    "date": "2026-12-21",
+    "description": "연보라색 벽 앞 완두콩 꼬투리 모양 초록 주전자와 세 개의 작은 잔, 뒤쪽 잔에서 가느다랗게 오르는 김. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1576-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1576-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1576-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1576-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1575",
     "title": "붉은 사암의 흰 띠를 스치는 늦은 햇빛",
     "category": "풍경",
