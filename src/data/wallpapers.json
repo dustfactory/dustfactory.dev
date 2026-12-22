@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1638",
+    "title": "어두운 회벽 앞 겨울 목련 봉오리",
+    "category": "자연",
+    "style": "실사풍",
+    "alt": "어두운 회벽 앞으로 가는 가지가 뻗고 따뜻한 볕이 갈색 껍질과 흰 목련 봉오리의 가장자리를 비추는 장면",
+    "tags": [
+      "자연",
+      "실사풍",
+      "어두운",
+      "회벽",
+      "앞",
+      "겨울",
+      "목련",
+      "봉오리"
+    ],
+    "date": "2026-12-22",
+    "description": "어두운 회벽 앞으로 가는 가지가 뻗고 따뜻한 볕이 갈색 껍질과 흰 목련 봉오리의 가장자리를 비추는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1638-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1638-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1638-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1638-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1637",
+    "title": "연보라 면직물 위 조각천 가오리",
+    "category": "캐릭터",
+    "style": "퀼트 공예",
+    "alt": "연보라 면직물 위에 올리브색과 청록색 천으로 만든 가오리가 노란 격자무늬 배와 길게 굽은 꼬리를 내보이는 장면",
+    "tags": [
+      "캐릭터",
+      "퀼트 공예",
+      "연보라",
+      "면직물",
+      "위",
+      "조각천",
+      "가오리"
+    ],
+    "date": "2026-12-22",
+    "description": "연보라 면직물 위에 올리브색과 청록색 천으로 만든 가오리가 노란 격자무늬 배와 길게 굽은 꼬리를 내보이는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1637-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1637-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1637-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1637-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1636",
+    "title": "서리 낀 파란 보닛 위 주황 제거기",
+    "category": "사물",
+    "style": "실사풍",
+    "alt": "푸른 보닛 위로 얇은 서리가 덮이고 반투명 주황색 제거기 끝에서 서리를 걷어낸 짧은 흔적이 이어지는 장면",
+    "tags": [
+      "사물",
+      "실사풍",
+      "서리",
+      "낀",
+      "파란",
+      "보닛",
+      "위",
+      "주황",
+      "제거기"
+    ],
+    "date": "2026-12-22",
+    "description": "푸른 보닛 위로 얇은 서리가 덮이고 반투명 주황색 제거기 끝에서 서리를 걷어낸 짧은 흔적이 이어지는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1636-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1636-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1636-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1636-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1635",
     "title": "초승달 아래 보라 잎 네 줄기",
     "category": "자연",
