@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1649",
+    "title": "둥근 그늘 아래 바랜 나무 사다리",
+    "category": "풍경",
+    "style": "실사풍",
+    "alt": "휘어진 회녹색 그림자가 드리운 석회 벽 아래로 밝게 바랜 나무 사다리가 기대어 있는 장면",
+    "tags": [
+      "풍경",
+      "실사풍",
+      "둥근",
+      "그늘",
+      "아래",
+      "바랜",
+      "나무",
+      "사다리"
+    ],
+    "date": "2026-12-22",
+    "description": "휘어진 회녹색 그림자가 드리운 석회 벽 아래로 밝게 바랜 나무 사다리가 기대어 있는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1649-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1649-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1649-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1649-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1648",
+    "title": "종이배를 접는 긴귀뛰는쥐",
+    "category": "캐릭터",
+    "style": "과슈",
+    "alt": "붉은 벽과 보랏빛 받침을 배경으로 긴 귀를 세운 뛰는쥐가 작은 아이보리색 종이배를 앞발로 만지는 장면",
+    "tags": [
+      "캐릭터",
+      "과슈",
+      "종이배를",
+      "접는",
+      "긴귀뛰는쥐"
+    ],
+    "date": "2026-12-22",
+    "description": "붉은 벽과 보랏빛 받침을 배경으로 긴 귀를 세운 뛰는쥐가 작은 아이보리색 종이배를 앞발로 만지는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1648-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1648-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1648-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1648-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1647",
+    "title": "연녹색 돌판 위 호박빛 스포이트",
+    "category": "사물",
+    "style": "실사풍",
+    "alt": "연녹색 테라초의 둥근 홈에 벽돌색 고무 꼭지가 달린 유리 스포이트가 비스듬히 놓이고 끝에 물방울이 맺힌 장면",
+    "tags": [
+      "사물",
+      "실사풍",
+      "연녹색",
+      "돌판",
+      "위",
+      "호박빛",
+      "스포이트"
+    ],
+    "date": "2026-12-22",
+    "description": "연녹색 테라초의 둥근 홈에 벽돌색 고무 꼭지가 달린 유리 스포이트가 비스듬히 놓이고 끝에 물방울이 맺힌 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1647-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1647-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1647-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1647-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1646",
     "title": "청록색 국자에 앉은 종이 펠리컨",
     "category": "캐릭터",
