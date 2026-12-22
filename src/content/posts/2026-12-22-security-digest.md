@@ -9,7 +9,7 @@ description: "12월 22일 보안 뉴스 다이제스트. skills.sh 가짜 AI 에
 pubDate: 2026-12-22T11:09:00Z
 tags: ["보안 뉴스", "AI 에이전트", "skills.sh", "Ivanti", "업스테이지", "개인정보 유출"]
 category: security-news
-draft: false
+draft: true
 ---
 
 12월 22일은 개발 도구를 노린 공격이 전면에 선 날이었습니다. AI 코딩 에이전트용 가짜 스킬이 수천 개 단위로 뿌려졌고, 클라우드 ITSM 침해로 고객 테넌트까지 번진 사례가 확인됐습니다. 국내에서는 업스테이지와 통신 3사 가입자 정보 유출이 잇따랐습니다.
