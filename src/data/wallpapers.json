@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1641",
+    "title": "청회색 접시에 담긴 마른 수세미",
+    "category": "사물",
+    "style": "실사풍",
+    "alt": "나무판 위 청회색 접시에 둥글게 자른 마른 수세미 한 조각이 놓여 있고 사이로 구멍과 가는 섬유가 보이는 장면",
+    "tags": [
+      "사물",
+      "실사풍",
+      "청회색",
+      "접시에",
+      "담긴",
+      "마른",
+      "수세미"
+    ],
+    "date": "2026-12-22",
+    "description": "나무판 위 청회색 접시에 둥글게 자른 마른 수세미 한 조각이 놓여 있고 사이로 구멍과 가는 섬유가 보이는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1641-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1641-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1641-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1641-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1640",
+    "title": "푸른 책을 펼친 오리너구리",
+    "category": "캐릭터",
+    "style": "판화풍",
+    "alt": "푸른 종이 바탕 가운데 노란 오리너구리가 크림색 돌에 앉아 산호색 책갈피가 달린 푸른 책을 읽는 장면",
+    "tags": [
+      "캐릭터",
+      "판화풍",
+      "푸른",
+      "책을",
+      "펼친",
+      "오리너구리"
+    ],
+    "date": "2026-12-22",
+    "description": "푸른 종이 바탕 가운데 노란 오리너구리가 크림색 돌에 앉아 산호색 책갈피가 달린 푸른 책을 읽는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1640-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1640-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1640-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1640-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1639",
+    "title": "얼어붙은 연못 위 빨간 접이식 의자",
+    "category": "풍경",
+    "style": "실사풍",
+    "alt": "옅은 파란 얼음 위에 빨간 나무 접이식 의자가 놓여 있고 그 바로 앞에 짙은 물빛이 고인 둥근 구멍이 뚫려 있는 장면",
+    "tags": [
+      "풍경",
+      "실사풍",
+      "얼어붙은",
+      "연못",
+      "위",
+      "빨간",
+      "접이식",
+      "의자"
+    ],
+    "date": "2026-12-22",
+    "description": "옅은 파란 얼음 위에 빨간 나무 접이식 의자가 놓여 있고 그 바로 앞에 짙은 물빛이 고인 둥근 구멍이 뚫려 있는 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1639-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1639-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1639-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1639-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1638",
     "title": "어두운 회벽 앞 겨울 목련 봉오리",
     "category": "자연",
