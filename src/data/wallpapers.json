@@ -1,5 +1,94 @@
 [
   {
+    "id": "wallpaper-bootstrap-1654",
+    "title": "기울어진 푸른 부표 위의 바다제비",
+    "category": "자연",
+    "style": "판화풍",
+    "alt": "남보라색 종이 위 밝은 바다제비가 기울어진 푸른 부표에 앉아 있고 아래로 연한 물결 세 줄이 이어진 장면",
+    "tags": [
+      "자연",
+      "판화풍",
+      "기울어진",
+      "푸른",
+      "부표",
+      "위의",
+      "바다제비"
+    ],
+    "date": "2026-12-22",
+    "description": "남보라색 종이 위 밝은 바다제비가 기울어진 푸른 부표에 앉아 있고 아래로 연한 물결 세 줄이 이어진 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1654-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1654-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1654-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1654-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1653",
+    "title": "흐린 유리창 아래 푸른 법랑 주전자",
+    "category": "사물",
+    "style": "실사풍",
+    "alt": "세로로 흐린 빛이 스며드는 유리창 아래 나무 창턱에 푸른 법랑 우유 주전자가 놓인 장면",
+    "tags": [
+      "사물",
+      "실사풍",
+      "흐린",
+      "유리창",
+      "아래",
+      "푸른",
+      "법랑",
+      "주전자"
+    ],
+    "date": "2026-12-22",
+    "description": "세로로 흐린 빛이 스며드는 유리창 아래 나무 창턱에 푸른 법랑 우유 주전자가 놓인 장면. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1653-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1653-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1653-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1653-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1652",
     "title": "산호색 종이등을 바라보는 펠트 거북이",
     "category": "캐릭터",
