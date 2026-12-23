@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1673",
+    "title": "파란 천 위의 블러드 오렌지 파블로바",
+    "category": "음식",
+    "style": "실사풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 파란 천 위의 블러드 오렌지 파블로바",
+    "tags": [
+      "음식",
+      "실사풍",
+      "파란",
+      "천",
+      "위의",
+      "블러드",
+      "오렌지",
+      "파블로바"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 파란 천 위의 블러드 오렌지 파블로바. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1673-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1673-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1673-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1673-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1672",
+    "title": "겨울 저녁의 노란 전화 부스",
+    "category": "도시",
+    "style": "실사풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 겨울 저녁의 노란 전화 부스",
+    "tags": [
+      "도시",
+      "실사풍",
+      "겨울",
+      "저녁의",
+      "노란",
+      "전화",
+      "부스"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 겨울 저녁의 노란 전화 부스. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1672-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1672-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1672-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1672-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1671",
+    "title": "유리 주전자에 담긴 호박빛 루이보스",
+    "category": "사물",
+    "style": "실사풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 유리 주전자에 담긴 호박빛 루이보스",
+    "tags": [
+      "사물",
+      "실사풍",
+      "유리",
+      "주전자에",
+      "담긴",
+      "호박빛",
+      "루이보스"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 유리 주전자에 담긴 호박빛 루이보스. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1671-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1671-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1671-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1671-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1670",
     "title": "초승달 풍선을 쥔 산호색 종이 게",
     "category": "캐릭터",
