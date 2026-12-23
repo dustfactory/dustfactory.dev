@@ -1,5 +1,94 @@
 [
   {
+    "id": "wallpaper-bootstrap-1657",
+    "title": "보랏빛 실타래 옆 초록 잠자리 브로치",
+    "category": "사물",
+    "style": "실사풍",
+    "alt": "밝은 나무 창턱에 놓인 초록 잠자리 브로치와 보랏빛 실타래",
+    "tags": [
+      "사물",
+      "실사풍",
+      "보랏빛",
+      "실타래",
+      "옆",
+      "초록",
+      "잠자리",
+      "브로치"
+    ],
+    "date": "2026-12-23",
+    "description": "밝은 나무 창턱에 놓인 초록 잠자리 브로치와 보랏빛 실타래. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1657-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1657-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1657-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1657-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1656",
+    "title": "황토색 종이 우산을 편 사막여우",
+    "category": "캐릭터",
+    "style": "색연필화",
+    "alt": "황토색 종이 우산을 든 사막여우와 흰 분필이 회보라색 종이 위에 놓인 색연필 그림",
+    "tags": [
+      "캐릭터",
+      "색연필화",
+      "황토색",
+      "종이",
+      "우산을",
+      "편",
+      "사막여우"
+    ],
+    "date": "2026-12-23",
+    "description": "황토색 종이 우산을 든 사막여우와 흰 분필이 회보라색 종이 위에 놓인 색연필 그림. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1656-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1656-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1656-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1656-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1655",
     "title": "얕은 빗물에 잠긴 흰 깃털",
     "category": "자연",
