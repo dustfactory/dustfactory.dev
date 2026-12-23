@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1683",
+    "title": "씨앗 배를 이끄는 소금쟁이",
+    "category": "자연",
+    "style": "수채 일러스트",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 씨앗 배를 이끄는 소금쟁이",
+    "tags": [
+      "자연",
+      "수채 일러스트",
+      "씨앗",
+      "배를",
+      "이끄는",
+      "소금쟁이"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 씨앗 배를 이끄는 소금쟁이. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1683-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1683-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1683-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1683-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1682",
+    "title": "벨벳 막 앞에 남은 황동 전등",
+    "category": "건축",
+    "style": "시네마틱 사진풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 벨벳 막 앞에 남은 황동 전등",
+    "tags": [
+      "건축",
+      "시네마틱 사진풍",
+      "벨벳",
+      "막",
+      "앞에",
+      "남은",
+      "황동",
+      "전등"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 벨벳 막 앞에 남은 황동 전등. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1682-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1682-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1682-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1682-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1681",
+    "title": "겨자색 라디오를 듣는 펠트 양",
+    "category": "캐릭터",
+    "style": "펠트 공예풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 겨자색 라디오를 듣는 펠트 양",
+    "tags": [
+      "캐릭터",
+      "펠트 공예풍",
+      "겨자색",
+      "라디오를",
+      "듣는",
+      "펠트",
+      "양"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 겨자색 라디오를 듣는 펠트 양. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1681-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1681-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1681-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1681-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1680",
     "title": "올리브색 벽에 박힌 호박빛 유리",
     "category": "건축",
