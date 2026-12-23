@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1713",
+    "title": "노란 배를 코끝에 얹은 아홀로틀",
+    "category": "캐릭터",
+    "style": "과슈 애니메이션풍",
+    "alt": "산딸기색 바탕에서 분홍 아가미의 푸른 아홀로틀이 노란 배를 코끝에 올린 모습",
+    "tags": [
+      "캐릭터",
+      "과슈 애니메이션풍",
+      "노란",
+      "배를",
+      "코끝에",
+      "얹은",
+      "아홀로틀"
+    ],
+    "date": "2026-12-24",
+    "description": "산딸기색 바탕에서 분홍 아가미의 푸른 아홀로틀이 노란 배를 코끝에 올린 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1713-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1713-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1713-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1713-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1712",
+    "title": "어두운 책장 사이 켜 둔 호박빛 전등",
+    "category": "일상",
+    "style": "시네마틱 사진풍",
+    "alt": "오래된 나무 책장 사이 어두운 공간에 켜진 둥근 호박색 전등과 상판의 반사",
+    "tags": [
+      "일상",
+      "시네마틱 사진풍",
+      "어두운",
+      "책장",
+      "사이",
+      "켜",
+      "둔",
+      "호박빛",
+      "전등"
+    ],
+    "date": "2026-12-24",
+    "description": "오래된 나무 책장 사이 어두운 공간에 켜진 둥근 호박색 전등과 상판의 반사. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1712-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1712-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1712-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1712-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1711",
+    "title": "파란 종이배를 띄우는 주황 다람쥐",
+    "category": "캐릭터",
+    "style": "종이 콜라주풍",
+    "alt": "짙은 녹색 바탕에서 주황 다람쥐가 작은 민트색 물웅덩이에 파란 종이배를 띄우는 모습",
+    "tags": [
+      "캐릭터",
+      "종이 콜라주풍",
+      "파란",
+      "종이배를",
+      "띄우는",
+      "주황",
+      "다람쥐"
+    ],
+    "date": "2026-12-24",
+    "description": "짙은 녹색 바탕에서 주황 다람쥐가 작은 민트색 물웅덩이에 파란 종이배를 띄우는 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1711-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1711-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1711-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1711-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1710",
     "title": "마른 수국 꽃송이에 앉은 서리",
     "category": "자연",
