@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1705",
+    "title": "푸른 종이물고기를 바라보는 노란 여우",
+    "category": "캐릭터",
+    "style": "애니메이션 일러스트",
+    "alt": "짙은 보랏빛 바탕에서 앞발을 뻗어 파란 종이물고기를 만지려는 노란 여우",
+    "tags": [
+      "캐릭터",
+      "애니메이션 일러스트",
+      "푸른",
+      "종이물고기를",
+      "바라보는",
+      "노란",
+      "여우"
+    ],
+    "date": "2026-12-24",
+    "description": "짙은 보랏빛 바탕에서 앞발을 뻗어 파란 종이물고기를 만지려는 노란 여우. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1705-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1705-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1705-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1705-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1704",
+    "title": "눈 내린 자작나무 숲의 붉은 벤치",
+    "category": "풍경",
+    "style": "필름 사진풍",
+    "alt": "희고 푸른 자작나무 숲의 눈밭 가운데 놓인 자주색 나무 벤치",
+    "tags": [
+      "풍경",
+      "필름 사진풍",
+      "눈",
+      "내린",
+      "자작나무",
+      "숲의",
+      "붉은",
+      "벤치"
+    ],
+    "date": "2026-12-24",
+    "description": "희고 푸른 자작나무 숲의 눈밭 가운데 놓인 자주색 나무 벤치. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1704-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1704-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1704-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1704-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1703",
+    "title": "살구색 우산을 펼친 청색 거북이",
+    "category": "캐릭터",
+    "style": "스크린프린트 일러스트",
+    "alt": "옅은 노란 바탕에서 살구색 우산을 펼치고 청록 물웅덩이를 건너는 청색 거북이",
+    "tags": [
+      "캐릭터",
+      "스크린프린트 일러스트",
+      "살구색",
+      "우산을",
+      "펼친",
+      "청색",
+      "거북이"
+    ],
+    "date": "2026-12-24",
+    "description": "옅은 노란 바탕에서 살구색 우산을 펼치고 청록 물웅덩이를 건너는 청색 거북이. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1703-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1703-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1703-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1703-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1702",
     "title": "사암 선반 위의 분홍 선인장 꽃",
     "category": "자연",
