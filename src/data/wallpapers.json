@@ -1,5 +1,137 @@
 [
   {
+    "id": "wallpaper-bootstrap-1697",
+    "title": "살구색 아코디언을 안은 민트 물범",
+    "category": "캐릭터",
+    "style": "과슈 애니메이션풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 살구색 아코디언을 안은 민트 물범",
+    "tags": [
+      "캐릭터",
+      "과슈 애니메이션풍",
+      "살구색",
+      "아코디언을",
+      "안은",
+      "민트",
+      "물범"
+    ],
+    "date": "2026-12-24",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 살구색 아코디언을 안은 민트 물범. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1697-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1697-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1697-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1697-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1696",
+    "title": "꽃잎 접시 위 붉은 커런트",
+    "category": "음식",
+    "style": "정물 사진풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 꽃잎 접시 위 붉은 커런트",
+    "tags": [
+      "음식",
+      "정물 사진풍",
+      "꽃잎",
+      "접시",
+      "위",
+      "붉은",
+      "커런트"
+    ],
+    "date": "2026-12-24",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 꽃잎 접시 위 붉은 커런트. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1696-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1696-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1696-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1696-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1695",
+    "title": "산호색 깃발을 든 린넨 코끼리",
+    "category": "캐릭터",
+    "style": "직물 콜라주풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 산호색 깃발을 든 린넨 코끼리",
+    "tags": [
+      "캐릭터",
+      "직물 콜라주풍",
+      "산호색",
+      "깃발을",
+      "든",
+      "린넨",
+      "코끼리"
+    ],
+    "date": "2026-12-24",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 산호색 깃발을 든 린넨 코끼리. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1695-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1695-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1695-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1695-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1694",
     "title": "안개 낀 종점의 보랏빛 전차",
     "category": "도시",
