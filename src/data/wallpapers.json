@@ -1,5 +1,93 @@
 [
   {
+    "id": "wallpaper-bootstrap-1659",
+    "title": "아연판 위에 묶은 자줏빛 옥수숫잎",
+    "category": "자연",
+    "style": "실사풍",
+    "alt": "빛이 비스듬히 드는 회색 아연판 위에 흰 끈으로 묶은 자줏빛 옥수숫잎 세 장",
+    "tags": [
+      "자연",
+      "실사풍",
+      "아연판",
+      "위에",
+      "묶은",
+      "자줏빛",
+      "옥수숫잎"
+    ],
+    "date": "2026-12-23",
+    "description": "빛이 비스듬히 드는 회색 아연판 위에 흰 끈으로 묶은 자줏빛 옥수숫잎 세 장. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1659-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1659-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1659-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1659-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1658",
+    "title": "눈 덮인 고원의 작은 천문대",
+    "category": "풍경",
+    "style": "실사풍",
+    "alt": "푸른 저녁 하늘 아래 눈 덮인 고원에 홀로 서 있는 작은 천문대와 희미한 주황빛",
+    "tags": [
+      "풍경",
+      "실사풍",
+      "눈",
+      "덮인",
+      "고원의",
+      "작은",
+      "천문대"
+    ],
+    "date": "2026-12-23",
+    "description": "푸른 저녁 하늘 아래 눈 덮인 고원에 홀로 서 있는 작은 천문대와 희미한 주황빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1658-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1658-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1658-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1658-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1657",
     "title": "보랏빛 실타래 옆 초록 잠자리 브로치",
     "category": "사물",
