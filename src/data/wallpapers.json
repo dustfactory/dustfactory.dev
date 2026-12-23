@@ -1,5 +1,49 @@
 [
   {
+    "id": "wallpaper-bootstrap-1675",
+    "title": "별 쿠션을 꿰매는 픽셀 개구리",
+    "category": "캐릭터",
+    "style": "픽셀 아트",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 별 쿠션을 꿰매는 픽셀 개구리",
+    "tags": [
+      "캐릭터",
+      "픽셀 아트",
+      "별",
+      "쿠션을",
+      "꿰매는",
+      "픽셀",
+      "개구리"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 별 쿠션을 꿰매는 픽셀 개구리. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1675-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1675-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1675-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1675-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1674",
     "title": "서리 낀 들장미 가지의 여새",
     "category": "자연",
