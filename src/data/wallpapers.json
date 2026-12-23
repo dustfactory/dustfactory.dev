@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1689",
+    "title": "연보라색 연을 바라보는 붉은 들소",
+    "category": "캐릭터",
+    "style": "리소그래프 판화풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 연보라색 연을 바라보는 붉은 들소",
+    "tags": [
+      "캐릭터",
+      "리소그래프 판화풍",
+      "연보라색",
+      "연을",
+      "바라보는",
+      "붉은",
+      "들소"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 연보라색 연을 바라보는 붉은 들소. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1689-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1689-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1689-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1689-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1688",
+    "title": "눈 쌓인 콘크리트 벽의 작은 불빛",
+    "category": "건축",
+    "style": "필름 사진풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 눈 쌓인 콘크리트 벽의 작은 불빛",
+    "tags": [
+      "건축",
+      "필름 사진풍",
+      "눈",
+      "쌓인",
+      "콘크리트",
+      "벽의",
+      "작은",
+      "불빛"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 눈 쌓인 콘크리트 벽의 작은 불빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1688-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1688-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1688-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1688-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1687",
+    "title": "노란 바람개비를 문 분홍 종이새",
+    "category": "캐릭터",
+    "style": "과슈 일러스트",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 노란 바람개비를 문 분홍 종이새",
+    "tags": [
+      "캐릭터",
+      "과슈 일러스트",
+      "노란",
+      "바람개비를",
+      "문",
+      "분홍",
+      "종이새"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 노란 바람개비를 문 분홍 종이새. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1687-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1687-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1687-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1687-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1686",
     "title": "안개 속의 붉은 조각배",
     "category": "풍경",
