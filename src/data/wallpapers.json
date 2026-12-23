@@ -1,5 +1,93 @@
 [
   {
+    "id": "wallpaper-bootstrap-1707",
+    "title": "산호색 회중시계에 앉은 푸른 어치",
+    "category": "캐릭터",
+    "style": "색연필 일러스트",
+    "alt": "따뜻한 테라코타색 바탕에서 닫힌 산호색 회중시계 위 황동 고리에 앉은 푸른 어치",
+    "tags": [
+      "캐릭터",
+      "색연필 일러스트",
+      "산호색",
+      "회중시계에",
+      "앉은",
+      "푸른",
+      "어치"
+    ],
+    "date": "2026-12-24",
+    "description": "따뜻한 테라코타색 바탕에서 닫힌 산호색 회중시계 위 황동 고리에 앉은 푸른 어치. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1707-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1707-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1707-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1707-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1706",
+    "title": "구리 접시 위의 아이보리 조개껍데기",
+    "category": "일상",
+    "style": "정물 사진풍",
+    "alt": "검은 천 위에 놓인 오래된 구리색 접시와 중앙의 아이보리 조개껍데기",
+    "tags": [
+      "일상",
+      "정물 사진풍",
+      "구리",
+      "접시",
+      "위의",
+      "아이보리",
+      "조개껍데기"
+    ],
+    "date": "2026-12-24",
+    "description": "검은 천 위에 놓인 오래된 구리색 접시와 중앙의 아이보리 조개껍데기. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1706-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1706-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1706-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1706-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1705",
     "title": "푸른 종이물고기를 바라보는 노란 여우",
     "category": "캐릭터",
