@@ -1,5 +1,136 @@
 [
   {
+    "id": "wallpaper-bootstrap-1694",
+    "title": "안개 낀 종점의 보랏빛 전차",
+    "category": "도시",
+    "style": "필름 사진풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 안개 낀 종점의 보랏빛 전차",
+    "tags": [
+      "도시",
+      "필름 사진풍",
+      "안개",
+      "낀",
+      "종점의",
+      "보랏빛",
+      "전차"
+    ],
+    "date": "2026-12-24",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 안개 낀 종점의 보랏빛 전차. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1694-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1694-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1694-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1694-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1693",
+    "title": "스노글로브를 안은 남색 오소리",
+    "category": "캐릭터",
+    "style": "애니메이션 일러스트",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 스노글로브를 안은 남색 오소리",
+    "tags": [
+      "캐릭터",
+      "애니메이션 일러스트",
+      "스노글로브를",
+      "안은",
+      "남색",
+      "오소리"
+    ],
+    "date": "2026-12-24",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 스노글로브를 안은 남색 오소리. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1693-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1693-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1693-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1693-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1692",
+    "title": "첫눈이 앉은 초록 정원 삽",
+    "category": "일상",
+    "style": "필름 사진풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 첫눈이 앉은 초록 정원 삽",
+    "tags": [
+      "일상",
+      "필름 사진풍",
+      "첫눈이",
+      "앉은",
+      "초록",
+      "정원",
+      "삽"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 첫눈이 앉은 초록 정원 삽. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1692-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1692-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1692-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1692-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1691",
     "title": "연보라 앵무조개 위의 작은 등대",
     "category": "오브제",
