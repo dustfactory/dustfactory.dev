@@ -1,5 +1,139 @@
 [
   {
+    "id": "wallpaper-bootstrap-1702",
+    "title": "사암 선반 위의 분홍 선인장 꽃",
+    "category": "자연",
+    "style": "매크로 사진풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 사암 선반 위의 분홍 선인장 꽃",
+    "tags": [
+      "자연",
+      "매크로 사진풍",
+      "사암",
+      "선반",
+      "위의",
+      "분홍",
+      "선인장",
+      "꽃"
+    ],
+    "date": "2026-12-24",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 사암 선반 위의 분홍 선인장 꽃. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1702-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1702-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1702-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1702-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1701",
+    "title": "산호색 하프를 연주하는 크림 나방",
+    "category": "캐릭터",
+    "style": "과슈 일러스트",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 산호색 하프를 연주하는 크림 나방",
+    "tags": [
+      "캐릭터",
+      "과슈 일러스트",
+      "산호색",
+      "하프를",
+      "연주하는",
+      "크림",
+      "나방"
+    ],
+    "date": "2026-12-24",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 산호색 하프를 연주하는 크림 나방. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1701-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1701-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1701-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1701-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1700",
+    "title": "현무암 아치 사이로 뜨는 새벽 해",
+    "category": "풍경",
+    "style": "시네마틱 사진풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 현무암 아치 사이로 뜨는 새벽 해",
+    "tags": [
+      "풍경",
+      "시네마틱 사진풍",
+      "현무암",
+      "아치",
+      "사이로",
+      "뜨는",
+      "새벽",
+      "해"
+    ],
+    "date": "2026-12-24",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 현무암 아치 사이로 뜨는 새벽 해. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1700-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1700-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1700-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1700-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1699",
     "title": "연두색 주전자를 안은 카피바라",
     "category": "캐릭터",
