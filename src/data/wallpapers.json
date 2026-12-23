@@ -1,5 +1,92 @@
 [
   {
+    "id": "wallpaper-bootstrap-1691",
+    "title": "연보라 앵무조개 위의 작은 등대",
+    "category": "오브제",
+    "style": "점토 미니어처풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 연보라 앵무조개 위의 작은 등대",
+    "tags": [
+      "오브제",
+      "점토 미니어처풍",
+      "연보라",
+      "앵무조개",
+      "위의",
+      "작은",
+      "등대"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 연보라 앵무조개 위의 작은 등대. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1691-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1691-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1691-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1691-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1690",
+    "title": "유칼립투스 잎 끝의 이슬",
+    "category": "자연",
+    "style": "매크로 사진풍",
+    "alt": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 유칼립투스 잎 끝의 이슬",
+    "tags": [
+      "자연",
+      "매크로 사진풍",
+      "유칼립투스",
+      "잎",
+      "끝의",
+      "이슬"
+    ],
+    "date": "2026-12-23",
+    "description": "흐린 하늘 아래 이끼 낀 해안 바위 위에서 유칼립투스 잎 끝의 이슬. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1690-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1690-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1690-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1690-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1689",
     "title": "연보라색 연을 바라보는 붉은 들소",
     "category": "캐릭터",
