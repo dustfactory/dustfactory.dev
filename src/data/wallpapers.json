@@ -1,5 +1,138 @@
 [
   {
+    "id": "wallpaper-bootstrap-1665",
+    "title": "빨간 아코디언을 켜는 연보라 코뿔소",
+    "category": "캐릭터",
+    "style": "클레이 공예풍",
+    "alt": "살구색 바탕에서 빨간 아코디언을 벌리고 앉은 연보라색 점토 코뿔소",
+    "tags": [
+      "캐릭터",
+      "클레이 공예풍",
+      "빨간",
+      "아코디언을",
+      "켜는",
+      "연보라",
+      "코뿔소"
+    ],
+    "date": "2026-12-23",
+    "description": "살구색 바탕에서 빨간 아코디언을 벌리고 앉은 연보라색 점토 코뿔소. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1665-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1665-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1665-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1665-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1664",
+    "title": "서리가 맺힌 겨울 들꽃의 가시",
+    "category": "자연",
+    "style": "실사풍",
+    "alt": "보랏빛 배경 앞에 서서 가시 끝에 흰 서리를 맺은 갈색 겨울 들꽃 두 송이",
+    "tags": [
+      "자연",
+      "실사풍",
+      "서리가",
+      "맺힌",
+      "겨울",
+      "들꽃의",
+      "가시"
+    ],
+    "date": "2026-12-23",
+    "description": "보랏빛 배경 앞에 서서 가시 끝에 흰 서리를 맺은 갈색 겨울 들꽃 두 송이. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1664-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1664-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1664-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1664-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1663",
+    "title": "비에 젖은 강변 전망대의 초록 코트",
+    "category": "인물",
+    "style": "실사풍",
+    "alt": "푸른 안개 사이 강을 바라보는 초록 코트 차림의 뒷모습과 젖은 전망대 바닥에 비친 주황빛",
+    "tags": [
+      "인물",
+      "실사풍",
+      "비에",
+      "젖은",
+      "강변",
+      "전망대의",
+      "초록",
+      "코트"
+    ],
+    "date": "2026-12-23",
+    "description": "푸른 안개 사이 강을 바라보는 초록 코트 차림의 뒷모습과 젖은 전망대 바닥에 비친 주황빛. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1663-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1663-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1663-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1663-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1662",
     "title": "청자빛 접시의 흑임자 찹쌀떡",
     "category": "음식",
