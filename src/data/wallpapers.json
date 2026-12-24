@@ -1,5 +1,140 @@
 [
   {
+    "id": "wallpaper-bootstrap-1726",
+    "title": "검은 해변 조약돌 위 호박빛 바다유리",
+    "category": "자연",
+    "style": "매크로 사진풍",
+    "alt": "젖은 검은 조약돌 해변에서 납작한 돌 위에 놓인 작은 호박빛 반투명 바다유리",
+    "tags": [
+      "자연",
+      "매크로 사진풍",
+      "검은",
+      "해변",
+      "조약돌",
+      "위",
+      "호박빛",
+      "바다유리"
+    ],
+    "date": "2026-12-24",
+    "description": "젖은 검은 조약돌 해변에서 납작한 돌 위에 놓인 작은 호박빛 반투명 바다유리. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1726-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1726-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1726-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1726-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1725",
+    "title": "민트색 실타래를 매단 붉은 머리 새",
+    "category": "캐릭터",
+    "style": "색연필 일러스트",
+    "alt": "남색 종이 바탕의 갈색 새가 가는 가지에 앉아 부리 끝에 민트색 실타래를 매단 모습",
+    "tags": [
+      "캐릭터",
+      "색연필 일러스트",
+      "민트색",
+      "실타래를",
+      "매단",
+      "붉은",
+      "머리",
+      "새"
+    ],
+    "date": "2026-12-24",
+    "description": "남색 종이 바탕의 갈색 새가 가는 가지에 앉아 부리 끝에 민트색 실타래를 매단 모습. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1725-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1725-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1725-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1725-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1724",
+    "title": "오래된 자전거 손잡이에 걸친 가죽 장갑",
+    "category": "일상",
+    "style": "필름 사진풍",
+    "alt": "푸른 벽돌 벽 앞 오래된 자전거 손잡이의 갈색 가죽 장갑과 황동 벨",
+    "tags": [
+      "일상",
+      "필름 사진풍",
+      "오래된",
+      "자전거",
+      "손잡이에",
+      "걸친",
+      "가죽",
+      "장갑"
+    ],
+    "date": "2026-12-24",
+    "description": "푸른 벽돌 벽 앞 오래된 자전거 손잡이의 갈색 가죽 장갑과 황동 벨. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1724-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1724-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1724-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1724-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1723",
     "title": "노란 종이 왕관을 든 푸른 펭귄",
     "category": "캐릭터",
