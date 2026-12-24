@@ -1,5 +1,96 @@
 [
   {
+    "id": "wallpaper-bootstrap-1723",
+    "title": "노란 종이 왕관을 든 푸른 펭귄",
+    "category": "캐릭터",
+    "style": "과슈 일러스트",
+    "alt": "잿빛 자주색 배경에서 민트색 얼음 위에 서서 노란 종이 왕관을 드는 푸른 펭귄",
+    "tags": [
+      "캐릭터",
+      "과슈 일러스트",
+      "노란",
+      "종이",
+      "왕관을",
+      "든",
+      "푸른",
+      "펭귄"
+    ],
+    "date": "2026-12-24",
+    "description": "잿빛 자주색 배경에서 민트색 얼음 위에 서서 노란 종이 왕관을 드는 푸른 펭귄. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1723-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1723-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1723-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1723-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
+    "id": "wallpaper-bootstrap-1722",
+    "title": "회색 리넨 위 보랏빛 어깨의 작은 무",
+    "category": "음식",
+    "style": "정물 사진풍",
+    "alt": "회색 리넨 위 비스듬히 놓인 아이보리색 작은 무와 보랏빛 어깨 및 가는 잎줄기",
+    "tags": [
+      "음식",
+      "정물 사진풍",
+      "회색",
+      "리넨",
+      "위",
+      "보랏빛",
+      "어깨의",
+      "작은",
+      "무"
+    ],
+    "date": "2026-12-24",
+    "description": "회색 리넨 위 비스듬히 놓인 아이보리색 작은 무와 보랏빛 어깨 및 가는 잎줄기. 데스크톱과 휴대폰용 배경화면입니다.",
+    "variants": [
+      {
+        "key": "desktop",
+        "label": "데스크톱",
+        "width": 3840,
+        "height": 2400,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1722-desktop.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1722-desktop-download.webp"
+        }
+      },
+      {
+        "key": "phone",
+        "label": "휴대폰",
+        "width": 1440,
+        "height": 3200,
+        "format": "WebP",
+        "preview": "/wallpaper-files/wallpaper-bootstrap-1722-phone.webp",
+        "source": {
+          "type": "local",
+          "file": "/wallpaper-files/wallpaper-bootstrap-1722-phone-download.webp"
+        }
+      }
+    ]
+  },
+  {
     "id": "wallpaper-bootstrap-1721",
     "title": "귤빛 붓을 든 연보라 친칠라",
     "category": "캐릭터",
